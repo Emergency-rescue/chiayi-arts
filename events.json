@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 22:38",
+ "updated": "2026-11-30 00:16",
  "sources": [
   {
    "source": "文化部開放資料",
@@ -9,7 +9,7 @@
   {
    "source": "美術館・當期展覽",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "source": "美術館・新展預告",
@@ -129,23 +129,6 @@
    "job": "文化部開放資料"
   },
   {
-   "venue": "嘉義市立美術館",
-   "hall": "古蹟棟3樓圖書室",
-   "category": "展覽",
-   "title": "「Signal Verse 嘉義宇宙」",
-   "start": "2026-05-01",
-   "end": "2026-11-29",
-   "allDay": true,
-   "intro": "展覽藝術家｜2ENTER 貳進 合作藝術家｜王德合、鄭建昌、戴明德「Signal Verse 嘉義宇宙」是一檔以嘉義市為起點的沉浸式數位藝術展覽，討論世界可以...",
-   "price": "",
-   "organizer": "嘉義市立美術館",
-   "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=940520",
-   "ticket": "",
-   "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/Exhibitions/20260420153818585408@710x470.png",
-   "source": "嘉義市立美術館官網・當期展覽",
-   "job": "美術館・當期展覽"
-  },
-  {
    "venue": "嘉義市立博物館",
    "hall": "1樓特展廳",
    "category": "特展",
@@ -156,7 +139,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f11%2f29&EndDate=2026%2f11%2f29&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f11%2f30&EndDate=2026%2f11%2f30&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
