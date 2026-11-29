@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>嘉義藝文活動總表｜四館演出・展覽・活動</title>
+<meta name="description" content="彙整嘉義縣表演藝術中心、嘉義市文化中心音樂廳、嘉義市立博物館、嘉義市立美術館的演出、展覽與活動。">
+<style>
+:root{
+  --bg:#f6f2ea; --paper:#fffdf8; --ink:#1f1b16; --muted:#6d655a; --line:#e3dacb;
+  --accent:#b4441f; --accent-soft:#f3e1d6;
+  --v1:#2f5d50; --v2:#8a3b2e; --v3:#3d4f7c; --v4:#8a6a1f;
+  --serif:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU",serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#171512;--paper:#211e1a;--ink:#efe8dc;--muted:#a59b8c;--line:#3a342c;
+    --accent:#e07a52;--accent-soft:#3a2a22;--v1:#7fbfa9;--v2:#e09a8c;--v3:#9eb2e6;--v4:#e0c27a;}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header.top{padding:48px 0 20px;border-bottom:2px solid var(--ink)}
+.kicker{font-size:13px;letter-spacing:.2em;color:var(--accent);font-weight:700}
+h1{font-family:var(--serif);font-size:clamp(30px,5vw,48px);margin:6px 0 8px;line-height:1.2;font-weight:900}
+.sub{color:var(--muted);margin:0;max-width:720px}
+.meta{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.meta b{color:var(--ink)}
+
+.controls{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 12px;border-bottom:1px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.row:last-child{margin-bottom:0}
+.label{font-size:12px;color:var(--muted);width:44px;flex:none;font-weight:700}
+.chip{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:5px 12px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.chip .dot{width:8px;height:8px;border-radius:50%}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip:focus-visible,input:focus-visible,select:focus-visible,th button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input[type=search],input[type=date],select{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+input[type=search]{flex:1;min-width:200px}
+.count{margin-left:auto;font-size:14px;color:var(--muted)}
+.count b{color:var(--accent);font-size:18px}
+
+table{width:100%;border-collapse:collapse;margin:18px 0 40px;background:var(--paper);border:1px solid var(--line)}
+thead th{text-align:left;font-size:13px;color:var(--muted);border-bottom:2px solid var(--ink);padding:0;white-space:nowrap;background:var(--paper)}
+th button{all:unset;cursor:pointer;display:block;padding:10px 12px;font-weight:700}
+th button::after{content:" ↕";opacity:.35}
+th[aria-sort="ascending"] button::after{content:" ↑";opacity:1;color:var(--accent)}
+th[aria-sort="descending"] button::after{content:" ↓";opacity:1;color:var(--accent)}
+th.nosort{padding:10px 12px;font-weight:700}
+tbody td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:14px}
+tbody tr:hover{background:color-mix(in srgb,var(--accent-soft) 40%,transparent)}
+.venue{min-width:150px;font-weight:700;display:flex;gap:8px;align-items:flex-start}
+.venue .bar{width:4px;align-self:stretch;border-radius:2px;flex:none}
+.hall{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.when{white-space:nowrap;font-variant-numeric:tabular-nums}
+.when .wk{color:var(--muted);font-size:12px}
+.title{font-family:var(--serif);font-size:16px;font-weight:700;line-height:1.45}
+.title a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+.title a:hover{color:var(--accent);border-color:var(--accent)}
+.badges{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
+.b{font-size:12px;padding:1px 8px;border-radius:4px;background:var(--accent-soft);color:var(--accent);font-weight:700}
+.b.cat{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:400}
+.b.now{background:#2f7d4f;color:#fff}
+.b.today{background:var(--accent);color:#fff}
+.intro{color:var(--muted);max-width:440px}
+.intro p{margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.intro.open p{display:block}
+.more{all:unset;cursor:pointer;color:var(--accent);font-size:13px;margin-top:4px;display:inline-block}
+.org{font-size:12px;color:var(--muted);margin-top:6px}
+.thumb{width:84px;height:60px;object-fit:cover;border-radius:4px;background:var(--line);display:block}
+.links a{display:inline-block;font-size:13px;color:var(--accent);margin-right:8px;white-space:nowrap}
+.empty{padding:60px 20px;text-align:center;color:var(--muted)}
+
+footer{border-top:2px solid var(--ink);padding:24px 0 60px;font-size:13px;color:var(--muted)}
+footer ul{padding-left:18px;margin:8px 0}
+footer .ok{color:#2f7d4f}.bad{color:var(--accent)}
+
+@media (max-width:820px){
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  table{border:none;background:none}
+  tbody tr{background:var(--paper);border:1px solid var(--line);border-radius:10px;margin-bottom:14px;padding:14px;display:grid;grid-template-columns:1fr auto;gap:6px 12px}
+  tbody td{border:none;padding:0}
+  td.c-title{grid-column:1;grid-row:1}
+  td.c-img{grid-column:2;grid-row:1}
+  .thumb{width:72px;height:72px}
+  td.c-intro,td.c-links{grid-column:1/3}
+  .intro{max-width:none}
+  .label{width:100%}
+  .controls{position:static}
+  #venues,#cats,#ranges{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:2px;scrollbar-width:none}
+  .chip{flex:none}
+  input[type=date]{flex:1;min-width:0}
+  .sortm{display:flex!important}
+  .sortm .label{width:auto}
+}
+.sortm{display:none;gap:8px;align-items:center}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="kicker">CHIAYI ARTS CALENDAR</div>
+  <h1>嘉義藝文活動總表</h1>
+  <p class="sub">嘉義縣表演藝術中心、嘉義市文化中心音樂廳、嘉義市立博物館、嘉義市立美術館的演出、展覽與活動，集中在一張表。點欄位標題即可排序。</p>
+  <div class="meta"><span>資料更新：<b id="updated">—</b></span><span>收錄：<b id="total">—</b> 筆</span><span>只列出尚未結束的活動</span></div>
+</div></header>
+
+<div class="controls"><div class="wrap">
+  <div class="row"><span class="label">場地</span><div id="venues" class="row" style="margin:0"></div></div>
+  <div class="row"><span class="label">類型</span><div id="cats" class="row" style="margin:0"></div></div>
+  <div class="row"><span class="label">日期</span>
+    <div id="ranges" class="row" style="margin:0"></div>
+    <input type="date" id="from" aria-label="開始日期"> <span>～</span> <input type="date" id="to" aria-label="結束日期">
+  </div>
+  <div class="row">
+    <input type="search" id="q" placeholder="搜尋活動名稱、簡介、主辦單位…" aria-label="關鍵字搜尋">
+    <span class="sortm"><span class="label">排序</span>
+      <select id="sortSel" aria-label="排序方式">
+        <option value="time:1">時間（近→遠）</option><option value="time:-1">時間（遠→近）</option>
+        <option value="venue:1">場地</option><option value="title:1">活動名稱</option><option value="cat:1">類型</option>
+      </select></span>
+    <span class="count">符合 <b id="shown">0</b> 筆</span>
+  </div>
+</div></div>
+
+<main class="wrap">
+  <table aria-describedby="shown">
+    <thead><tr>
+      <th class="nosort"><span class="sr" style="position:absolute;left:-9999px">圖片</span></th>
+      <th data-key="venue"><button>場地</button></th>
+      <th data-key="time" aria-sort="ascending"><button>時間</button></th>
+      <th data-key="title"><button>活動名稱</button></th>
+      <th class="nosort">活動簡介</th>
+      <th class="nosort">連結</th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <div id="empty" class="empty" hidden>沒有符合條件的活動，試試放寬篩選。</div>
+</main>
+
+<footer><div class="wrap">
+  <b>資料來源</b>
+  <ul>
+    <li>嘉義縣表演藝術中心、嘉義市文化中心音樂廳：文化部「文化活動」開放資料，簡介與圖片取自各節目售票頁</li>
+    <li>嘉義市立美術館：官網「當期展覽」「新展預告」「活動及推廣」</li>
+    <li>嘉義市立博物館：官網「當期特展」「特展預告」「活動報名」「常設展」</li>
+  </ul>
+  <div id="srcstat"></div>
+  <p>本頁為自動整理，時間、票價與場次以各場館及售票系統公告為準。</p>
+</div></footer>
+
+<script>
+const VENUES=[
+  {name:"嘉義縣表演藝術中心",short:"縣表藝中心",color:"var(--v1)"},
+  {name:"嘉義市文化中心音樂廳",short:"市文化中心音樂廳",color:"var(--v2)"},
+  {name:"嘉義市立博物館",short:"市立博物館",color:"var(--v3)"},
+  {name:"嘉義市立美術館",short:"市立美術館",color:"var(--v4)"},
+];
+const WD="日一二三四五六";
+const pad=n=>String(n).padStart(2,"0");
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const today=iso(new Date());
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const state={venues:new Set(),cats:new Set(),range:"all",from:"",to:"",q:"",key:"time",dir:1};
+let EVENTS=[];
+
+function dayOf(s){return (s||"").slice(0,10)}
+function lastDay(e){return dayOf(e.end)||dayOf(e.start)}
+function fmtDay(s){if(!s)return"";const d=new Date(s.slice(0,10)+"T00:00");return `${d.getFullYear()}/${pad(d.getMonth()+1)}/${pad(d.getDate())}<span class="wk">（${WD[d.getDay()]}）</span>`}
+function whenHTML(e){
+  if(!e.start) return "常設展出";
+  if(!e.allDay) return `${fmtDay(e.start)}<br>${e.start.slice(11,16)}${e.end&&dayOf(e.end)===dayOf(e.start)?"–"+e.end.slice(11,16):""}`;
+  if(!e.end||e.end===e.start) return fmtDay(e.start);
+  return `${fmtDay(e.start)}<br>～ ${fmtDay(e.end)}`;
+}
+function status(e){
+  if(!e.start) return "";
+  const a=dayOf(e.start),b=lastDay(e);
+  if(a===today&&b===today) return '<span class="b today">今天</span>';
+  if(a<=today&&today<=b) return '<span class="b now">進行中</span>';
+  const diff=(new Date(a)-new Date(today))/864e5;
+  if(diff<=7) return '<span class="b">7 天內</span>';
+  return "";
+}
+// 時間排序：已開始的展覽以「今天」計，常設展排最後
+function timeKey(e){if(!e.start)return "9999";const a=dayOf(e.start);return (a<today?today+" 00:00":e.start.replace("T"," ").padEnd(16,"0"))}
+function overlaps(e,from,to){
+  if(!e.start) return true;
+  const a=dayOf(e.start),b=lastDay(e);
+  return (!from||b>=from)&&(!to||a<=to);
+}
+function rangeDates(r){
+  const d=new Date(today+"T00:00");
+  if(r==="week"){const end=new Date(d);end.setDate(d.getDate()+(7-d.getDay())%7);return [today,iso(end)]}
+  if(r==="weekend"){const s=new Date(d);const dow=d.getDay();s.setDate(d.getDate()+(dow===0?-1:6-dow));const e=new Date(s);e.setDate(s.getDate()+1);return [iso(s)<today?today:iso(s),iso(e)]}
+  if(r==="month"){const e=new Date(d.getFullYear(),d.getMonth()+1,0);return [today,iso(e)]}
+  if(r==="next30"){const e=new Date(d);e.setDate(d.getDate()+30);return [today,iso(e)]}
+  return ["",""];
+}
+
+function chips(el,items,set,onChange){
+  el.innerHTML="";
+  const all=document.createElement("button");all.className="chip";all.textContent="全部";
+  all.setAttribute("aria-pressed",set.size===0);
+  all.onclick=()=>{set.clear();onChange()};el.append(all);
+  for(const it of items){
+    const b=document.createElement("button");b.className="chip";
+    b.innerHTML=(it.color?`<span class="dot" style="background:${it.color}"></span>`:"")+esc(it.label)+`<span style="opacity:.55;font-size:12px">${it.n}</span>`;
+    b.setAttribute("aria-pressed",set.has(it.value));
+    b.onclick=()=>{set.has(it.value)?set.delete(it.value):set.add(it.value);onChange()};
+    el.append(b);
+  }
+}
+function renderControls(){
+  const vc={},cc={};EVENTS.forEach(e=>{vc[e.venue]=(vc[e.venue]||0)+1;cc[e.category]=(cc[e.category]||0)+1});
+  chips(document.getElementById("venues"),VENUES.map(v=>({value:v.name,label:v.short,color:v.color,n:vc[v.name]||0})),state.venues,update);
+  chips(document.getElementById("cats"),Object.keys(cc).sort((a,b)=>cc[b]-cc[a]).map(c=>({value:c,label:c,n:cc[c]})),state.cats,update);
+  const R=document.getElementById("ranges");R.innerHTML="";
+  [["all","全部"],["weekend","本週末"],["week","本週"],["month","本月"],["next30","未來 30 天"]].forEach(([k,l])=>{
+    const b=document.createElement("button");b.className="chip";b.textContent=l;b.setAttribute("aria-pressed",state.range===k);
+    b.onclick=()=>{state.range=k;const [f,t]=rangeDates(k);state.from=f;state.to=t;document.getElementById("from").value=f;document.getElementById("to").value=t;update()};
+    R.append(b);
+  });
+}
+function update(){
+  renderControls();
+  const q=state.q.trim().toLowerCase();
+  let list=EVENTS.filter(e=>
+    (!state.venues.size||state.venues.has(e.venue))&&
+    (!state.cats.size||state.cats.has(e.category))&&
+    overlaps(e,state.from,state.to)&&
+    (!q||[e.title,e.intro,e.organizer,e.hall,e.venue].join(" ").toLowerCase().includes(q)));
+  const vi=n=>VENUES.findIndex(v=>v.name===n);
+  const key={time:timeKey,venue:e=>vi(e.venue)+"|"+timeKey(e),title:e=>e.title,cat:e=>e.category+"|"+timeKey(e)}[state.key];
+  list.sort((a,b)=>{const x=key(a),y=key(b);return (x<y?-1:x>y?1:0)*state.dir||timeKey(a).localeCompare(timeKey(b))});
+  document.querySelectorAll("th[data-key]").forEach(th=>th.setAttribute("aria-sort",th.dataset.key===state.key?(state.dir>0?"ascending":"descending"):"none"));
+  document.getElementById("sortSel").value=`${state.key}:${state.dir}`;
+  document.getElementById("shown").textContent=list.length;
+  document.getElementById("empty").hidden=list.length>0;
+  document.getElementById("rows").innerHTML=list.map(e=>{
+    const v=VENUES.find(x=>x.name===e.venue)||{color:"var(--muted)"};
+    const links=[e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">詳細資訊 ↗</a>`:"",
+      e.ticket&&e.ticket!==e.url?`<a href="${esc(e.ticket)}" target="_blank" rel="noopener">購票 ↗</a>`:""].join("");
+    return `<tr>
+      <td class="c-img">${e.image?`<img class="thumb" loading="lazy" src="${esc(e.image)}" alt="" onerror="this.remove()">`:""}</td>
+      <td><div class="venue"><span class="bar" style="background:${v.color}"></span><span>${esc(e.venue)}${e.hall?`<span class="hall">${esc(e.hall)}</span>`:""}</span></div></td>
+      <td class="when">${whenHTML(e)}</td>
+      <td class="c-title"><div class="title">${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>`:esc(e.title)}</div>
+        <div class="badges">${status(e)}<span class="b cat">${esc(e.category)}</span>${e.price?`<span class="b cat">${/^\d/.test(e.price)?"NT$ "+esc(e.price):esc(e.price)}</span>`:""}</div>
+        ${e.organizer?`<div class="org">主辦：${esc(e.organizer)}</div>`:""}</td>
+      <td class="c-intro"><div class="intro">${e.intro?`<p>${esc(e.intro)}</p>${e.intro.length>70?'<button class="more">展開</button>':""}`:'<p style="opacity:.6">（來源未提供簡介）</p>'}</div></td>
+      <td class="c-links links">${links}</td></tr>`;
+  }).join("");
+}
+document.getElementById("rows").addEventListener("click",ev=>{
+  const b=ev.target.closest(".more");if(!b)return;
+  const box=b.parentElement;box.classList.toggle("open");b.textContent=box.classList.contains("open")?"收合":"展開";
+});
+document.querySelectorAll("th[data-key] button").forEach(b=>b.onclick=()=>{
+  const k=b.parentElement.dataset.key;
+  if(state.key===k)state.dir*=-1;else{state.key=k;state.dir=1}
+  update();
+});
+document.getElementById("sortSel").onchange=e=>{const [k,d]=e.target.value.split(":");state.key=k;state.dir=+d;update()};
+document.getElementById("q").oninput=e=>{state.q=e.target.value;update()};
+["from","to"].forEach(id=>document.getElementById(id).onchange=e=>{state[id]=e.target.value;state.range="custom";update()});
+
+fetch("events.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  EVENTS=d.events;
+  document.getElementById("updated").textContent=d.updated;
+  document.getElementById("total").textContent=EVENTS.length;
+  document.getElementById("srcstat").innerHTML="本次抓取："+d.sources.map(s=>
+    `<span class="${s.ok?"ok":"bad"}">${esc(s.source)} ${s.ok?s.count+" 筆":"暫時抓不到"+(s.kept?"（沿用上次 "+s.kept+" 筆）":"")}</span>`).join("　");
+  update();
+}).catch(()=>{document.getElementById("empty").hidden=false;document.getElementById("empty").textContent="資料載入失敗，請稍後重新整理。"});
+</script>
+</body>
+</html>
