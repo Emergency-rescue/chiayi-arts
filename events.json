@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 08:34",
+ "updated": "2026-11-30 09:09",
  "sources": [
   {
    "source": "OPENTIX",
@@ -9,9 +9,7 @@
   {
    "source": "文化部開放資料",
    "ok": true,
-   "count": 3,
-   "warn": true,
-   "kept": 21
+   "count": 3
   },
   {
    "source": "ACCUPASS",
@@ -59,9 +57,7 @@
    "count": 3
   }
  ],
- "warnings": [
-  "文化部開放資料：這次只抓到 3 筆尚未結束的活動，上次有 23 筆，疑似對方資料不完整或網站改版，已先補回上次的 21 筆"
- ],
+ "warnings": [],
  "events": [
   {
    "venue": "嘉義市立博物館",
@@ -370,23 +366,6 @@
    "job": "OPENTIX"
   },
   {
-   "venue": "嘉義市文化中心音樂廳",
-   "hall": "音樂廳",
-   "category": "親子",
-   "title": "銀河谷音劇團《屁屁偵探》南方島嶼的神秘遺跡",
-   "start": "2026-12-12 19:30",
-   "end": "2026-12-12 20:55",
-   "allDay": false,
-   "intro": "銀河谷音劇團LINE好友88折！→請到LINE輸入「好友」索取：http://nav.cx/iF5cjjh劇場限定！全新案件 × 原創故事🔥重磅登台！海外首演第一站11月7日起，全台盛大巡演華麗登場！超人氣推理卡通搬上大舞台！「嗯哼，有可疑的味道。」全場互動預備！請化身為小偵探🔍和屁屁偵探一起完美破案！◆ 演 出 介 紹 ◆某天，屁屁偵探和布朗",
-   "price": "",
-   "organizer": "銀河谷音劇團",
-   "url": "https://www.opentix.life/program/2086734015886159873",
-   "ticket": "https://www.opentix.life/program/2086734015886159873",
-   "image": "https://s3.resource.opentix.life/upload/program/1786526651295vsgYDdOUaY.jpeg",
-   "source": "文化部文化活動開放資料",
-   "job": "文化部開放資料"
-  },
-  {
    "venue": "嘉義縣表演藝術中心",
    "hall": "實驗劇場",
    "category": "戲劇",
@@ -569,7 +548,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1795998883",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796000973",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -586,7 +565,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1795998883",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796000973",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -603,7 +582,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1795998883",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796000973",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -620,7 +599,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1795998883",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796000973",
    "source": "神韻官網",
    "job": "神韻官網"
   },
