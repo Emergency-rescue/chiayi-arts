@@ -74,6 +74,8 @@ tbody tr:hover{background:color-mix(in srgb,var(--accent-soft) 40%,transparent)}
 footer{border-top:2px solid var(--ink);padding:24px 0 60px;font-size:13px;color:var(--muted)}
 footer ul{padding-left:18px;margin:8px 0}
 footer .ok{color:#2f7d4f}.bad{color:var(--accent)}
+.warnbox{margin:10px 0;padding:10px 14px;border-left:3px solid var(--accent);background:rgba(200,80,40,.07)}
+.warnbox ul{margin:4px 0}
 
 @media (max-width:820px){
   table,thead,tbody,tr,td{display:block}
@@ -141,11 +143,12 @@ footer .ok{color:#2f7d4f}.bad{color:var(--accent)}
 <footer><div class="wrap">
   <b>資料來源</b>
   <ul>
-    <li>嘉義縣表演藝術中心、嘉義市文化中心音樂廳：文化部「文化活動」開放資料，簡介與圖片取自各節目售票頁</li>
+    <li>嘉義縣表演藝術中心、嘉義市文化中心音樂廳：OPENTIX 售票系統、文化部「文化活動」開放資料、ACCUPASS 活動通、神韻官網</li>
     <li>嘉義市立美術館：官網「當期展覽」「新展預告」「活動及推廣」</li>
     <li>嘉義市立博物館：官網「當期特展」「特展預告」「活動報名」「常設展」</li>
   </ul>
   <div id="srcstat"></div>
+  <div id="warnbox" class="warnbox" hidden></div>
   <p>本頁為自動整理，時間、票價與場次以各場館及售票系統公告為準。</p>
 </div></footer>
 
@@ -270,7 +273,10 @@ fetch("events.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   document.getElementById("updated").textContent=d.updated;
   document.getElementById("total").textContent=EVENTS.length;
   document.getElementById("srcstat").innerHTML="本次抓取："+d.sources.map(s=>
-    `<span class="${s.ok?"ok":"bad"}">${esc(s.source)} ${s.ok?s.count+" 筆":"暫時抓不到"+(s.kept?"（沿用上次 "+s.kept+" 筆）":"")}</span>`).join("　");
+    `<span class="${s.ok&&!s.warn?"ok":"bad"}">${esc(s.source)} ${!s.ok?"暫時抓不到"+(s.kept?"（沿用上次 "+s.kept+" 筆）":""):s.warn?s.count+" 筆，筆數異常（補回上次 "+s.kept+" 筆）":s.count+" 筆"}</span>`).join("　");
+  const w=d.warnings||[];
+  if(w.length){const box=document.getElementById("warnbox");box.hidden=false;
+    box.innerHTML="<b>資料來源狀況提醒</b><ul>"+w.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>";}
   update();
 }).catch(()=>{document.getElementById("empty").hidden=false;document.getElementById("empty").textContent="資料載入失敗，請稍後重新整理。"});
 </script>
