@@ -34,3 +34,13 @@ jobs:
             git commit -m "更新活動資料 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
             git push
           fi
+      # 有任何來源失敗、筆數暴跌或某館沒資料時，讓這次執行顯示紅色叉叉，
+      # GitHub 就會寄 email 通知（資料已經照常存好，這一步只是用來提醒）
+      - name: 檢查資料來源是否異常
+        if: always()
+        run: |
+          if [ -s alert.txt ]; then
+            while IFS= read -r line; do echo "::error::$line"; done < alert.txt
+            exit 1
+          fi
+          echo "所有來源正常"
