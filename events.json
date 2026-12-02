@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 07:25",
+ "updated": "2026-12-02 08:00",
  "sources": [
   {
    "source": "OPENTIX",
@@ -23,33 +23,39 @@
   },
   {
    "source": "美術館・當期展覽",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 2
   },
   {
    "source": "美術館・新展預告",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 0
   },
   {
    "source": "美術館・活動",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 2
   },
   {
    "source": "博物館・當期特展",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 1
   },
   {
    "source": "博物館・特展預告",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 0
   },
   {
    "source": "博物館・活動 p1",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 0
   },
   {
    "source": "博物館・常設展",
@@ -57,7 +63,14 @@
    "count": 3
   }
  ],
- "warnings": [],
+ "warnings": [
+  "美術館・當期展覽：抓取失敗（<urlopen error timed out>），先沿用上次的 2 筆",
+  "美術館・新展預告：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
+  "美術館・活動：抓取失敗（<urlopen error timed out>），先沿用上次的 2 筆",
+  "博物館・當期特展：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
+  "博物館・特展預告：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
+  "博物館・活動 p1：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆"
+ ],
  "events": [
   {
    "venue": "嘉義市立博物館",
@@ -565,7 +578,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796081126",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796169641",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -582,7 +595,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796081126",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796169641",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -599,7 +612,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796081126",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796169641",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -616,7 +629,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796081126",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796169641",
    "source": "神韻官網",
    "job": "神韻官網"
   },
