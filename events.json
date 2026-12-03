@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03 08:08",
+ "updated": "2026-12-04 07:58",
  "sources": [
   {
    "source": "OPENTIX",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "source": "文化部開放資料",
@@ -24,7 +24,7 @@
   {
    "source": "美術館・當期展覽",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "source": "美術館・新展預告",
@@ -155,7 +155,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f03&EndDate=2026%2f12%2f03&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f04&EndDate=2026%2f12%2f04&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -213,21 +213,21 @@
    "job": "美術館・活動"
   },
   {
-   "venue": "嘉義市文化中心音樂廳",
-   "hall": "音樂廳",
-   "category": "音樂",
-   "title": "2026嘉大樂集-歲末慶典",
-   "start": "2026-12-03 19:30",
-   "end": "2026-12-03 21:00",
-   "allDay": false,
-   "intro": "本場音樂會以「歲末慶典」為主題，邀請觀眾共赴一場融合古典優雅與歡慶氛圍的音樂饗宴。 上半場以史特拉汶斯基《敦巴頓橡樹園》揭開序幕，展現新古典主義的獨特魅力；接續由莫札特《降E大調協奏交響曲》，特別邀請小提琴獨奏家謝士雲教授與中提琴獨奏家潘世洵教授攜手演出，呈現細膩動人的音樂對話。 下半場由拉威爾《波麗露》帶來層層堆疊的聽覺震撼，隨後以《藍色多瑙河》、《風流寡婦》圓舞曲及《雷電波卡舞曲》，營造華麗歡騰的節慶氛圍。 誠摯邀請您與我們相聚音樂…",
-   "price": "100",
-   "organizer": "國立嘉義大學",
-   "url": "https://www.opentix.life/event/2115713402716119041",
-   "ticket": "https://www.opentix.life/event/2115713402716119041",
-   "image": "https://s3.resource.opentix.life/upload/program/1794203949454IS0NmCGT4N.jpeg",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "venue": "嘉義市立美術館",
+   "hall": "嘉義市立美術館 4樓文化沙龍",
+   "category": "展覽",
+   "title": "《鬧熱滾滾咱的城市》 2026 校園藝術扎根計畫成果展",
+   "start": "2026-12-01",
+   "end": "2026-12-13",
+   "allDay": true,
+   "intro": "本展為嘉義市立美術館2026年校園藝術扎根計畫之學生創作成果展。 今年度以《鬧熱滾滾咱的城市》（lāu-lit-kún-k&...",
+   "price": "",
+   "organizer": "嘉義市立美術館",
+   "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=960704",
+   "ticket": "",
+   "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/960704/45ae253f-3663-46ed-b557-5b67dfdca7c2@710x470.jpg",
+   "source": "嘉義市立美術館官網・當期展覽",
+   "job": "美術館・當期展覽"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -548,7 +548,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796256492",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796342330",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -565,7 +565,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796256492",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796342330",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -582,7 +582,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796256492",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796342330",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -599,7 +599,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796256492",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796342330",
    "source": "神韻官網",
    "job": "神韻官網"
   },
