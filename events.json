@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 08:00",
+ "updated": "2026-12-03 08:08",
  "sources": [
   {
    "source": "OPENTIX",
@@ -14,7 +14,7 @@
   {
    "source": "ACCUPASS",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "source": "神韻官網",
@@ -23,39 +23,33 @@
   },
   {
    "source": "美術館・當期展覽",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 2
+   "ok": true,
+   "count": 2
   },
   {
    "source": "美術館・新展預告",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 0
+   "ok": true,
+   "count": 0
   },
   {
    "source": "美術館・活動",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 2
+   "ok": true,
+   "count": 4
   },
   {
    "source": "博物館・當期特展",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 1
+   "ok": true,
+   "count": 1
   },
   {
    "source": "博物館・特展預告",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 0
+   "ok": true,
+   "count": 0
   },
   {
    "source": "博物館・活動 p1",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 0
+   "ok": true,
+   "count": 10
   },
   {
    "source": "博物館・常設展",
@@ -63,14 +57,7 @@
    "count": 3
   }
  ],
- "warnings": [
-  "美術館・當期展覽：抓取失敗（<urlopen error timed out>），先沿用上次的 2 筆",
-  "美術館・新展預告：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
-  "美術館・活動：抓取失敗（<urlopen error timed out>），先沿用上次的 2 筆",
-  "博物館・當期特展：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
-  "博物館・特展預告：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
-  "博物館・活動 p1：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆"
- ],
+ "warnings": [],
  "events": [
   {
    "venue": "嘉義市立博物館",
@@ -168,7 +155,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f01&EndDate=2026%2f12%2f01&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f03&EndDate=2026%2f12%2f03&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -224,23 +211,6 @@
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14832/942163/00eb6397-fb17-4bab-a8ac-05022c521c51@710x470.png",
    "source": "嘉義市立美術館官網・活動及推廣",
    "job": "美術館・活動"
-  },
-  {
-   "venue": "嘉義縣表演藝術中心",
-   "hall": "實驗劇場",
-   "category": "活動",
-   "title": "正義大寶 JAM - Reggae Toad重奏團 x 黑八寶流行&爵士樂團 x My Jazz Time爵士樂團 x 中正大學爵士樂社",
-   "start": "2026-12-02 19:30",
-   "end": "2026-12-02 21:30",
-   "allDay": false,
-   "intro": "《正義大寶 Jam》2026 嘉義爵士音樂會將於 2026 年 12 月 2 日於嘉義縣表演藝術中心實驗劇場登場，由明旺藝術工作室與 REGGAE TOAD 重奏團共同策劃。活動以「打造你的最佳戰場」為主題，將熱血騎士的戰鬥意象融入爵士樂的即興精神，呈現樂手之間充滿張力的音樂對話與即時碰撞。 無論是爵士樂愛好者、現場音樂愛好者，或是第一次接觸爵士樂的觀眾，都能在《正義大寶 Jam》中感受不同於傳統音樂會的現場體驗。",
-   "price": "",
-   "organizer": "明旺藝術",
-   "url": "https://www.accupass.com/event/2609201419551900164429",
-   "ticket": "https://www.accupass.com/event/2609201419551900164429",
-   "image": "https://static.accupass.com/eventbanner/2609240734382069729605.jpg",
-   "source": "ACCUPASS 活動通",
-   "job": "ACCUPASS"
   },
   {
    "venue": "嘉義市文化中心音樂廳",
@@ -578,7 +548,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796169641",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796256492",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -595,7 +565,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796169641",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796256492",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -612,7 +582,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796169641",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796256492",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -629,7 +599,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796169641",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796256492",
    "source": "神韻官網",
    "job": "神韻官網"
   },
