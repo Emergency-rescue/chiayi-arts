@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-04 07:58",
+ "updated": "2026-12-05 07:09",
  "sources": [
   {
    "source": "OPENTIX",
    "ok": true,
-   "count": 22
+   "count": 26
   },
   {
    "source": "文化部開放資料",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 2
   },
   {
    "source": "ACCUPASS",
@@ -57,7 +58,9 @@
    "count": 3
   }
  ],
- "warnings": [],
+ "warnings": [
+  "文化部開放資料：抓取失敗（<urlopen error timed out>），先沿用上次的 2 筆"
+ ],
  "events": [
   {
    "venue": "嘉義市立博物館",
@@ -155,7 +158,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f04&EndDate=2026%2f12%2f04&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f05&EndDate=2026%2f12%2f05&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -400,6 +403,40 @@
    "job": "OPENTIX"
   },
   {
+   "venue": "嘉義市文化中心音樂廳",
+   "hall": "音樂廳",
+   "category": "音樂",
+   "title": "2026嘉義市國際管樂節-日本早稻田大學爵士大樂隊",
+   "start": "2026-12-20 14:30",
+   "end": "2026-12-20 16:30",
+   "allDay": false,
+   "intro": "早稻田大學爵士大樂隊（通稱「早稻田 High Society / WASEDA HISO」）創立於 1955 年，是代表日本的頂尖大學大樂團之一。WASEDA HISO承襲了 70 多年來的悠久傳統，至今仍由熱愛爵士樂的在校生們持續進行活躍的音樂活動。 WASEDA HISO演奏的曲風相當廣泛，從葛倫‧米勒（Glenn Miller）、杜克‧艾靈頓（Duke Ellington）、班尼‧古德曼或考特‧貝西（Count Basie）等經典…",
+   "price": "200–500",
+   "organizer": "嘉義市政府文化局",
+   "url": "https://www.opentix.life/event/2118270559072845825",
+   "ticket": "https://www.opentix.life/event/2118270559072845825",
+   "image": "https://s3.resource.opentix.life/upload/program/1795054612638pGMbXRWOe7.jpeg",
+   "source": "OPENTIX 兩廳院售票",
+   "job": "OPENTIX"
+  },
+  {
+   "venue": "嘉義市文化中心音樂廳",
+   "hall": "音樂廳",
+   "category": "音樂",
+   "title": "2026嘉義市國際管樂節-美國德州三一大學交響管樂團",
+   "start": "2026-12-20 19:30",
+   "end": "2026-12-20 21:30",
+   "allDay": false,
+   "intro": "美國德州三一大學是一所位於德克薩斯州聖安東尼奧市的博雅文理學府。校內約有 2,500 名大學生，來自不同的種族、宗教背景及多元的社經階層。平均班級人數為 20 人，且 97% 的專任教師擁有博士學位。 音樂系每學期為約 450 名學生提供樂團合奏、課程及個人指導。演出團體包括：交響管樂團（The Symphonic Wind Ensemble）、爵士樂團、長笛合奏團、打擊樂團、木管五重奏、交響樂團、手鐘樂團以及三個獨立的手風琴/合唱團（…",
+   "price": "200–500",
+   "organizer": "嘉義市政府文化局",
+   "url": "https://www.opentix.life/event/2118260772912214017",
+   "ticket": "https://www.opentix.life/event/2118260772912214017",
+   "image": "https://s3.resource.opentix.life/upload/program/1795054664158LKWzc2oLsC.jpeg",
+   "source": "OPENTIX 兩廳院售票",
+   "job": "OPENTIX"
+  },
+  {
    "venue": "嘉義縣表演藝術中心",
    "hall": "演藝廳",
    "category": "音樂",
@@ -412,7 +449,41 @@
    "organizer": "九天民俗技藝團",
    "url": "https://www.opentix.life/event/2125767392604741633",
    "ticket": "https://www.opentix.life/event/2125767392604741633",
-   "image": "https://s3.resource.opentix.life/upload/program/1795657341724HNfwoX4q1X.png",
+   "image": "https://s3.resource.opentix.life/upload/program/1796369119389sLf9Qx4bZw.png",
+   "source": "OPENTIX 兩廳院售票",
+   "job": "OPENTIX"
+  },
+  {
+   "venue": "嘉義市文化中心音樂廳",
+   "hall": "音樂廳",
+   "category": "音樂",
+   "title": "2026嘉義市國際管樂節-日本八王子學園八王子高等學校吹奏樂部",
+   "start": "2026-12-21 19:30",
+   "end": "2026-12-21 21:30",
+   "allDay": false,
+   "intro": "八王子學園八王子高等學校管樂團（通稱：八學吹部）以東京都八王子市為據點展開活動，秉持著傳承50多年的傳統座右銘——「能歌、善舞、精於演奏的樂團」，每天充滿活力地投入練習與各項活動。本學年度，樂團全體團員多達220人，將以熱情洋溢、充滿能量的演出，帶來直擊人心、震撼全場的精彩舞臺。 無論是定期演奏會、社區巡演或學園祭，八學吹部始終以「讓觀眾從心底樂在其中」為首要目標。除了傳統的坐姿演奏（Sit-down Concert），樂團也呈獻行進管…",
+   "price": "200–500",
+   "organizer": "嘉義市政府文化局",
+   "url": "https://www.opentix.life/event/2118541754777317377",
+   "ticket": "https://www.opentix.life/event/2118541754777317377",
+   "image": "https://s3.resource.opentix.life/upload/program/1795054698179n6cM8kRS43.jpeg",
+   "source": "OPENTIX 兩廳院售票",
+   "job": "OPENTIX"
+  },
+  {
+   "venue": "嘉義市文化中心音樂廳",
+   "hall": "音樂廳",
+   "category": "音樂",
+   "title": "2026嘉義市國際管樂節-泰國拉維尼特邦卡奧管樂團",
+   "start": "2026-12-23 19:30",
+   "end": "2026-12-23 21:30",
+   "allDay": false,
+   "intro": "拉維尼特邦卡奧管樂團創立於1982年，最初由校長 Busaya Sakornwasri 為配合學校大樓落成典禮的皇家接待儀式而成立，並委任 Thawanchai Suanmonta 老師負責指導。自創立以來，樂團持續深耕管樂教育，逐步發展成為培育學生音樂才能的重要團隊。 1989年，樂團開始參加全國學生管樂大賽（國王盃組別），並於1993年勇奪第一名，獲頒泰王陛下的國王盃榮譽，展現出色的演奏實力。此後，學校歷任校長持續重視音樂教育的發展…",
+   "price": "200–500",
+   "organizer": "嘉義市政府文化局",
+   "url": "https://www.opentix.life/event/2118254361495748609",
+   "ticket": "https://www.opentix.life/event/2118254361495748609",
+   "image": "https://s3.resource.opentix.life/upload/program/1795054731060kYhsjD4gZB.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX"
   },
@@ -548,7 +619,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796342330",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796425764",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -565,7 +636,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796342330",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796425764",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -582,7 +653,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796342330",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796425764",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -599,7 +670,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796342330",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796425764",
    "source": "神韻官網",
    "job": "神韻官網"
   },
