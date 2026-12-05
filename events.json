@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-05 07:09",
+ "updated": "2026-12-06 06:59",
  "sources": [
   {
    "source": "OPENTIX",
    "ok": true,
-   "count": 26
+   "count": 23
   },
   {
    "source": "文化部開放資料",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 2
+   "ok": true,
+   "count": 26
   },
   {
    "source": "ACCUPASS",
@@ -29,8 +28,9 @@
   },
   {
    "source": "美術館・新展預告",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 0
   },
   {
    "source": "美術館・活動",
@@ -49,8 +49,9 @@
   },
   {
    "source": "博物館・活動 p1",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 0
   },
   {
    "source": "博物館・常設展",
@@ -59,7 +60,8 @@
   }
  ],
  "warnings": [
-  "文化部開放資料：抓取失敗（<urlopen error timed out>），先沿用上次的 2 筆"
+  "美術館・新展預告：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
+  "博物館・活動 p1：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆"
  ],
  "events": [
   {
@@ -158,7 +160,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f05&EndDate=2026%2f12%2f05&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f06&EndDate=2026%2f12%2f06&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -234,57 +236,6 @@
   },
   {
    "venue": "嘉義縣表演藝術中心",
-   "hall": "演藝廳",
-   "category": "戲劇",
-   "title": "義興閣掌中劇團《豆花公劇場版－拍斷手骨顛倒勇》",
-   "start": "2026-12-05 10:30",
-   "end": "2026-12-05 11:50",
-   "allDay": false,
-   "intro": "【節目介紹】 ★ 榮獲第36屆傳藝金曲獎－最佳編劇獎，並入圍第36屆傳藝金曲獎－最佳年度作品、最佳導演、最佳偶戲主演獎多項肯定！ ★ 2026 臺北兒童藝術節演出節目之一。 ★ 從Podcast到劇場！「豆花公劇場版」魔幻布袋戲震撼登場！ ★ 義興閣掌中劇團與編導鬼才葉志偉聯手打造，異想天開之作即將顛覆你的宇宙觀！ 布袋戲 Podcast 明星「豆花公」走出聲音世界，再次登上劇場舞台！這回他要帶大家進入一場充滿奇幻與冒險的旅程！ 《豆花…",
-   "price": "500",
-   "organizer": "義興閣掌中劇團",
-   "url": "https://www.opentix.life/event/2072965831309205504",
-   "ticket": "https://www.opentix.life/event/2072965831309205504",
-   "image": "https://s3.resource.opentix.life/upload/program/1783068295949MxWC8eosFy.jpeg",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
-  },
-  {
-   "venue": "嘉義市文化中心音樂廳",
-   "hall": "音樂廳",
-   "category": "音樂",
-   "title": "《聲影、劇夢》",
-   "start": "2026-12-05 14:30",
-   "end": "2026-12-05 15:40",
-   "allDay": false,
-   "intro": "",
-   "price": "500",
-   "organizer": "",
-   "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1FRB84Q",
-   "ticket": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1FRB84Q",
-   "image": "",
-   "source": "文化部文化活動開放資料",
-   "job": "文化部開放資料"
-  },
-  {
-   "venue": "嘉義縣表演藝術中心",
-   "hall": "實驗劇場",
-   "category": "音樂",
-   "title": "《悲願》——聲音劇場",
-   "start": "2026-12-05 19:30",
-   "end": "2026-12-05 20:30",
-   "allDay": false,
-   "intro": "《悲願》——當鑼鼓震響宿命，神佛與凡人的靈魂對壘 百年世仇的兩座村落，在神像前劍拔弩張，在水源邊爭奪生存。 當信仰化為盲從，貪婪點燃了仇恨的業火，一場無可挽回的悲劇在懸崖邊悄然逼近。 然而，在命運的絕境之中，究竟是人心將世界推入深淵，還是慈悲能在煙硝與血色中迎來救贖？ 2026年全新製作 聲音劇場《悲願》，將傳統聲響結合當代詮釋，帶領觀眾走入一段交織著愛恨、宿命與自我叩問的傳奇。",
-   "price": "300–800",
-   "organizer": "嘉義民族管弦樂團",
-   "url": "https://www.opentix.life/event/2107661532009619457",
-   "ticket": "https://www.opentix.life/event/2107661532009619457",
-   "image": "https://s3.resource.opentix.life/upload/program/1791340462344shdF8WHYAy.png",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
-  },
-  {
-   "venue": "嘉義縣表演藝術中心",
    "hall": "實驗劇場",
    "category": "音樂",
    "title": "《悲願》——聲音劇場",
@@ -350,6 +301,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1786526651295vsgYDdOUaY.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX"
+  },
+  {
+   "venue": "嘉義市文化中心音樂廳",
+   "hall": "音樂廳",
+   "category": "親子",
+   "title": "銀河谷音劇團《屁屁偵探》南方島嶼的神秘遺跡",
+   "start": "2026-12-12 19:30",
+   "end": "2026-12-12 20:55",
+   "allDay": false,
+   "intro": "銀河谷音劇團LINE好友88折！→請到LINE輸入「好友」索取：http://nav.cx/iF5cjjh劇場限定！全新案件 × 原創故事🔥重磅登台！海外首演第一站11月7日起，全台盛大巡演華麗登場！超人氣推理卡通搬上大舞台！「嗯哼，有可疑的味道。」全場互動預備！請化身為小偵探🔍和屁屁偵探一起完美破案！◆ 演 出 介 紹 ◆某天，屁屁偵探和布朗",
+   "price": "",
+   "organizer": "銀河谷音劇團",
+   "url": "https://www.opentix.life/program/2086734015886159873",
+   "ticket": "https://www.opentix.life/program/2086734015886159873",
+   "image": "https://s3.resource.opentix.life/upload/program/1786526651295vsgYDdOUaY.jpeg",
+   "source": "文化部文化活動開放資料",
+   "job": "文化部開放資料"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -619,7 +587,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796425764",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796511541",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -636,7 +604,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796425764",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796511541",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -653,7 +621,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796425764",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796511541",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -670,7 +638,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796425764",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796511541",
    "source": "神韻官網",
    "job": "神韻官網"
   },
