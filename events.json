@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-10 07:22",
+ "updated": "2026-12-11 07:38",
  "sources": [
   {
    "source": "OPENTIX",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "source": "文化部開放資料",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 404: ",
+   "kept": 1
   },
   {
    "source": "ACCUPASS",
@@ -57,7 +58,9 @@
    "count": 3
   }
  ],
- "warnings": [],
+ "warnings": [
+  "文化部開放資料：抓取失敗（HTTP Error 404: ），先沿用上次的 1 筆"
+ ],
  "events": [
   {
    "venue": "嘉義市立博物館",
@@ -155,7 +158,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f10&EndDate=2026%2f12%2f10&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f11&EndDate=2026%2f12%2f11&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -260,23 +263,6 @@
    "url": "https://www.opentix.life/event/2039242432009113601",
    "ticket": "https://www.opentix.life/event/2039242432009113601",
    "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
-  },
-  {
-   "venue": "嘉義市文化中心音樂廳",
-   "hall": "音樂廳",
-   "category": "音樂",
-   "title": "NTSO樫本大進與國臺交室內樂音樂會",
-   "start": "2026-12-10 19:30",
-   "end": "2026-12-10 21:30",
-   "allDay": false,
-   "intro": "♦ 2026/07/29啟售，07/29會員先GO，08/03全民GO GO！*還沒加入會員？馬上加入！ ♦ 限時優惠：2026/08/07前快閃65折，各式套票6折限時熱賣。 NTSO 2026/27樂季 樫本大進與國臺交室內樂音樂會 Daishin Kashimoto & NTSO Chamber Music Concert 2026/12/10(四)19:30 嘉義市政府文化局音樂廳(嘉義市東區忠孝路275號) 2026/12/1…",
-   "price": "100–1,000",
-   "organizer": "國立臺灣交響樂團",
-   "url": "https://www.opentix.life/event/2079194709134209025",
-   "ticket": "https://www.opentix.life/event/2079194709134209025",
-   "image": "https://s3.resource.opentix.life/upload/program/17848596885793VIZYymMu6.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX"
   },
@@ -565,7 +551,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796858529",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796945915",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -582,7 +568,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796858529",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796945915",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -599,7 +585,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796858529",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796945915",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -616,7 +602,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796858529",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796945915",
    "source": "神韻官網",
    "job": "神韻官網"
   },
