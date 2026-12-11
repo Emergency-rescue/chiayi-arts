@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 07:38",
+ "updated": "2026-12-12 07:24",
  "sources": [
   {
    "source": "OPENTIX",
@@ -8,9 +8,8 @@
   },
   {
    "source": "文化部開放資料",
-   "ok": false,
-   "error": "HTTP Error 404: ",
-   "kept": 1
+   "ok": true,
+   "count": 2
   },
   {
    "source": "ACCUPASS",
@@ -58,9 +57,7 @@
    "count": 3
   }
  ],
- "warnings": [
-  "文化部開放資料：抓取失敗（HTTP Error 404: ），先沿用上次的 1 筆"
- ],
+ "warnings": [],
  "events": [
   {
    "venue": "嘉義市立博物館",
@@ -158,7 +155,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f11&EndDate=2026%2f12%2f11&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f12&EndDate=2026%2f12%2f12&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -376,7 +373,7 @@
    "start": "2026-12-20 19:30",
    "end": "2026-12-20 20:30",
    "allDay": false,
-   "intro": "陣頭劇場《守破離》 Leader of the Parade Theater《Keep, Break, Leave》 九天民俗技藝團 × DJ Code Wu 破除框架 · 讓心自由 嚮往自由 ，是向外衝出規範， 還是先破除心中那層看不見的框架，讓心真正自由， 讓自己真正感受自由 ？ 《守破離》要叩問的，正是這件事。 我們每天跟著時間表起床、工作，在不同的場合扮演不同的角色。 久而久之，連做選擇時，也會先想「這樣做可以嗎？」 在被安排好…",
+   "intro": "陣頭劇場《守破離》 Leader of the Parade Theater《Keep, Break, Leave》 擊破框架 · 讓心自由 嚮往自由 ，是向外衝出規範， 還是先破除心中那層看不見的框架，讓心真正自由， 讓自己真正感受自由 ？ 《守破離》要叩問的，正是這件事。 《守破離》取意自日本茶道與武道的修行觀。 一碗茶、一柄劍，都從反覆練習開始。 「守」，是依循既有的規矩，在一次次練習中把技藝練進身體。 「破」，是熟悉規矩之後，開…",
    "price": "400–1,000",
    "organizer": "九天民俗技藝團",
    "url": "https://www.opentix.life/event/2125767392604741633",
@@ -551,7 +548,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796945915",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797031462",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -568,7 +565,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796945915",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797031462",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -585,7 +582,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796945915",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797031462",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -602,7 +599,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1796945915",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797031462",
    "source": "神韻官網",
    "job": "神韻官網"
   },
