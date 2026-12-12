@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-12 07:24",
+ "updated": "2026-12-13 07:13",
  "sources": [
   {
    "source": "OPENTIX",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "source": "文化部開放資料",
    "ok": true,
-   "count": 2
+   "count": 22
   },
   {
    "source": "ACCUPASS",
@@ -155,7 +155,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f12&EndDate=2026%2f12%2f12&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f13&EndDate=2026%2f12%2f13&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -249,6 +249,23 @@
   {
    "venue": "嘉義縣表演藝術中心",
    "hall": "演藝廳",
+   "category": "獨立音樂",
+   "title": "新手村 節目",
+   "start": "2026-12-08",
+   "end": "2026-12-16",
+   "allDay": true,
+   "intro": "※工程師專用，非正式節目票券，請勿點選結帳購入。※工程師專用，非正式節目票券，請勿點選結帳購入。..",
+   "price": "",
+   "organizer": "OPENTIX",
+   "url": "https://www.opentix.life/program/2039242432009113601",
+   "ticket": "https://www.opentix.life/program/2039242432009113601",
+   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
+   "source": "文化部文化活動開放資料",
+   "job": "文化部開放資料"
+  },
+  {
+   "venue": "嘉義縣表演藝術中心",
+   "hall": "演藝廳",
    "category": "其他",
    "title": "新手村 節目",
    "start": "2026-12-08 12:00",
@@ -260,23 +277,6 @@
    "url": "https://www.opentix.life/event/2039242432009113601",
    "ticket": "https://www.opentix.life/event/2039242432009113601",
    "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
-  },
-  {
-   "venue": "嘉義市文化中心音樂廳",
-   "hall": "音樂廳",
-   "category": "親子",
-   "title": "銀河谷音劇團《屁屁偵探》南方島嶼的神秘遺跡",
-   "start": "2026-12-12 14:30",
-   "end": "2026-12-12 15:55",
-   "allDay": false,
-   "intro": "銀河谷音劇團LINE好友 88 折！ →請到LINE輸入 「好友」 索取：http://nav.cx/iF5cjjh 劇場限定！全新案件 × 原創故事 🔥重磅登台！海外首演第一站 11月7日起，全台盛大巡演華麗登場！ 超人氣推理卡通搬上大舞台 ！ 「嗯哼，有可疑的味道。」 全場互動預備！請化身為小偵探 🔍和屁屁偵探一起 完美破案 ！ ◆ 演 出 介 紹 ◆ 某天， 屁屁偵探 和 布朗 過著一如往常的生活時， 馬爾濟斯局長 帶來了一起新案…",
-   "price": "500–1,800",
-   "organizer": "銀河谷音劇團",
-   "url": "https://www.opentix.life/event/2086734015886159873",
-   "ticket": "https://www.opentix.life/event/2086734015886159873",
-   "image": "https://s3.resource.opentix.life/upload/program/1786526651295vsgYDdOUaY.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX"
   },
@@ -548,7 +548,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797031462",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797117204",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -565,7 +565,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797031462",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797117204",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -582,7 +582,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797031462",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797117204",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -599,7 +599,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797031462",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797117204",
    "source": "神韻官網",
    "job": "神韻官網"
   },
@@ -653,6 +653,23 @@
    "image": "https://s3.resource.opentix.life/upload/program/1782869302423oGAUR9FA9J.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX"
+  },
+  {
+   "venue": "嘉義縣表演藝術中心",
+   "hall": "演藝廳",
+   "category": "親子",
+   "title": "大型兒童魔術劇《怪盜神偷-阿呆警察的復仇》",
+   "start": "2027-11-13 14:30",
+   "end": "2027-11-13 15:30",
+   "allDay": false,
+   "intro": "全新節目，全新故事，全台歡樂巡演 ! 讓小朋友們久等了~怪盜神偷-阿呆警察的復仇 來囉~!!故事大綱大型魔術結合戲劇，打造歡樂逗趣又刺激緊張的故事內容!在魔法師大會的熱鬧氣氛中，一封求救信打破了原本歡樂，揭開了一場警察與怪盜間的鬥智鬥勇。警察阿呆被誣陷入獄，怪盜偽裝成正義使者，企圖竊取金幣與警察局的寶物，魔法與歡樂交織成的一場大亂鬥。魔法師挺身而出，協助阿呆",
+   "price": "",
+   "organizer": "夢想成真魔術劇團",
+   "url": "https://www.opentix.life/program/2117818490726178816",
+   "ticket": "https://www.opentix.life/program/2117818490726178816",
+   "image": "https://s3.resource.opentix.life/upload/program/17938404639504CGRTHzwGX.jpeg",
+   "source": "文化部文化活動開放資料",
+   "job": "文化部開放資料"
   }
  ]
 }
