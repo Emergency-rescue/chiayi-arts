@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 07:37",
+ "updated": "2026-12-15 11:09",
  "sources": [
   {
    "source": "OPENTIX",
@@ -14,7 +14,7 @@
   {
    "source": "ACCUPASS",
    "ok": true,
-   "count": 0
+   "count": 22
   },
   {
    "source": "神韻官網",
@@ -55,6 +55,26 @@
    "source": "博物館・常設展",
    "ok": true,
    "count": 3
+  },
+  {
+   "source": "KKTIX",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "source": "嘉義市文化局・藝文活動",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "source": "嘉義市政府・活動總覽",
+   "ok": true,
+   "count": 3
+  },
+  {
+   "source": "嘉義市觀光旅遊網",
+   "ok": true,
+   "count": 2
   }
  ],
  "warnings": [],
@@ -74,7 +94,8 @@
    "ticket": "",
    "image": "",
    "source": "嘉義市立博物館官網・常設展",
-   "job": "博物館・常設展"
+   "job": "博物館・常設展",
+   "id": "d66626238b"
   },
   {
    "venue": "嘉義市立博物館",
@@ -91,7 +112,8 @@
    "ticket": "",
    "image": "",
    "source": "嘉義市立博物館官網・常設展",
-   "job": "博物館・常設展"
+   "job": "博物館・常設展",
+   "id": "9bfb38fa5f"
   },
   {
    "venue": "嘉義市立博物館",
@@ -108,7 +130,8 @@
    "ticket": "",
    "image": "",
    "source": "嘉義市立博物館官網・常設展",
-   "job": "博物館・常設展"
+   "job": "博物館・常設展",
+   "id": "378693e367"
   },
   {
    "venue": "嘉義市立美術館",
@@ -125,7 +148,8 @@
    "ticket": "",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14832/942165/8ef494b9-53be-4fee-9a59-6fce84ac1b26@710x470.jpg",
    "source": "嘉義市立美術館官網・活動及推廣",
-   "job": "美術館・活動"
+   "job": "美術館・活動",
+   "id": "0de808ec90"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -142,7 +166,8 @@
    "ticket": "",
    "image": "",
    "source": "文化部文化活動開放資料",
-   "job": "文化部開放資料"
+   "job": "文化部開放資料",
+   "id": "5c1aae6076"
   },
   {
    "venue": "嘉義市立博物館",
@@ -159,7 +184,8 @@
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
-   "job": "博物館・當期特展"
+   "job": "博物館・當期特展",
+   "id": "f24b4d62d2"
   },
   {
    "venue": "嘉義市立美術館",
@@ -176,7 +202,44 @@
    "ticket": "",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/955781/7fe19011-bc99-4ec6-bc6e-23a29a7e630b@710x470.jpg",
    "source": "嘉義市立美術館官網・當期展覽",
-   "job": "美術館・當期展覽"
+   "job": "美術館・當期展覽",
+   "id": "b3f9a3d5ef"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "",
+   "category": "展覽",
+   "title": "2026家將藝術節：裝將ē囡仔",
+   "start": "2026-11-06",
+   "end": "2027-03-07",
+   "allDay": true,
+   "intro": "嘉義素有「家將窟」之稱。百餘年來，家將在廟會上威武的神儀，成為這座城市深厚的信仰記憶。然而，當我們凝視那威赫鮮明的面譜，往往只看見神將形象，卻忽略顏料之下那一張張真實的臉孔。 「家將藝術節」以「人」作為重新理解家將的起點。他們來自百工百業，可能是學生、是工程師、廚師、軍警、修車技師或設計師，在日常生活中有各自的工作、家庭與煩惱，卻都在特定時刻走入廟埕，藉由畫面開臉、著服裝持法器的過程，暫時承接神將的名號與職司。 「裝將」不只是改變容貌…",
+   "price": "",
+   "organizer": "嘉義市政府文化局",
+   "url": "https://cabcy.chiayi.gov.tw/web/cabcych/HotActivitiesList_26110611590278343",
+   "ticket": "",
+   "image": "https://travel.chiayi.gov.tw/UploadPlugin?file=On%2B0AmiXd4EEuGXeKj6DbmwaZ2oyVNIAJeUIhM4N1GEi8Fn2zLYSprRRXvAXdu%2F2fbHuQjxhtQKzPDAvTkVc2A%3D%3D",
+   "source": "嘉義市文化局・藝文活動",
+   "job": "嘉義市文化局・藝文活動",
+   "id": "a72dfe76e4"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "众藝術 Zone Art",
+   "category": "展覽",
+   "title": "《橋渡銀河水》高安柏個展 駐村發表 A bridge over a shimmering river-KAO AN BO Solo Exhibition",
+   "start": "2026-11-18",
+   "end": "2026-12-20",
+   "allDay": true,
+   "intro": "你曾經仔細看過一顆溪裡的石頭嗎？ 一顆石頭，可以是守護土地的存在，也可以是微小生命棲息與生長的世界。 《橋渡銀河水》展覽觀察桃園地方水系、民間信仰、城市基礎設施與溪流生態之間的關係。透過水墨以桃園新城與舊城的溪水和礫間淨化系統之回收水描繪石頭表面細密、絲狀的生命形態，將原本容易被忽略的微小世界轉化為畫面中的主體，並將河道中的石頭想像成散落在銀河水裡的行星。石頭與水承載著地方生活與環境變遷的記憶。",
+   "price": "",
+   "organizer": "众藝術x藝術家小客廳",
+   "url": "https://www.accupass.com/event/2611180442401269065926",
+   "ticket": "https://www.accupass.com/event/2611180442401269065926",
+   "image": "https://static.accupass.com/eventbanner/2611180449351614696841.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "c850c600a3"
   },
   {
    "venue": "嘉義市立美術館",
@@ -193,7 +256,8 @@
    "ticket": "",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/958352/e0896e6a-5a29-41ca-946b-d2feee2f1d13@710x470.png",
    "source": "嘉義市立美術館官網・當期展覽",
-   "job": "美術館・當期展覽"
+   "job": "美術館・當期展覽",
+   "id": "afc198d1df"
   },
   {
    "venue": "嘉義市立美術館",
@@ -210,7 +274,44 @@
    "ticket": "",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14832/942163/00eb6397-fb17-4bab-a8ac-05022c521c51@710x470.png",
    "source": "嘉義市立美術館官網・活動及推廣",
-   "job": "美術館・活動"
+   "job": "美術館・活動",
+   "id": "56a7139df3"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "舊監宿舍群－木玩聚",
+   "category": "展覽",
+   "title": "【木玩聚】2026年12月預約－免費入場",
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "allDay": true,
+   "intro": "【木玩聚】空間特色： ▸採預約制，可在時段內盡情探索木玩具 ▸每時段限12人免費入場（親子須同行） ▸全年齡皆可玩樂 ▸不定期更換特色木育玩具",
+   "price": "",
+   "organizer": "斯創教育工作群",
+   "url": "https://www.accupass.com/event/2611180638311630032190",
+   "ticket": "https://www.accupass.com/event/2611180638311630032190",
+   "image": "https://static.accupass.com/eventbanner/2611180643031064167104.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "bba556dada"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "",
+   "category": "休閒",
+   "title": "來嘉義住一晚，還能參加每月「好宿抽」活動",
+   "start": "2026-12-01",
+   "end": "2027-02-28",
+   "allDay": true,
+   "intro": "白天走訪木都嘉義，欣賞老屋與木造建築的獨特風景，午後找間咖啡店坐坐 隔天睡醒，再用一頓早午餐開啟新的一天，沿著街區慢慢探索 感受嘉義自在的生活步調 在嘉義市多住一晚...",
+   "price": "",
+   "organizer": "嘉義市政府",
+   "url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=9f6cd38a-df37-4027-ac03-8648a89a8106&PageIndex=1&PageType=1",
+   "ticket": "",
+   "image": "https://travel.chiayi.gov.tw/UploadPlugin?file=On%2B0AmiXd4EEuGXeKj6DbmwaZ2oyVNIAJeUIhM4N1GEMGjc75sgWxDDdxMjEh%2Fc5pEVbi1m8ERXus0ORHpgwAw%3D%3D",
+   "source": "嘉義市觀光旅遊網",
+   "job": "嘉義市觀光旅遊網",
+   "id": "70a8369fc4"
   },
   {
    "venue": "嘉義市立美術館",
@@ -227,7 +328,26 @@
    "ticket": "",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/961301/fc21e8c0-f3a8-47d2-99a8-3222b510beb8@710x470.jpg",
    "source": "嘉義市立美術館官網・當期展覽",
-   "job": "美術館・當期展覽"
+   "job": "美術館・當期展覽",
+   "id": "384711ad48"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "",
+   "category": "表演",
+   "title": "【2026嘉義市國際管樂節】踩街嘉年華、戶外音樂會，及城市演出計畫入選名單公告",
+   "start": "2026-12-07",
+   "end": "2027-01-01",
+   "allDay": true,
+   "intro": "",
+   "price": "",
+   "organizer": "嘉義市政府文化局",
+   "url": "https://cabcy.chiayi.gov.tw/web/cabcych/HotActivitiesList_26093008151170550",
+   "ticket": "",
+   "image": "",
+   "source": "嘉義市文化局・藝文活動",
+   "job": "嘉義市文化局・藝文活動",
+   "id": "bc438ff27c"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -244,7 +364,98 @@
    "ticket": "https://www.opentix.life/event/2039242432009113601",
    "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "a8489dbbe6"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "尊皇大飯店",
+   "category": "活動",
+   "title": "12/16嘉義創新交流會",
+   "start": "2026-12-16 17:30",
+   "end": "2026-12-16 21:00",
+   "allDay": false,
+   "intro": "今年聖誕節，來一場不一樣的人脈交流派對！🎄 嘉義創新交流會12月例會，結合聖誕交換禮物、趣味團隊競賽、晚宴及跨產業交流，讓你在輕鬆愉快的氛圍中認識新朋友、拓展人脈，創造更多合作的可能性。 無論你是企業主、創業者、上班族，還是想拓展生活圈的朋友，都歡迎一起參與！",
+   "price": "",
+   "organizer": "夢想實踐家學院",
+   "url": "https://www.accupass.com/event/2612031414061970349427",
+   "ticket": "https://www.accupass.com/event/2612031414061970349427",
+   "image": "https://static.accupass.com/eventbanner/2612031413441862730248.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "7f040f10e4"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉義文化創意產業園區 新嘉義座",
+   "category": "活動",
+   "title": "2026 阮劇團封箱感謝祭「花開的理由」",
+   "start": "2026-12-17",
+   "end": "2026-12-27",
+   "allDay": true,
+   "intro": "共 23 場：12/17 19:30、12/17 19:30、12/18 19:30、12/19 13:00、12/19 15:30、12/19 18:30、12/19 19:00、12/19 21:00、12/20 13:00、12/20 13:30、12/20 15:30、12/20 18:30…。2026 阮劇團封箱感謝祭「花開的理由」 所有的累積，都是花開的理由。花開之前，有一段看不見的時間。停頓、回望、聚合，與我們一起帶著能量，迎向花開。 阮劇團一年一度歲末盛事5位正式行動員 × 8位年度",
+   "price": "",
+   "organizer": "阮劇團",
+   "url": "https://ourtheatrenet.kktix.cc/events/e2ftitls",
+   "ticket": "https://ourtheatrenet.kktix.cc/events/e2ftitls",
+   "image": "",
+   "source": "KKTIX",
+   "job": "KKTIX",
+   "id": "465070ab39"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "博愛社區大學3樓地板教室",
+   "category": "活動",
+   "title": "一人一故事劇場演出《你是在吠三小！？》",
+   "start": "2026-12-17 19:30",
+   "end": "2026-12-17 20:30",
+   "allDay": false,
+   "intro": "一人一故事劇場（ Playback Theatre ）聆聽你的故事，即興回演。 這次演出由博愛社大一人一故事劇場的學員們，將以即興的肢體與聲音，溫柔接住你的故事，把那些生活中的衝突、雜音與壓抑，化為舞台上共鳴與療癒的瞬間。 邀請你帶著你的火氣、你的委屈、或者那些說不出口的遺憾，一起來傾聽與被傾聽。",
+   "price": "",
+   "organizer": "迪家七桃",
+   "url": "https://www.accupass.com/event/2611041346281147328837",
+   "ticket": "https://www.accupass.com/event/2611041346281147328837",
+   "image": "https://static.accupass.com/eventbanner/2611041353258462721220.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "57e0e707d3"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "集合地點：嘉義火車站",
+   "category": "活動",
+   "title": "搭阿里山林鐵去竹崎｜竹崎百年車站與老街一日走讀",
+   "start": "2026-12-18 09:40",
+   "end": "2026-12-18 17:00",
+   "allDay": false,
+   "intro": "阿里山林業鐵路入山前的最後一站──「竹崎」，位於平地與山地交界，周邊擁有百年木造車站建築，以及昔日「上、中、下街」的聚落紋理。這裡既是鐵道工程史蹟的現場，也是至今仍在運作的地方生活場域。 本次，將由擁有十年經驗的在地青年團隊「阿里山青年大使」帶路，走進竹崎街區再回到車站，一天內讀懂，這座既是鐵道技術的舞台，也是竹崎人的日常的「入山門戶」的兩種面貌。 本活動為免費報名的公開走讀，歡迎對嘉義文化、林業鐵道歷史、老建築與聚落空間有興趣的朋友一…",
+   "price": "",
+   "organizer": "道地新傳媒股份有限公司",
+   "url": "https://www.accupass.com/event/2611020708542141462007",
+   "ticket": "https://www.accupass.com/event/2611020708542141462007",
+   "image": "https://static.accupass.com/eventbanner/2611020708051803839025.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "7ba3d4005d"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "1F古蹟棟中庭",
+   "category": "活動",
+   "title": "︙誠品書店嘉美館限定店 時光小聚⇥ 眾讀時光：午後微醺繪畫🍷",
+   "start": "2026-12-19 13:00",
+   "end": "2026-12-19 16:30",
+   "allDay": false,
+   "intro": "如果每天多留7分鐘，你會把它留給什麼？📇時光小事・日常留言連載中▁▵ 互動體驗｜心理測驗｜精選書籍與手帳商品，誠品書店嘉義市立美術館限定店 𝟮𝟬𝟮𝟲.𝟭𝟬.𝟬𝟲 𝙏𝙐𝙀.－𝟮𝟬𝟮𝟳.𝟬𝟭.𝟬𝟯 𝙎𝙐𝙉. ►►►7minutes！ 點亮你的未來時光🪄",
+   "price": "",
+   "organizer": "誠品書店",
+   "url": "https://www.accupass.com/event/2610150648424905486810",
+   "ticket": "https://www.accupass.com/event/2610150648424905486810",
+   "image": "https://static.accupass.com/eventbanner/2611090603111550692827.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "c9c73115b4"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -261,7 +472,8 @@
    "ticket": "https://www.opentix.life/event/2028634382323146752",
    "image": "https://s3.resource.opentix.life/upload/program/1787904781557raA1j1l4go.png",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "9cdb070980"
   },
   {
    "venue": "嘉義市文化中心音樂廳",
@@ -278,7 +490,8 @@
    "ticket": "https://www.opentix.life/event/2118270559072845825",
    "image": "https://s3.resource.opentix.life/upload/program/1795054612638pGMbXRWOe7.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "b6cbe124dc"
   },
   {
    "venue": "嘉義市文化中心音樂廳",
@@ -295,7 +508,8 @@
    "ticket": "https://www.opentix.life/event/2118260772912214017",
    "image": "https://s3.resource.opentix.life/upload/program/1795054664158LKWzc2oLsC.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "27fe8b4cbb"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -312,7 +526,26 @@
    "ticket": "https://www.opentix.life/event/2125767392604741633",
    "image": "https://s3.resource.opentix.life/upload/program/1796369119389sLf9Qx4bZw.png",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "4ab36fe636"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "享自由露營車、老杯杯創意製造所",
+   "category": "活動",
+   "title": "+1在地小編｜聖誕交換禮物快閃小聚🎄12/21(一)",
+   "start": "2026-12-21 19:00",
+   "end": "2026-12-21 20:00",
+   "allDay": false,
+   "intro": "「+1小編＊聖誕禮物交換快閃小聚」在嘉義市西區享自由露營車登場！ 邀請一人公司經營者、嘉義在地小編和想認識新朋友的你，帶一份 NT$300–400 的禮物，喝碗熱湯、拆開一份未知的驚喜，也為明年許個新願。活動通免費報名，每人現場繳交 NT$100，含一碗熱湯、場地及清潔費。活動時間｜12/21（一）19:00–20:00(限額15位)",
+   "price": "",
+   "organizer": "雪花設計與藝術工作坊",
+   "url": "https://www.accupass.com/event/2612041548311774088366",
+   "ticket": "https://www.accupass.com/event/2612041548311774088366",
+   "image": "https://static.accupass.com/eventbanner/2612041548236171394330.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "b36657a437"
   },
   {
    "venue": "嘉義市文化中心音樂廳",
@@ -329,7 +562,8 @@
    "ticket": "https://www.opentix.life/event/2118541754777317377",
    "image": "https://s3.resource.opentix.life/upload/program/1795054698179n6cM8kRS43.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "f0cf6a7f2e"
   },
   {
    "venue": "嘉義市文化中心音樂廳",
@@ -346,7 +580,8 @@
    "ticket": "https://www.opentix.life/event/2118254361495748609",
    "image": "https://s3.resource.opentix.life/upload/program/1795054731060kYhsjD4gZB.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "9d5b325fe4"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -363,7 +598,8 @@
    "ticket": "https://www.opentix.life/event/2087465758874710017",
    "image": "https://s3.resource.opentix.life/upload/program/1789959397358bTgHlCJIL8.png",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "e81fadd9d0"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -380,7 +616,8 @@
    "ticket": "https://www.opentix.life/event/2115006078898479104",
    "image": "https://s3.resource.opentix.life/upload/program/1793686082330180dgxUcwP.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "d4388d677b"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -397,7 +634,8 @@
    "ticket": "https://www.opentix.life/event/2115367404998193153",
    "image": "https://s3.resource.opentix.life/upload/program/1793177745795ZzwSeiHRbz.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "0c65afe66f"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -414,7 +652,8 @@
    "ticket": "https://www.opentix.life/event/2115367404998193153",
    "image": "https://s3.resource.opentix.life/upload/program/1793177745795ZzwSeiHRbz.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "f3c2e444b3"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -431,7 +670,8 @@
    "ticket": "https://www.opentix.life/event/2115367404998193153",
    "image": "https://s3.resource.opentix.life/upload/program/1793177745795ZzwSeiHRbz.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "d7cce49702"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -448,7 +688,8 @@
    "ticket": "https://www.opentix.life/event/2117448495120871425",
    "image": "https://s3.resource.opentix.life/upload/program/1793673711391jsuKPlM4EN.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "83cee62c9d"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -465,7 +706,8 @@
    "ticket": "https://www.opentix.life/event/2115367404998193153",
    "image": "https://s3.resource.opentix.life/upload/program/1793177745795ZzwSeiHRbz.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "a78566bef9"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -480,9 +722,28 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797291436",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797304143",
    "source": "神韻官網",
-   "job": "神韻官網"
+   "job": "神韻官網",
+   "id": "f49684b034"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "將將好共享空間燈籠魚廳",
+   "category": "活動",
+   "title": "【迷途俱樂部＿新書巡講】嘉義場",
+   "start": "2027-01-16 14:00",
+   "end": "2027-01-16 16:00",
+   "allDay": false,
+   "intro": "在漂流與停留之間，一晃眼，便走過十一年的創作生涯。 旅行作家陳浪帶著第柒號作品《迷途俱樂部》，邀請南台灣的讀者朋友一同走進故事深處，探索創作背後的美麗與哀愁。",
+   "price": "",
+   "organizer": "陳浪 Jerry Chen",
+   "url": "https://www.accupass.com/event/2611021236131264856243",
+   "ticket": "https://www.accupass.com/event/2611021236131264856243",
+   "image": "https://static.accupass.com/eventbanner/2611291446292028352052.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "ae8772170b"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -497,9 +758,10 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797291436",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797304143",
    "source": "神韻官網",
-   "job": "神韻官網"
+   "job": "神韻官網",
+   "id": "aa026f596e"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -514,9 +776,10 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797291436",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797304143",
    "source": "神韻官網",
-   "job": "神韻官網"
+   "job": "神韻官網",
+   "id": "0e411489f2"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -531,9 +794,64 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797291436",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797304143",
    "source": "神韻官網",
-   "job": "神韻官網"
+   "job": "神韻官網",
+   "id": "debfa6cc8a"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉邑城隍廟埕",
+   "category": "活動",
+   "title": "LUCKY+1 Dinner｜來去嘉義廟埕呷桌 ⋆⊹ ──",
+   "start": "2027-01-23 17:30",
+   "end": "2027-01-23 20:00",
+   "allDay": false,
+   "intro": "LUCKY+1，音同台語的「來去嘉義」，也像是替新的一年多添一些好運。這次和辵辵來去嘉義廟埕呷桌！在廟宇燈火與老城街巷交織的氣氛裡，我們邀請2026年與辵辵計画一起工作、一起玩、一起把想法化為現實的老朋友，和喜歡嘉義，對文化藝術、設計創意、對地方創生好奇，或是一直想多認識這座城市的新朋友，在廟前辦桌圍坐，讓一頓飯成為年前的預熱相聚，也讓這份嘉義的日常風土景象，成為最好吃的主菜佳餚。",
+   "price": "",
+   "organizer": "辵辵計画",
+   "url": "https://www.accupass.com/event/2612050243051823429597",
+   "ticket": "https://www.accupass.com/event/2612050243051823429597",
+   "image": "https://static.accupass.com/eventbanner/2612130432426996990000.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "86ce82d097"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "台灣嘉義市西區興業西路26號1樓",
+   "category": "活動",
+   "title": "百威旅遊 x 北歐遊輪講座 - 0128嘉義場",
+   "start": "2027-01-28 14:30",
+   "end": "2027-01-28 16:30",
+   "allDay": false,
+   "intro": "🔸 2027夏季北歐，經典峽灣、夢幻冰島、童話小鎮、波羅的海風華，一次掌握北歐夏季旅遊精華。 🔸 北歐遊輪四大品牌：MSC、公主郵輪、維京遊輪、HX探險遊輪，帶您找到最適合自己的北歐航程。 🔸 郵輪 × 陸地，玩出更豐富的北歐！全包式團體旅遊，精選沿途必訪城市與岸上觀光亮點，搭配船上設施、精緻美食與住宿體驗，帶您全方位領略北歐旅遊魅力。 講座名額有限，立即報名，與我們一起航向世界盡頭！",
+   "price": "",
+   "organizer": "百威旅行社",
+   "url": "https://www.accupass.com/event/2612040608191442307959",
+   "ticket": "https://www.accupass.com/event/2612040608191442307959",
+   "image": "https://static.accupass.com/eventbanner/2612040614501303025117.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "acb4c3bde3"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉義再耕園",
+   "category": "活動",
+   "title": "嘉義場次-價值萬元以上的股市SOP免費演講課程",
+   "start": "2027-02-14 09:30",
+   "end": "2027-02-14 12:00",
+   "allDay": false,
+   "intro": "參加一場股市免費課程 可學到: 1. 學一招長線抄底買點 挑戰億萬富翁 2. 如何挑選績優長線的成長飆股 3. 可學到領先指標(找每波高低點) 轉折指標(判定漲跌盤的轉折點) 波段指標(抓波段行情的飆股)",
+   "price": "",
+   "organizer": "陳霖股市書友會(奇霖管理顧問有限公司)",
+   "url": "https://www.accupass.com/event/2612031538551904178390",
+   "ticket": "https://www.accupass.com/event/2612031538551904178390",
+   "image": "https://static.accupass.com/eventbanner/2404300216502062456493.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "18baad7040"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -550,7 +868,8 @@
    "ticket": "https://www.opentix.life/event/2112827249197789184",
    "image": "https://s3.resource.opentix.life/upload/program/1793344507565r0f9uZE7B8.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "8431e755a5"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -567,7 +886,8 @@
    "ticket": "https://www.opentix.life/event/2117523620981477377",
    "image": "https://s3.resource.opentix.life/upload/program/1794187596209HLWVop3Got.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "fe6e060b55"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -584,7 +904,8 @@
    "ticket": "https://www.opentix.life/event/2070323539426664449",
    "image": "https://s3.resource.opentix.life/upload/program/1782869302423oGAUR9FA9J.jpeg",
    "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX"
+   "job": "OPENTIX",
+   "id": "979fac584d"
   }
  ]
 }

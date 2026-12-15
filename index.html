@@ -3,19 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>嘉義藝文活動總表｜四館演出・展覽・活動</title>
-<meta name="description" content="彙整嘉義縣表演藝術中心、嘉義市文化中心音樂廳、嘉義市立博物館、嘉義市立美術館的演出、展覽與活動。">
+<title>嘉義藝文活動總表｜推廣協作版</title>
+<meta name="description" content="彙整嘉義縣市的演出、展覽與活動，並提供同仁分級、認領與心得回報。">
 <style>
 :root{
   --bg:#f6f2ea; --paper:#fffdf8; --ink:#1f1b16; --muted:#6d655a; --line:#e3dacb;
   --accent:#b4441f; --accent-soft:#f3e1d6;
-  --v1:#2f5d50; --v2:#8a3b2e; --v3:#3d4f7c; --v4:#8a6a1f;
+  --v1:#2f5d50; --v2:#8a3b2e; --v3:#3d4f7c; --v4:#8a6a1f; --v5:#6b4f8a; --v6:#4f7a2e;
+  --gA:#b4241f; --gB:#c27a12; --gC:#3d6f9e; --gX:#8c857a;
   --serif:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU",serif;
   --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
 }
 @media (prefers-color-scheme:dark){
   :root{--bg:#171512;--paper:#211e1a;--ink:#efe8dc;--muted:#a59b8c;--line:#3a342c;
-    --accent:#e07a52;--accent-soft:#3a2a22;--v1:#7fbfa9;--v2:#e09a8c;--v3:#9eb2e6;--v4:#e0c27a;}
+    --accent:#e07a52;--accent-soft:#3a2a22;--v1:#7fbfa9;--v2:#e09a8c;--v3:#9eb2e6;--v4:#e0c27a;--v5:#c2a6e6;--v6:#a9d47f;
+    --gA:#ff6b5e;--gB:#f2b04a;--gC:#7fb2e6;--gX:#a59b8c;}
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -27,7 +29,7 @@ h1{font-family:var(--serif);font-size:clamp(30px,5vw,48px);margin:6px 0 8px;line
 .meta{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
 .meta b{color:var(--ink)}
 
-.controls{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 12px;border-bottom:1px solid var(--line)}
+.controls{position:static;background:var(--bg);padding:14px 0 12px;border-bottom:1px solid var(--line)}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
 .row:last-child{margin-bottom:0}
 .label{font-size:12px;color:var(--muted);width:44px;flex:none;font-weight:700}
@@ -90,26 +92,73 @@ footer .ok{color:#2f7d4f}.bad{color:var(--accent)}
   .intro{max-width:none}
   .label{width:100%}
   .controls{position:static}
-  #venues,#cats,#ranges{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:2px;scrollbar-width:none}
+  td.c-promo{grid-column:1/3}
+  tr.detail{display:block!important}
+  #venues,#cats,#ranges,#grades,#claims{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:2px;scrollbar-width:none}
   .chip{flex:none}
   input[type=date]{flex:1;min-width:0}
   .sortm{display:flex!important}
   .sortm .label{width:auto}
 }
 .sortm{display:none;gap:8px;align-items:center}
+
+/* ---- 同仁協作 ---- */
+.team{background:var(--paper);border-bottom:1px solid var(--line);padding:14px 0}
+.team .wrap{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:16px}
+.team input{font:inherit;font-size:20px;padding:8px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:150px;letter-spacing:.3em;text-align:center}
+.btn{font:inherit;font-size:16px;padding:8px 16px;border-radius:10px;border:2px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer;font-weight:700}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.small{font-size:14px;padding:4px 10px;border-radius:8px}
+.btn:disabled{opacity:.5;cursor:wait}
+.hello b{color:var(--accent)}
+.role{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700}
+.msg{font-size:14px;color:var(--accent)}
+td.c-promo{min-width:190px;font-size:15px}
+td.c-promo .btn{white-space:nowrap}
+.grade{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0 8px;border-radius:8px;font-weight:900;font-size:18px;color:#fff;background:var(--gX)}
+.grade.gA{background:var(--gA)}.grade.gB{background:var(--gB)}.grade.gC{background:var(--gC)}
+.grade.gnone{background:transparent;color:var(--muted);border:1px dashed var(--line);font-size:13px;font-weight:400}
+.gpick{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.gpick button{font:inherit;font-size:14px;font-weight:700;padding:3px 9px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.gpick button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.claimers{margin:8px 0 4px;font-weight:700}
+.claimers.none{color:var(--accent);font-weight:400;font-size:14px}
+.ccount{all:unset;cursor:pointer;color:var(--accent);font-size:14px;margin-top:8px;display:inline-block;text-decoration:underline}
+tr.detail td{background:color-mix(in srgb,var(--accent-soft) 35%,var(--paper));padding:16px 18px}
+.clist{list-style:none;margin:0 0 12px;padding:0;max-width:760px}
+.clist li{padding:10px 0;border-bottom:1px dashed var(--line);font-size:15px;white-space:pre-wrap}
+.clist .who{font-size:13px;color:var(--muted);display:block;white-space:normal}
+.tag{font-size:12px;padding:1px 7px;border-radius:4px;margin-right:6px;font-weight:700;background:#2f7d4f;color:#fff}
+.tag.q{background:var(--accent)}
+.cform{display:flex;flex-direction:column;gap:8px;max-width:760px}
+.cform textarea{font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:8px;min-height:80px;background:var(--paper);color:var(--ink)}
+.cform label{font-size:15px;margin-right:14px;cursor:pointer}
+dialog{border:none;border-radius:14px;padding:22px;max-width:520px;width:calc(100% - 32px);background:var(--paper);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog h2{font-family:var(--serif);margin:0 0 12px;font-size:22px}
+.form{display:grid;gap:10px}
+.form label{display:grid;gap:4px;font-size:14px;font-weight:700}
+.form input,.form select,.form textarea{font:inherit;font-size:16px;font-weight:400;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form .acts{display:flex;gap:10px;justify-content:flex-end;margin-top:6px}
+.b.mine{background:#6b4f8a;color:#fff}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <div class="kicker">CHIAYI ARTS CALENDAR</div>
   <h1>嘉義藝文活動總表</h1>
-  <p class="sub">嘉義縣表演藝術中心、嘉義市文化中心音樂廳、嘉義市立博物館、嘉義市立美術館的演出、展覽與活動，集中在一張表。點欄位標題即可排序。</p>
+  <p class="sub">嘉義縣市的演出、展覽、市集與活動集中在一張表，同仁可以分級、認領，並分享推廣心得。點欄位標題即可排序。</p>
   <div class="meta"><span>資料更新：<b id="updated">—</b></span><span>收錄：<b id="total">—</b> 筆</span><span>只列出尚未結束的活動</span></div>
 </div></header>
+
+<section id="team" class="team"><div class="wrap" id="teamInner"></div></section>
 
 <div class="controls"><div class="wrap">
   <div class="row"><span class="label">場地</span><div id="venues" class="row" style="margin:0"></div></div>
   <div class="row"><span class="label">類型</span><div id="cats" class="row" style="margin:0"></div></div>
+  <div class="row teamonly" hidden><span class="label">等級</span><div id="grades" class="row" style="margin:0"></div></div>
+  <div class="row teamonly" hidden><span class="label">認領</span><div id="claims" class="row" style="margin:0"></div></div>
   <div class="row"><span class="label">日期</span>
     <div id="ranges" class="row" style="margin:0"></div>
     <input type="date" id="from" aria-label="開始日期"> <span>～</span> <input type="date" id="to" aria-label="結束日期">
@@ -120,6 +169,7 @@ footer .ok{color:#2f7d4f}.bad{color:var(--accent)}
       <select id="sortSel" aria-label="排序方式">
         <option value="time:1">時間（近→遠）</option><option value="time:-1">時間（遠→近）</option>
         <option value="venue:1">場地</option><option value="title:1">活動名稱</option><option value="cat:1">類型</option>
+        <option value="grade:1">等級（A→C）</option>
       </select></span>
     <span class="count">符合 <b id="shown">0</b> 筆</span>
   </div>
@@ -132,6 +182,7 @@ footer .ok{color:#2f7d4f}.bad{color:var(--accent)}
       <th data-key="venue"><button>場地</button></th>
       <th data-key="time" aria-sort="ascending"><button>時間</button></th>
       <th data-key="title"><button>活動名稱</button></th>
+      <th data-key="grade" class="teamonly" hidden><button>推廣</button></th>
       <th class="nosort">活動簡介</th>
       <th class="nosort">連結</th>
     </tr></thead>
@@ -146,32 +197,62 @@ footer .ok{color:#2f7d4f}.bad{color:var(--accent)}
     <li>嘉義縣表演藝術中心、嘉義市文化中心音樂廳：OPENTIX 售票系統、文化部「文化活動」開放資料、ACCUPASS 活動通、神韻官網</li>
     <li>嘉義市立美術館：官網「當期展覽」「新展預告」「活動及推廣」</li>
     <li>嘉義市立博物館：官網「當期特展」「特展預告」「活動報名」「常設展」</li>
+    <li>嘉義縣市其他地點：嘉義市政府「活動總覽」、嘉義市文化局「藝文活動」、嘉義市觀光旅遊網、KKTIX、ACCUPASS 活動通，以及同仁自行新增的活動</li>
   </ul>
   <div id="srcstat"></div>
   <div id="warnbox" class="warnbox" hidden></div>
   <p>本頁為自動整理，時間、票價與場次以各場館及售票系統公告為準。</p>
 </div></footer>
 
+
+<dialog id="nameDlg"><form method="dialog" class="form" id="nameForm">
+  <h2>請輸入您的姓名</h2>
+  <label>姓名（認領和留言時會顯示）<input id="nameInput" maxlength="20" required autocomplete="name"></label>
+  <div class="acts"><button class="btn ghost" value="cancel" formnovalidate>取消</button><button class="btn" value="ok">確定</button></div>
+</form></dialog>
+
+<dialog id="addDlg"><form method="dialog" class="form" id="addForm">
+  <h2>新增活動</h2>
+  <label>活動名稱 *<input name="title" maxlength="200" required></label>
+  <div class="two"><label>開始日期 *<input type="date" name="start" required></label><label>結束日期<input type="date" name="end"></label></div>
+  <label>時間（例如：每天 10:00–18:00）<input name="time" maxlength="40"></label>
+  <div class="two"><label>縣市<select name="venue"><option>嘉義市・其他地點</option><option>嘉義縣・其他地點</option><option>嘉義縣表演藝術中心</option><option>嘉義市文化中心音樂廳</option><option>嘉義市立博物館</option><option>嘉義市立美術館</option></select></label>
+  <label>類型<select name="category"><option>市集</option><option>節慶</option><option>演出</option><option>展覽</option><option>講座</option><option>運動</option><option>宗教</option><option>其他</option></select></label></div>
+  <label>地點（例如：嘉義市文化公園）<input name="hall" maxlength="100"></label>
+  <label>簡介<textarea name="intro" maxlength="1000" rows="3"></textarea></label>
+  <label>網址（活動網頁或 Facebook 貼文）<input type="url" name="url" maxlength="500" placeholder="https://"></label>
+  <div class="acts"><button class="btn ghost" value="cancel" formnovalidate>取消</button><button class="btn" value="ok">新增</button></div>
+</form></dialog>
+<script src="config.js"></script>
 <script>
 const VENUES=[
   {name:"嘉義縣表演藝術中心",short:"縣表藝中心",color:"var(--v1)"},
   {name:"嘉義市文化中心音樂廳",short:"市文化中心音樂廳",color:"var(--v2)"},
   {name:"嘉義市立博物館",short:"市立博物館",color:"var(--v3)"},
   {name:"嘉義市立美術館",short:"市立美術館",color:"var(--v4)"},
+  {name:"嘉義市・其他地點",short:"嘉義市其他地點",color:"var(--v5)"},
+  {name:"嘉義縣・其他地點",short:"嘉義縣其他地點",color:"var(--v6)"},
 ];
 const WD="日一二三四五六";
 const pad=n=>String(n).padStart(2,"0");
 const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const today=iso(new Date());
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const state={venues:new Set(),cats:new Set(),range:"all",from:"",to:"",q:"",key:"time",dir:1};
-let EVENTS=[];
+const state={venues:new Set(),cats:new Set(),grades:new Set(),claim:"all",range:"all",from:"",to:"",q:"",key:"time",dir:1};
+let BASE=[],EVENTS=[];
+// ---- 同仁協作資料（存在 Google 試算表）----
+const API=(window.SHEET_API||"").trim();
+const team={code:"",role:null,marks:{},comments:[],custom:[],open:new Set(),busy:false,msg:""};
+const GRADE_ORDER={A:1,B:2,C:3,"":4,"不適合":5};
+const store={get(k){try{return localStorage.getItem(k)||""}catch(e){return ""}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let myName=store.get("cyName");
 
 function dayOf(s){return (s||"").slice(0,10)}
 function lastDay(e){return dayOf(e.end)||dayOf(e.start)}
 function fmtDay(s){if(!s)return"";const d=new Date(s.slice(0,10)+"T00:00");return `${d.getFullYear()}/${pad(d.getMonth()+1)}/${pad(d.getDate())}<span class="wk">（${WD[d.getDay()]}）</span>`}
 function whenHTML(e){
   if(!e.start) return "常設展出";
+  if(e.timeText) return `${fmtDay(e.start)}${e.end&&e.end!==e.start?"<br>～ "+fmtDay(e.end):""}<br><span class="wk">${esc(e.timeText)}</span>`;
   if(!e.allDay) return `${fmtDay(e.start)}<br>${e.start.slice(11,16)}${e.end&&dayOf(e.end)===dayOf(e.start)?"–"+e.end.slice(11,16):""}`;
   if(!e.end||e.end===e.start) return fmtDay(e.start);
   return `${fmtDay(e.start)}<br>～ ${fmtDay(e.end)}`;
@@ -218,6 +299,16 @@ function renderControls(){
   const vc={},cc={};EVENTS.forEach(e=>{vc[e.venue]=(vc[e.venue]||0)+1;cc[e.category]=(cc[e.category]||0)+1});
   chips(document.getElementById("venues"),VENUES.map(v=>({value:v.name,label:v.short,color:v.color,n:vc[v.name]||0})),state.venues,update);
   chips(document.getElementById("cats"),Object.keys(cc).sort((a,b)=>cc[b]-cc[a]).map(c=>({value:c,label:c,n:cc[c]})),state.cats,update);
+  if(team.role){
+    const gc={};EVENTS.forEach(e=>{const g=gradeOf(e)||"未分級";gc[g]=(gc[g]||0)+1});
+    chips(document.getElementById("grades"),["A","B","C","未分級","不適合"].map(g=>({value:g,label:g==="A"||g==="B"||g==="C"?g+" 級":g,n:gc[g]||0,color:{A:"var(--gA)",B:"var(--gB)",C:"var(--gC)"}[g]})),state.grades,update);
+    const C=document.getElementById("claims");C.innerHTML="";
+    const n={all:EVENTS.length,none:EVENTS.filter(e=>!claimList(e).length).length,some:EVENTS.filter(e=>claimList(e).length).length,mine:EVENTS.filter(e=>myName&&claimList(e).includes(myName)).length};
+    [["all","全部"],["none","還沒人認領"],["some","已有人認領"],["mine","我認領的"]].forEach(([k,l])=>{
+      const b=document.createElement("button");b.className="chip";b.innerHTML=esc(l)+`<span style="opacity:.55;font-size:12px">${n[k]}</span>`;
+      b.setAttribute("aria-pressed",state.claim===k);b.onclick=()=>{state.claim=k;update()};C.append(b);
+    });
+  }
   const R=document.getElementById("ranges");R.innerHTML="";
   [["all","全部"],["weekend","本週末"],["week","本週"],["month","本月"],["next30","未來 30 天"]].forEach(([k,l])=>{
     const b=document.createElement("button");b.className="chip";b.textContent=l;b.setAttribute("aria-pressed",state.range===k);
@@ -232,9 +323,12 @@ function update(){
     (!state.venues.size||state.venues.has(e.venue))&&
     (!state.cats.size||state.cats.has(e.category))&&
     overlaps(e,state.from,state.to)&&
-    (!q||[e.title,e.intro,e.organizer,e.hall,e.venue].join(" ").toLowerCase().includes(q)));
+    (!state.grades.size||state.grades.has(gradeOf(e)||"未分級"))&&
+    (state.claim==="all"||(state.claim==="none"&&!claimList(e).length)||(state.claim==="some"&&claimList(e).length>0)||(state.claim==="mine"&&myName&&claimList(e).includes(myName)))&&
+    (!q||[e.title,e.intro,e.organizer,e.hall,e.venue,claimList(e).join(" ")].join(" ").toLowerCase().includes(q)));
   const vi=n=>VENUES.findIndex(v=>v.name===n);
-  const key={time:timeKey,venue:e=>vi(e.venue)+"|"+timeKey(e),title:e=>e.title,cat:e=>e.category+"|"+timeKey(e)}[state.key];
+  const key={time:timeKey,venue:e=>vi(e.venue)+"|"+timeKey(e),title:e=>e.title,cat:e=>e.category+"|"+timeKey(e),
+    grade:e=>GRADE_ORDER[gradeOf(e)]+"|"+timeKey(e)}[state.key];
   list.sort((a,b)=>{const x=key(a),y=key(b);return (x<y?-1:x>y?1:0)*state.dir||timeKey(a).localeCompare(timeKey(b))});
   document.querySelectorAll("th[data-key]").forEach(th=>th.setAttribute("aria-sort",th.dataset.key===state.key?(state.dir>0?"ascending":"descending"):"none"));
   document.getElementById("sortSel").value=`${state.key}:${state.dir}`;
@@ -251,11 +345,15 @@ function update(){
       <td class="c-title"><div class="title">${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>`:esc(e.title)}</div>
         <div class="badges">${status(e)}<span class="b cat">${esc(e.category)}</span>${e.price?`<span class="b cat">${/^\d/.test(e.price)?"NT$ "+esc(e.price):esc(e.price)}</span>`:""}</div>
         ${e.organizer?`<div class="org">主辦：${esc(e.organizer)}</div>`:""}</td>
+      ${team.role?`<td class="c-promo">${promoHTML(e)}</td>`:""}
       <td class="c-intro"><div class="intro">${e.intro?`<p>${esc(e.intro)}</p>${e.intro.length>70?'<button class="more">展開</button>':""}`:'<p style="opacity:.6">（來源未提供簡介）</p>'}</div></td>
-      <td class="c-links links">${links}</td></tr>`;
+      <td class="c-links links">${links}${e.custom&&(team.role==="grader"||e.addedBy===myName)?`<br><button class="btn ghost small" data-act="delEvent" data-id="${esc(e.id)}">刪除這筆</button>`:""}</td></tr>
+      ${team.role&&team.open.has(e.id)?`<tr class="detail"><td colspan="7">${detailHTML(e)}</td></tr>`:""}`;
   }).join("");
+  document.querySelectorAll(".teamonly").forEach(x=>x.hidden=!team.role);
 }
 document.getElementById("rows").addEventListener("click",ev=>{
+  const a=ev.target.closest("[data-act]");if(a){onAct(a);return}
   const b=ev.target.closest(".more");if(!b)return;
   const box=b.parentElement;box.classList.toggle("open");b.textContent=box.classList.contains("open")?"收合":"展開";
 });
@@ -268,8 +366,130 @@ document.getElementById("sortSel").onchange=e=>{const [k,d]=e.target.value.split
 document.getElementById("q").oninput=e=>{state.q=e.target.value;update()};
 ["from","to"].forEach(id=>document.getElementById(id).onchange=e=>{state[id]=e.target.value;state.range="custom";update()});
 
+// ======== 同仁協作 ========
+function markOf(e){return team.marks[e.id]||{}}
+function gradeOf(e){return team.role?(markOf(e).grade||""):""}
+function claimList(e){return team.role?String(markOf(e).claim||"").split(/[、,，\s]+/).filter(Boolean):[]}
+function commentsOf(e){return team.comments.filter(c=>c.id===e.id)}
+function promoHTML(e){
+  const g=gradeOf(e),cl=claimList(e),n=commentsOf(e).length,id=esc(e.id);
+  const gl=g?`<span class="grade ${g==="不適合"?"":"g"+g}">${esc(g)}</span>`:`<span class="grade gnone">未分級</span>`;
+  const pick=team.role==="grader"?`<div class="gpick">${["A","B","C","不適合"].map(x=>`<button data-act="grade" data-id="${id}" data-g="${x}" aria-pressed="${g===x}">${x}</button>`).join("")}${g?`<button data-act="grade" data-id="${id}" data-g="">清除</button>`:""}</div>`:"";
+  const mine=myName&&cl.includes(myName);
+  return `${gl}${pick}
+    <div class="claimers ${cl.length?"":"none"}">${cl.length?"認領："+cl.map(esc).join("、"):"還沒人認領"}</div>
+    <button class="btn ${mine?"ghost":""} small" data-act="${mine?"unclaim":"claim"}" data-id="${id}">${mine?"取消我的認領":"我要認領"}</button>
+    <br><button class="ccount" data-act="toggle" data-id="${id}">心得與回報（${n}）</button>`;
+}
+function detailHTML(e){
+  const cs=commentsOf(e),id=esc(e.id);
+  return `<b>${esc(e.title)}：心得與回報</b>
+    <ul class="clist">${cs.length?cs.map(c=>`<li><span class="who"><span class="tag ${c.type==="問題回報"?"q":""}">${esc(c.type)}</span>${esc(c.name)}・${esc(c.time)}</span>${esc(c.text)}</li>`).join(""):'<li style="color:var(--muted)">還沒有人留言。推廣完可以在這裡分享人潮、發了多少 DM、遇到的狀況。</li>'}</ul>
+    <div class="cform" data-id="${id}">
+      <div><label><input type="radio" name="t-${id}" value="經驗分享" checked> 經驗分享</label><label><input type="radio" name="t-${id}" value="問題回報"> 問題回報</label></div>
+      <textarea placeholder="例如：現場人潮多，DM 發完 300 份；主辦方不讓擺攤…" maxlength="2000"></textarea>
+      <div><button class="btn small" data-act="comment" data-id="${id}">送出</button></div>
+    </div>`;
+}
+function eventById(id){return EVENTS.find(e=>e.id===id)}
+function askName(){
+  return new Promise(res=>{
+    const dlg=document.getElementById("nameDlg"),inp=document.getElementById("nameInput");
+    inp.value=myName;dlg.showModal();
+    dlg.onclose=()=>{if(dlg.returnValue==="ok"&&inp.value.trim()){myName=inp.value.trim().slice(0,20);store.set("cyName",myName);renderTeam();res(myName)}else res("")};
+  });
+}
+async function needName(){return myName||await askName()}
+async function call(data){
+  team.busy=true;team.msg="儲存中…";renderTeam();
+  try{
+    const r=await fetch(API,{method:"POST",body:JSON.stringify({...data,k:team.code,name:myName})});
+    const d=await r.json();
+    if(!d.ok) throw new Error(d.error||"儲存失敗");
+    apply(d);team.msg="已儲存 ✓";return true;
+  }catch(err){team.msg="沒有存成功："+err.message+"。請再試一次。";return false}
+  finally{team.busy=false;renderTeam();update()}
+}
+function apply(d){
+  team.role=d.role;team.marks=d.marks||{};team.comments=d.comments||[];team.custom=d.custom||[];
+  EVENTS=BASE.concat(team.custom.map(c=>({id:c.id,title:c.title,venue:c.venue||"嘉義市・其他地點",hall:c.hall,
+    start:(c.start||"").replace(/\//g,"-").slice(0,10),end:(c.end||c.start||"").replace(/\//g,"-").slice(0,10),allDay:true,timeText:c.time,category:c.category||"其他",
+    intro:c.intro,price:"",organizer:"同仁新增："+c.addedBy,url:c.url,ticket:"",image:"",custom:true,addedBy:c.addedBy}))
+    .filter(e=>!e.start||lastDay(e)>=today));
+  document.getElementById("total").textContent=EVENTS.length;
+}
+function info(e){return {id:e.id,title:e.title,venue:e.venue,date:(e.start||"").slice(0,16)+(e.end&&dayOf(e.end)!==dayOf(e.start)?" ～ "+dayOf(e.end):"")}}
+async function onAct(a){
+  if(team.busy)return;
+  const id=a.dataset.id,e=eventById(id),act=a.dataset.act;
+  if(act==="toggle"){team.open.has(id)?team.open.delete(id):team.open.add(id);update();return}
+  if(!e)return;
+  if(act==="grade"){if(!await needName())return;call({action:"grade",grade:a.dataset.g,...info(e)});return}
+  if(act==="claim"||act==="unclaim"){if(!await needName())return;call({action:act,...info(e)});return}
+  if(act==="comment"){
+    const box=a.closest(".cform"),text=box.querySelector("textarea").value.trim();
+    if(!text){box.querySelector("textarea").focus();return}
+    if(!await needName())return;
+    const type=box.querySelector("input[type=radio]:checked").value;
+    const ok=await call({action:"comment",type,text,...info(e)});
+    if(ok)team.open.add(id);
+    return;
+  }
+  if(act==="delEvent"){if(!await needName())return;if(confirm("確定要刪除「"+e.title+"」嗎？"))call({action:"deleteEvent",id});}
+}
+function renderTeam(){
+  const el=document.getElementById("teamInner");
+  if(!API){el.innerHTML='<span class="msg">同仁協作功能尚未設定（config.js 裡還沒填 Google 試算表的網址）。</span>';return}
+  if(!team.role){
+    el.innerHTML=`<span><b>同仁專區</b>：輸入團隊密碼，就能看到等級、認領和心得</span>
+      <input id="codeIn" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="密碼" aria-label="團隊密碼">
+      <button class="btn" id="codeBtn" ${team.busy?"disabled":""}>進入</button><span class="msg">${esc(team.msg)}</span>`;
+    const go=()=>login(document.getElementById("codeIn").value);
+    document.getElementById("codeBtn").onclick=go;
+    document.getElementById("codeIn").onkeydown=ev=>{if(ev.key==="Enter")go()};
+    return;
+  }
+  el.innerHTML=`<span class="hello">${myName?`您好，<b>${esc(myName)}</b>`:"尚未填姓名"}</span>
+    <button class="btn ghost small" id="nameBtn">${myName?"更改姓名":"填寫姓名"}</button>
+    ${team.role==="grader"?'<span class="role">分級人員</span>':""}
+    <button class="btn" id="addBtn">＋ 新增活動</button>
+    <button class="btn ghost" id="refBtn" ${team.busy?"disabled":""}>重新整理</button>
+    <span class="msg">${esc(team.msg)}</span>`;
+  document.getElementById("nameBtn").onclick=()=>askName().then(update);
+  document.getElementById("refBtn").onclick=()=>login(team.code,true);
+  document.getElementById("addBtn").onclick=openAdd;
+}
+async function login(code,quiet){
+  code=String(code||"").trim();if(!code)return;
+  team.busy=true;team.msg=quiet?"更新中…":"確認中…";renderTeam();
+  try{
+    const r=await fetch(API+(API.includes("?")?"&":"?")+"k="+encodeURIComponent(code),{cache:"no-store"});
+    const d=await r.json();
+    if(!d.ok) throw new Error(d.error||"密碼不對");
+    team.code=code;store.set("cyCode",code);apply(d);team.msg=quiet?"已更新 ✓":"";
+  }catch(err){team.msg=(quiet?"更新失敗：":"")+err.message;if(!quiet){team.role=null;store.set("cyCode","")}}
+  finally{team.busy=false;renderTeam();update()}
+}
+function openAdd(){
+  const dlg=document.getElementById("addDlg"),f=document.getElementById("addForm");
+  f.reset();dlg.showModal();
+  dlg.onclose=async()=>{
+    if(dlg.returnValue!=="ok")return;
+    if(!await needName())return;
+    const ev=Object.fromEntries(new FormData(f).entries());
+    if(ev.end&&ev.end<ev.start)ev.end=ev.start;
+    call({action:"addEvent",event:ev});
+  };
+}
+function initTeam(){
+  const u=new URL(location.href),k=u.searchParams.get("k");
+  renderTeam();
+  const code=k||store.get("cyCode");
+  if(API&&code)login(code);
+}
+
 fetch("events.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  EVENTS=d.events;
+  BASE=d.events;EVENTS=BASE.slice();
   document.getElementById("updated").textContent=d.updated;
   document.getElementById("total").textContent=EVENTS.length;
   document.getElementById("srcstat").innerHTML="本次抓取："+d.sources.map(s=>
@@ -278,6 +498,7 @@ fetch("events.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   if(w.length){const box=document.getElementById("warnbox");box.hidden=false;
     box.innerHTML="<b>資料來源狀況提醒</b><ul>"+w.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>";}
   update();
+  initTeam();
 }).catch(()=>{document.getElementById("empty").hidden=false;document.getElementById("empty").textContent="資料載入失敗，請稍後重新整理。"});
 </script>
 </body>

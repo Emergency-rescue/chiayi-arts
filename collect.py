@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """嘉義藝文活動蒐集程式
-抓取四個場館的演出／展覽／活動，輸出 events.json。
+抓取四個場館，以及嘉義縣市其他地點的演出／展覽／活動，輸出 events.json。
 
 資料來源：
   - 嘉義縣表演藝術中心、嘉義市文化中心音樂廳：OPENTIX 售票系統（依場館名稱查詢）、
     文化部「文化活動」開放資料、ACCUPASS 活動通、神韻官網
   - 嘉義市立美術館：官網「當期展覽」「新展預告」「活動及推廣」
   - 嘉義市立博物館：官網「當期特展」「特展預告」「活動報名」「常設展」
+  - 嘉義縣市其他地點：嘉義市政府「活動總覽」、嘉義市文化局「藝文活動」、
+    嘉義市觀光旅遊網「活動消息」、KKTIX 與 ACCUPASS（搜尋「嘉義」）
 只用 Python 標準函式庫，可直接放到 GitHub Actions 排程執行。
 """
 import difflib
+import hashlib
 import html
 import json
 import os
@@ -38,6 +41,37 @@ V_PAC = "嘉義縣表演藝術中心"
 V_CITY = "嘉義市文化中心音樂廳"
 V_ART = "嘉義市立美術館"
 V_MUS = "嘉義市立博物館"
+V_CITY_OTHER = "嘉義市・其他地點"
+V_CNTY_OTHER = "嘉義縣・其他地點"
+MAIN_VENUES = (V_PAC, V_CITY, V_ART, V_MUS)
+
+COUNTY_TOWNS = ("嘉義縣", "民雄", "太保", "朴子", "水上", "中埔", "竹崎", "梅山", "番路", "阿里山",
+                "大林", "溪口", "新港", "六腳", "東石", "義竹", "鹿草", "布袋", "大埔", "故宮南院")
+# 行政公告、徵件之類不是活動；但標題同時有「節、祭、市集…」的仍保留（例如管樂節的入選公告）
+NOTICE = re.compile(r"公告|徵件|徵選|遴選|甄選|招募|補助|結果|名單|簡章|須知|志工|招標|報名表")
+FEST = re.compile(r"節|祭|嘉年華|市集|音樂會|演唱|展覽|特展|踩街|晚會|跨年")
+
+
+def not_event(title):
+    return bool(NOTICE.search(title)) and not FEST.search(title)
+
+
+def place_venue(text):
+    """依地點文字判斷場館；不在嘉義就回傳 None。"""
+    t = text or ""
+    if "嘉義縣表演藝術中心" in t or "建國路二段265號" in t:
+        return V_PAC
+    if re.search(r"嘉義市.*文化(局|中心)", t) and "音樂廳" in t:
+        return V_CITY
+    if "嘉義市立美術館" in t:
+        return V_ART
+    if "嘉義市立博物館" in t:
+        return V_MUS
+    if any(x in t for x in COUNTY_TOWNS):
+        return V_CNTY_OTHER
+    if "嘉義" in t:
+        return V_CITY_OTHER
+    return None
 
 WARN = []  # 抓取過程中發現的異常，最後寫進 events.json 與 alert.txt
 
@@ -183,7 +217,7 @@ def from_shenyun():
 # ---------- ACCUPASS 活動通：搜尋場館名稱，逐一確認地點 ----------
 def from_accupass():
     ids = []
-    for q in ("嘉義縣表演藝術中心", "嘉義市文化局音樂廳"):
+    for q in ("嘉義縣表演藝術中心", "嘉義市文化局音樂廳", "嘉義"):
         page = get("https://www.accupass.com/search?q=" + urllib.parse.quote(q))
         found = re.findall(r"/event/(\d{12,})", page)
         if not found:
@@ -209,7 +243,10 @@ def from_accupass():
         elif re.search(r"嘉義市.*文化(局|中心)", where) and "音樂廳" in where + desc:
             venue, hall = V_CITY, "音樂廳"
         else:
-            continue
+            venue = place_venue(where)
+            if not venue or venue in (V_PAC, V_CITY):
+                continue  # 不在嘉義（線上活動、外縣市）
+            hall = (loc.get("name") or loc.get("address") or "").strip()
         t0, t1 = e.get("startDate", ""), e.get("endDate", "")
         multi = t0[:10] != t1[:10] and t1
         org = (e.get("organizer") or {}).get("name", "") if isinstance(e.get("organizer"), dict) else ""
@@ -222,6 +259,141 @@ def from_accupass():
                        source="ACCUPASS 活動通"))
     if ids and ld_missing == len(ids):
         raise RuntimeError("ACCUPASS 活動頁都讀不到活動資料，網站格式可能改了")
+    return rows
+
+
+# ---------- KKTIX：搜尋「嘉義」，同一齣戲的多個場次合併成一筆 ----------
+def from_kktix():
+    s = get("https://kktix.com/events.atom?search=" + urllib.parse.quote("嘉義"))
+    entries = re.findall(r"<entry>(.*?)</entry>", s, re.S)
+    if "<feed" not in s:
+        raise RuntimeError("KKTIX 搜尋結果不是預期的格式，網站可能改了")
+    groups = {}
+    for en in entries:
+        def tag(name):
+            m = re.search(rf"<{name}[^>]*>(.*?)</{name}>", en, re.S)
+            return html.unescape(m.group(1)).strip() if m else ""
+        content = clean(tag("content"))
+        where = (re.search(r"地點：(.*)", content) or [None, ""])[1].strip()
+        venue = place_venue(where)
+        if not venue:
+            continue
+        times = re.findall(r"(\d{4})/(\d{2})/(\d{2}) (\d{2}:\d{2})", content)
+        if not times:
+            continue
+        title = re.sub(r"^【[^】]*】\s*", "", tag("title")).strip()
+        link = re.search(r'<link rel="alternate" type="text/html" href="([^"]+)"', en)
+        t0 = "%s-%s-%s %s" % times[0]
+        t1 = "%s-%s-%s %s" % times[-1] if len(times) > 1 else ""
+        g = groups.setdefault((norm(title), venue), dict(
+            title=title, venue=venue, hall=where.split("/")[0].strip(), intro=short(tag("summary")),
+            organizer=clean(tag("name")), url=link.group(1) if link else "", sessions=[]))
+        g["sessions"].append((t0, t1))
+    rows = []
+    for g in groups.values():
+        ss = sorted(set(g.pop("sessions")))
+        if len(ss) == 1 and (not ss[0][1] or ss[0][1][:10] == ss[0][0][:10]):
+            t0, t1 = ss[0]
+            rows.append(ev(**g, category="活動", start=t0, end=t1, allDay=False, ticket=g["url"],
+                           source="KKTIX"))
+        else:
+            first, last = ss[0][0][:10], max((b or a) for a, b in ss)[:10]
+            extra = f"共 {len(ss)} 場：" + "、".join(a[5:].replace("-", "/") for a, _ in ss[:12]) + \
+                    ("…" if len(ss) > 12 else "") if len(ss) > 1 else ""
+            g["intro"] = (extra + "。" if extra else "") + g["intro"]
+            rows.append(ev(**g, category="活動", start=first, end=last, allDay=True, ticket=g["url"],
+                           source="KKTIX"))
+    return rows
+
+
+# ---------- 嘉義市政府「活動總覽」 ----------
+def from_city_calendar():
+    base = "https://www.chiayi.gov.tw"
+    s = get(f"{base}/News_Tourism_Calendar.aspx?n=1165&sms=9152")
+    items = re.findall(r'<li class="list_activity">\s*<a href="([^"]+)" title="([^"]*)".*?'
+                       r'(?:<img src="([^"]*)")?.*?活動時間：</span>(.*?)</li>', s, re.S)
+    if not items:
+        raise RuntimeError("嘉義市政府活動總覽讀不到任何活動，網站格式可能改了")
+    rows = []
+    for href, title, img, when in items:
+        title = clean(title)
+        d = re.findall(r"\d{4}-\d{2}-\d{2}", when)
+        if not d or not_event(title):
+            continue
+        start, end = d[0], d[-1]
+        if end < TODAY.isoformat():
+            continue
+        if (date.fromisoformat(end) - date.fromisoformat(start)).days > 120:
+            continue  # 長期公告、常態服務，不是單一活動
+        url = f"{base}{href}" if href.startswith("/") else f"{base}/{href}"
+        org, intro = "", ""
+        try:
+            page = get(url, timeout=30)
+            page = re.sub(r"<script.*?</script>", "", page, flags=re.S)
+            m = re.search(r"發布單位：\s*(.+?)\s*(?:活動開始日期|\n|$)", clean(page))
+            org = m.group(1).strip() if m else ""
+            body = re.search(r"活動結束日期：[0-9-]+(.*?)(相關圖片|附件下載|:::)", clean(page), re.S)
+            intro = short(body.group(1)) if body else ""
+        except Exception:
+            pass
+        if "美術館" in org or "博物館" in org:
+            continue  # 這兩館已經直接從官網抓
+        rows.append(ev(venue=place_venue(title + " " + org) or V_CITY_OTHER, hall="",
+                       category="活動", title=title, start=start, end=end, intro=intro,
+                       organizer=org, url=url, image=img or "", source="嘉義市政府・活動總覽"))
+    return rows
+
+
+# ---------- 嘉義市文化局「藝文活動」 ----------
+def from_cabcy():
+    base = "https://cabcy.chiayi.gov.tw"
+    s = get(f"{base}/web/cabcych/HotActivitiesList")
+    cards = re.findall(r'<li class="item-static.*?</li>\s*(?=<li class="item-static|</ul>)', s, re.S)
+    if not cards:
+        raise RuntimeError("嘉義市文化局藝文活動讀不到任何活動，網站格式可能改了")
+    rows = []
+    for c in cards:
+        title = clean((re.search(r'card-text-name">(.*?)</div>', c, re.S) or [None, ""])[1])
+        if not title or not_event(title):
+            continue
+        cat = clean((re.search(r'event-list-type">\s*<span[^>]*>(.*?)</span>', c, re.S) or [None, ""])[1])
+        d = [ymd(x) for x in re.findall(r"\d{4}\.\d{2}\.\d{2}", c)]
+        if not d or d[-1] < TODAY.isoformat():
+            continue
+        href = re.search(r'class="btn-grey[^"]*" href="([^"]+)"', c)
+        img = re.search(r'<img[^>]+src="([^"]+)"', c)
+        url = (base + href.group(1)) if href and href.group(1).startswith("/") else (href.group(1) if href else "")
+        rows.append(ev(venue=place_venue(title) or V_CITY_OTHER, category=(cat.replace("活動", "") or "活動"),
+                       title=title, start=d[0], end=d[-1], organizer="嘉義市政府文化局", url=url,
+                       image=(base + img.group(1)) if img and img.group(1).startswith("/") else (img.group(1) if img else ""),
+                       source="嘉義市文化局・藝文活動"))
+    return rows
+
+
+# ---------- 嘉義市觀光旅遊網「活動消息」（只收有起訖日期的活動） ----------
+def from_travel():
+    base = "https://travel.chiayi.gov.tw"
+    rows = []
+    for p in (1, 2):
+        s = get(f"{base}/ActivityInfo/C000001?&PageIndex={p}")
+        blocks = re.findall(r'<a href="(/ActivityInfo/C000001\?ID=[^"]+)" class="kf-item[^"]*">(.*?)</a>', s, re.S)
+        if p == 1 and not blocks:
+            raise RuntimeError("嘉義市觀光旅遊網讀不到任何活動，網站格式可能改了")
+        for href, b in blocks:
+            d = [roc(x) for x in re.findall(r"<span>(\d{3}/\d{2}/\d{2})\s*</span>", b)]
+            if len(d) < 2 or d[-1] < TODAY.isoformat():
+                continue  # 只有一個日期的多半是旅遊文章，不是活動
+            title = clean(re.search(r'kf-title[^>]*>(.*?)</div>', b, re.S).group(1))
+            if not_event(title):
+                continue
+            badge = clean((re.search(r'badge[^>]*>(.*?)</span>', b, re.S) or [None, ""])[1])
+            txt = clean((re.search(r'kf-txt[^>]*>(.*?)</div>', b, re.S) or [None, ""])[1])
+            img = re.search(r'<img src="([^"]+)"', b)
+            rows.append(ev(venue=place_venue(title) or V_CITY_OTHER, category=badge.replace("活動", "") or "活動",
+                           title=title, start=d[0], end=d[-1], intro=short(txt), organizer="嘉義市政府",
+                           url=base + html.unescape(href),
+                           image=(base + html.unescape(img.group(1))) if img else "",
+                           source="嘉義市觀光旅遊網"))
     return rows
 
 
@@ -356,7 +528,8 @@ def enrich(rows):
 
 
 # 同一場演出常同時出現在好幾個來源，依這個順序保留資料最完整的一筆
-PRIORITY = {"OPENTIX": 0, "文化部開放資料": 1, "ACCUPASS": 2, "神韻官網": 3}
+PRIORITY = {"OPENTIX": 0, "文化部開放資料": 1, "ACCUPASS": 2, "神韻官網": 3, "KKTIX": 4,
+            "嘉義市文化局・藝文活動": 5, "嘉義市政府・活動總覽": 6, "嘉義市觀光旅遊網": 7}
 
 
 def norm(t):
@@ -368,6 +541,22 @@ def same_show(a, b):
     return bool(x and y) and (x in y or y in x or difflib.SequenceMatcher(None, x, y).ratio() >= 0.5)
 
 
+def close_title(a, b):
+    x, y = norm(a["title"]), norm(b["title"])
+    if not x or not y:
+        return False
+    if min(len(x), len(y)) >= 6 and (x in y or y in x):
+        return True
+    return difflib.SequenceMatcher(None, x, y).ratio() >= 0.7
+
+
+def event_id(r):
+    """每筆活動固定的代號，試算表用它對應等級、認領和留言。
+    多日活動不含日期（來源常調整起日）；單場演出含開演時間（同名不同場次要分開）。"""
+    key = f"{norm(r['title'])}|{r['venue']}" + ("" if r["allDay"] else f"|{r['start'][:16]}")
+    return hashlib.sha1(key.encode("utf-8")).hexdigest()[:10]
+
+
 def dedupe(rows):
     rows.sort(key=lambda r: PRIORITY.get(r.get("job"), 9))
     out = []
@@ -376,6 +565,12 @@ def dedupe(rows):
         if not r["allDay"] and r["start"]:
             twin = next((o for o in out if not o["allDay"] and o["venue"] == r["venue"]
                          and o["start"] == r["start"] and same_show(o, r)), None)
+        elif r["start"]:
+            # 多日活動：不同網站常各登一次，名稱相近、日期重疊就視為同一個
+            twin = next((o for o in out if o["allDay"] and o["start"] and close_title(o, r)
+                         and (o["venue"] == r["venue"] or {o["venue"], r["venue"]} & {V_CITY_OTHER, V_CNTY_OTHER})
+                         and o["start"][:10] <= (r["end"] or r["start"])[:10]
+                         and r["start"][:10] <= (o["end"] or o["start"])[:10]), None)
         if twin:
             for k in ("hall", "intro", "price", "organizer", "image", "ticket", "end"):
                 if not twin[k] and r[k]:
@@ -404,6 +599,10 @@ def main():
         ("博物館・特展預告", lambda: mus_list("ExhibitionListC003310.aspx?appname=ExhibitionListC003320&SearchAdvanced=true", "特展預告", "特展"), False),
         ("博物館・活動 p1", lambda: mus_list("OnlineApplyListC003110.aspx?appname=OnlineApplyListC003110&SearchAdvanced=true", "活動報名", "活動"), False),
         ("博物館・常設展", mus_permanent, True),
+        ("KKTIX", from_kktix, False),
+        ("嘉義市文化局・藝文活動", from_cabcy, False),
+        ("嘉義市政府・活動總覽", from_city_calendar, True),
+        ("嘉義市觀光旅遊網", from_travel, False),
     ]
     # 上一次的結果：某個來源這次抓失敗或筆數異常時，沿用它上次的資料，避免網頁上整館消失
     previous = []
@@ -448,8 +647,13 @@ def main():
     rows = dedupe(merge_runs(rows))
     keep = [r for r in rows if alive(r)]
     enrich(keep)
-    keep.sort(key=lambda r: (r["start"] or "0000", r["venue"]))
-    for v in (V_PAC, V_CITY, V_ART, V_MUS):
+    keep.sort(key=lambda r: (r["start"] or "0000", r["venue"], r["title"]))
+    seen_ids = {}
+    for r in keep:
+        i = event_id(r)
+        seen_ids[i] = seen_ids.get(i, 0) + 1
+        r["id"] = i if seen_ids[i] == 1 else f"{i}-{seen_ids[i]}"
+    for v in MAIN_VENUES:
         if not any(r["venue"] == v for r in keep):
             WARN.append(f"{v}：目前一筆活動都沒有，請到官網確認是否真的沒有活動，或是抓取程式需要修改")
 
