@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 11:09",
+ "updated": "2026-12-16 07:32",
  "sources": [
   {
    "source": "OPENTIX",
@@ -14,7 +14,7 @@
   {
    "source": "ACCUPASS",
    "ok": true,
-   "count": 22
+   "count": 24
   },
   {
    "source": "神韻官網",
@@ -58,8 +58,9 @@
   },
   {
    "source": "KKTIX",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden",
+   "kept": 1
   },
   {
    "source": "嘉義市文化局・藝文活動",
@@ -68,8 +69,9 @@
   },
   {
    "source": "嘉義市政府・活動總覽",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 0
   },
   {
    "source": "嘉義市觀光旅遊網",
@@ -77,7 +79,10 @@
    "count": 2
   }
  ],
- "warnings": [],
+ "warnings": [
+  "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 1 筆",
+  "嘉義市政府・活動總覽：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆"
+ ],
  "events": [
   {
    "venue": "嘉義市立博物館",
@@ -180,7 +185,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f15&EndDate=2026%2f12%2f15&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f16&EndDate=2026%2f12%2f16&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -213,7 +218,7 @@
    "start": "2026-11-06",
    "end": "2027-03-07",
    "allDay": true,
-   "intro": "嘉義素有「家將窟」之稱。百餘年來，家將在廟會上威武的神儀，成為這座城市深厚的信仰記憶。然而，當我們凝視那威赫鮮明的面譜，往往只看見神將形象，卻忽略顏料之下那一張張真實的臉孔。 「家將藝術節」以「人」作為重新理解家將的起點。他們來自百工百業，可能是學生、是工程師、廚師、軍警、修車技師或設計師，在日常生活中有各自的工作、家庭與煩惱，卻都在特定時刻走入廟埕，藉由畫面開臉、著服裝持法器的過程，暫時承接神將的名號與職司。 「裝將」不只是改變容貌…",
+   "intro": "11/15 來嘉義市看家將踩街，認識面譜底下的人 嘉義素有「家將窟」之稱。今年藝術節，從家將成員的日常說起。平時，他們有各自的工作與家庭。到了儀式時刻，才開臉、著裝，手持法器，隨隊走到神...",
    "price": "",
    "organizer": "嘉義市政府文化局",
    "url": "https://cabcy.chiayi.gov.tw/web/cabcych/HotActivitiesList_26110611590278343",
@@ -620,6 +625,24 @@
    "id": "d4388d677b"
   },
   {
+   "venue": "嘉義市・其他地點",
+   "hall": "晶饌婚宴會館",
+   "category": "展覽",
+   "title": "【嘉義農曆年前最後1場】2027/1/7~1/11嘉義傢俱名床全屋訂製櫃大展｜晶饌婚宴會館",
+   "start": "2027-01-07",
+   "end": "2027-01-11",
+   "allDay": true,
+   "intro": "免費參觀登記送好禮4選1！嘉義傢俱展農曆年前最後一檔1/7～1/11巡迴至嘉義晶饌婚宴會館（嘉義市西區友忠路528號），集結美國百年伊麗絲、艾瑞塔名床、英國床墊專櫃巡迴試賣，以及人氣沙發、全屋訂製櫃，年前優惠全面出清，全館1折起、床墊3折起！買L型沙發送上掀石面茶几、買手工床墊送單人休閒椅或沙發，成家專案送中島吧台桌＋義式床台！消費再送萬元購物金，滿額還可抽市價19,800元休閒單椅！報名到場滿500人再加碼抽羊駝，千人抽兩隻！年前換家…",
+   "price": "",
+   "organizer": "居家改造職人",
+   "url": "https://www.accupass.com/event/2612151552421927157366",
+   "ticket": "https://www.accupass.com/event/2612151552421927157366",
+   "image": "https://static.accupass.com/eventbanner/2612151559463207053610.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "403bc88a10"
+  },
+  {
    "venue": "嘉義縣表演藝術中心",
    "hall": "演藝廳",
    "category": "戲劇",
@@ -722,7 +745,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797304143",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797377567",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "f49684b034"
@@ -758,7 +781,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797304143",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797377567",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -776,7 +799,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797304143",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797377567",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -794,7 +817,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797304143",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797377567",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
