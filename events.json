@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16 09:29",
+ "updated": "2026-12-17 06:53",
  "sources": [
   {
    "source": "OPENTIX",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "source": "文化部開放資料",
@@ -58,8 +58,9 @@
   },
   {
    "source": "KKTIX",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden",
+   "kept": 1
   },
   {
    "source": "嘉義市文化局・藝文活動",
@@ -69,7 +70,7 @@
   {
    "source": "嘉義市政府・活動總覽",
    "ok": true,
-   "count": 5
+   "count": 11
   },
   {
    "source": "嘉義市觀光旅遊網",
@@ -84,10 +85,12 @@
   {
    "source": "HappenHere",
    "ok": true,
-   "count": 28
+   "count": 29
   }
  ],
- "warnings": [],
+ "warnings": [
+  "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 1 筆"
+ ],
  "events": [
   {
    "venue": "嘉義市立博物館",
@@ -180,6 +183,30 @@
    "id": "5c1aae6076"
   },
   {
+   "venue": "嘉義市・其他地點",
+   "hall": "側棟二樓特展廳",
+   "category": "活動",
+   "title": "手捧圓月半導體：lololol、eteam雙個展",
+   "start": "2026-10-24",
+   "end": "2026-12-20",
+   "allDay": true,
+   "intro": "「手捧圓月半導體：lololol、eteam雙個展」為台北藝術組織 lololol（張欣、林亭君）以及紐約藝術團隊 eteam（范善嘉、莫翰杰）兩組藝術家團隊的...",
+   "price": "",
+   "organizer": "嘉義市立美術館",
+   "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958362",
+   "ticket": "",
+   "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/955781/7fe19011-bc99-4ec6-bc6e-23a29a7e630b@710x470.jpg",
+   "source": "嘉義市政府・活動總覽",
+   "job": "嘉義市政府・活動總覽",
+   "also": [
+    {
+     "source": "嘉義市立美術館官網・當期展覽",
+     "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=955781"
+    }
+   ],
+   "id": "b7e68f7305"
+  },
+  {
    "venue": "嘉義市立博物館",
    "hall": "1樓特展廳",
    "category": "特展",
@@ -190,36 +217,12 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f16&EndDate=2026%2f12%2f16&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f17&EndDate=2026%2f12%2f17&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
    "job": "博物館・當期特展",
    "id": "f24b4d62d2"
-  },
-  {
-   "venue": "嘉義市立美術館",
-   "hall": "側棟二樓特展廳",
-   "category": "展覽",
-   "title": "手捧圓月半導體：lololol、eteam雙個展",
-   "start": "2026-10-24",
-   "end": "2026-12-20",
-   "allDay": true,
-   "intro": "「手捧圓月半導體：lololol、eteam雙個展」為台北藝術組織 lololol（張欣、林亭君）以及紐約藝術團隊 eteam（范善嘉、莫翰杰）兩組藝術家團隊的...",
-   "price": "",
-   "organizer": "嘉義市立美術館",
-   "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=955781",
-   "ticket": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958362",
-   "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/955781/7fe19011-bc99-4ec6-bc6e-23a29a7e630b@710x470.jpg",
-   "source": "嘉義市立美術館官網・當期展覽",
-   "job": "美術館・當期展覽",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_7468f6b3b61f498b42675feb81add40813562571dc280a7be8aaf407dfbfabb6/"
-    }
-   ],
-   "id": "b3f9a3d5ef"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -229,7 +232,7 @@
    "start": "2026-11-06",
    "end": "2027-03-07",
    "allDay": true,
-   "intro": "嘉義素有「家將窟」之稱。百餘年來，家將在廟會上威武的神儀，成為這座城市深厚的信仰記憶。然而，當我們凝視那威赫鮮明的面譜，往往只看見神將形象，卻忽略顏料之下那一張張真實的臉孔。 「家將藝術節」以「人」作為重新理解家將的起點。他們來自百工百業，可能是學生、是工程師、廚師、軍警、修車技師或設計師，在日常生活中有各自的工作、家庭與煩惱，卻都在特定時刻走入廟埕，藉由畫面開臉、著服裝持法器的過程，暫時承接神將的名號與職司。 「裝將」不只是改變容貌…",
+   "intro": "11/15 來嘉義市看家將踩街，認識面譜底下的人 嘉義素有「家將窟」之稱。今年藝術節，從家將成員的日常說起。平時，他們有各自的工作與家庭。到了儀式時刻，才開臉、著裝，手持法器，隨隊走到神...",
    "price": "",
    "organizer": "嘉義市政府文化局",
    "url": "https://cabcy.chiayi.gov.tw/web/cabcych/HotActivitiesList_26110611590278343",
@@ -286,9 +289,9 @@
    "id": "b8e3d4737c"
   },
   {
-   "venue": "嘉義市立美術館",
+   "venue": "嘉義市・其他地點",
    "hall": "本館棟1-3樓",
-   "category": "展覽",
+   "category": "活動",
    "title": "觀物視野—從物產至風景的生成",
    "start": "2026-11-20",
    "end": "2027-03-07",
@@ -296,18 +299,18 @@
    "intro": "過去的創作者因何種機緣與「物」相遇？當代藝術家又為何選擇與之對話？「觀物視野—從物產至風景的生成」從作品、檔案中的「物」出發，將美術史對風格、題材與...",
    "price": "",
    "organizer": "嘉義市立美術館",
-   "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352",
-   "ticket": "https://chiayiartmuseum.chiayi.gov.tw/News_Photo.aspx?n=13589&sms=14831?item=cy-artmuseum-836ba1ac",
+   "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958422",
+   "ticket": "",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/958352/e0896e6a-5a29-41ca-946b-d2feee2f1d13@710x470.png",
-   "source": "嘉義市立美術館官網・當期展覽",
-   "job": "美術館・當期展覽",
+   "source": "嘉義市政府・活動總覽",
+   "job": "嘉義市政府・活動總覽",
    "also": [
     {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_ea4d2bb224c37ea2c2922913b532b6da42e6d10aa900b632aeca0e5d4b9d42c4/"
+     "source": "嘉義市立美術館官網・當期展覽",
+     "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352"
     }
    ],
-   "id": "afc198d1df"
+   "id": "ba9ef7d9b2"
   },
   {
    "venue": "嘉義市立美術館",
@@ -407,24 +410,6 @@
    "id": "bc438ff27c"
   },
   {
-   "venue": "嘉義縣表演藝術中心",
-   "hall": "演藝廳",
-   "category": "其他",
-   "title": "新手村 節目",
-   "start": "2026-12-08 12:00",
-   "end": "2026-12-16 12:00",
-   "allDay": false,
-   "intro": "※工程師專用，非正式節目票券，請勿點選結帳購入。 ※工程師專用，非正式節目票券，請勿點選結帳購入。..",
-   "price": "免費",
-   "organizer": "OPENTIX",
-   "url": "https://www.opentix.life/event/2039242432009113601",
-   "ticket": "https://www.opentix.life/event/2039242432009113601",
-   "image": "https://s3.resource.opentix.life/default/programInfoDefault.png",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX",
-   "id": "a8489dbbe6"
-  },
-  {
    "venue": "嘉義市・其他地點",
    "hall": "",
    "category": "活動",
@@ -482,24 +467,6 @@
   },
   {
    "venue": "嘉義市・其他地點",
-   "hall": "尊皇大飯店",
-   "category": "活動",
-   "title": "12/16嘉義創新交流會",
-   "start": "2026-12-16 17:30",
-   "end": "2026-12-16 21:00",
-   "allDay": false,
-   "intro": "今年聖誕節，來一場不一樣的人脈交流派對！🎄 嘉義創新交流會12月例會，結合聖誕交換禮物、趣味團隊競賽、晚宴及跨產業交流，讓你在輕鬆愉快的氛圍中認識新朋友、拓展人脈，創造更多合作的可能性。 無論你是企業主、創業者、上班族，還是想拓展生活圈的朋友，都歡迎一起參與！",
-   "price": "",
-   "organizer": "夢想實踐家學院",
-   "url": "https://www.accupass.com/event/2612031414061970349427",
-   "ticket": "https://www.accupass.com/event/2612031414061970349427",
-   "image": "https://static.accupass.com/eventbanner/2612031413441862730248.jpg",
-   "source": "ACCUPASS 活動通",
-   "job": "ACCUPASS",
-   "id": "7f040f10e4"
-  },
-  {
-   "venue": "嘉義市・其他地點",
    "hall": "嘉義文化創意產業園區 新嘉義座",
    "category": "活動",
    "title": "2026 阮劇團封箱感謝祭「花開的理由」",
@@ -539,6 +506,24 @@
    "source": "ACCUPASS 活動通",
    "job": "ACCUPASS",
    "id": "57e0e707d3"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "南美里活動中心",
+   "category": "戲劇舞蹈",
+   "title": "斜槓青年創作體《那一天我們跟在雞屁股後面尋路》讀劇會",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "allDay": true,
+   "intro": "",
+   "price": "",
+   "organizer": "",
+   "url": "https://happenhere.tw/events/evt_5d98512f13d3105dfd76cd0225cce542fbf70d1cefb591a1801d5d1608e8daee/",
+   "ticket": "https://www.opentix.life/program/2105913187410526208",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "460288dc3e"
   },
   {
    "venue": "嘉義縣・其他地點",
@@ -801,15 +786,6 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795054612638pGMbXRWOe7.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_7f40529e6341a89089ff7d685fe7914ce1801ac607c8455043a2545e7b3064e1/"
-    }
-   ],
-   "maybeDup": [
-    "2026嘉義市國際管樂節-美國德州三一大學交響管樂團"
-   ],
    "id": "b6cbe124dc"
   },
   {
@@ -828,9 +804,6 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795054664158LKWzc2oLsC.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
-   "maybeDup": [
-    "2026嘉義市國際管樂節-日本早稻田大學爵士大樂隊"
-   ],
    "id": "27fe8b4cbb"
   },
   {
@@ -1095,9 +1068,6 @@
    "image": "https://s3.resource.opentix.life/upload/program/1793177745795ZzwSeiHRbz.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
-   "maybeDup": [
-    "職男人生3-達成激笑"
-   ],
    "id": "f3c2e444b3"
   },
   {
@@ -1116,9 +1086,6 @@
    "image": "https://s3.resource.opentix.life/upload/program/1793177745795ZzwSeiHRbz.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
-   "maybeDup": [
-    "職男人生3-達成激笑"
-   ],
    "id": "d7cce49702"
   },
   {
@@ -1191,7 +1158,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797384590",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797461618",
    "source": "神韻官網",
    "job": "神韻官網",
    "maybeDup": [
@@ -1230,7 +1197,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797384590",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797461618",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -1248,7 +1215,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797384590",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797461618",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -1266,7 +1233,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797384590",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797461618",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
@@ -1288,6 +1255,24 @@
    "source": "ACCUPASS 活動通",
    "job": "ACCUPASS",
    "id": "86ce82d097"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "森林之歌草地廣場",
+   "category": "活動",
+   "title": "LUCKY+1 Market｜來去嘉義草地市集 ⋆⊹ ──",
+   "start": "2027-01-24 14:00",
+   "end": "2027-01-24 20:00",
+   "allDay": false,
+   "intro": "LUCKY+1，音同台語的「來去嘉義」，也像是替新的一年多添一些好運。從招財、相聚到好喜歡！展覽期間將舉辦一場位在嘉義「森林之歌」廣場草地的市集，聚集30個生活選物、設計手作與風格飲食，逛逛攤位、聽聽音樂、吹吹風，或是就躺在草地上數星星，把平常匆忙的日子暫時放一邊。希望透過這次活動，讓每個來到現場的大家，都能遇見一些原本不認識的人、發現一些沒看過的東西、帶走一份對嘉義意外的 「哇 好喜歡。」",
+   "price": "",
+   "organizer": "辵辵計画",
+   "url": "https://www.accupass.com/event/2612110531221345581314",
+   "ticket": "https://www.accupass.com/event/2612110531221345581314",
+   "image": "https://static.accupass.com/eventbanner/2612160303261720368621.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "ec01009171"
   },
   {
    "venue": "嘉義市・其他地點",
