@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 07:32",
+ "updated": "2026-12-16 09:29",
  "sources": [
   {
    "source": "OPENTIX",
@@ -58,9 +58,8 @@
   },
   {
    "source": "KKTIX",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
-   "kept": 1
+   "ok": true,
+   "count": 1
   },
   {
    "source": "嘉義市文化局・藝文活動",
@@ -69,20 +68,26 @@
   },
   {
    "source": "嘉義市政府・活動總覽",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 0
+   "ok": true,
+   "count": 5
   },
   {
    "source": "嘉義市觀光旅遊網",
    "ok": true,
    "count": 2
+  },
+  {
+   "source": "集時通",
+   "ok": true,
+   "count": 3
+  },
+  {
+   "source": "HappenHere",
+   "ok": true,
+   "count": 28
   }
  ],
- "warnings": [
-  "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 1 筆",
-  "嘉義市政府・活動總覽：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆"
- ],
+ "warnings": [],
  "events": [
   {
    "venue": "嘉義市立博物館",
@@ -204,10 +209,16 @@
    "price": "",
    "organizer": "嘉義市立美術館",
    "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=955781",
-   "ticket": "",
+   "ticket": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958362",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/955781/7fe19011-bc99-4ec6-bc6e-23a29a7e630b@710x470.jpg",
    "source": "嘉義市立美術館官網・當期展覽",
    "job": "美術館・當期展覽",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_7468f6b3b61f498b42675feb81add40813562571dc280a7be8aaf407dfbfabb6/"
+    }
+   ],
    "id": "b3f9a3d5ef"
   },
   {
@@ -218,7 +229,7 @@
    "start": "2026-11-06",
    "end": "2027-03-07",
    "allDay": true,
-   "intro": "11/15 來嘉義市看家將踩街，認識面譜底下的人 嘉義素有「家將窟」之稱。今年藝術節，從家將成員的日常說起。平時，他們有各自的工作與家庭。到了儀式時刻，才開臉、著裝，手持法器，隨隊走到神...",
+   "intro": "嘉義素有「家將窟」之稱。百餘年來，家將在廟會上威武的神儀，成為這座城市深厚的信仰記憶。然而，當我們凝視那威赫鮮明的面譜，往往只看見神將形象，卻忽略顏料之下那一張張真實的臉孔。 「家將藝術節」以「人」作為重新理解家將的起點。他們來自百工百業，可能是學生、是工程師、廚師、軍警、修車技師或設計師，在日常生活中有各自的工作、家庭與煩惱，卻都在特定時刻走入廟埕，藉由畫面開臉、著服裝持法器的過程，暫時承接神將的名號與職司。 「裝將」不只是改變容貌…",
    "price": "",
    "organizer": "嘉義市政府文化局",
    "url": "https://cabcy.chiayi.gov.tw/web/cabcych/HotActivitiesList_26110611590278343",
@@ -226,6 +237,16 @@
    "image": "https://travel.chiayi.gov.tw/UploadPlugin?file=On%2B0AmiXd4EEuGXeKj6DbmwaZ2oyVNIAJeUIhM4N1GEi8Fn2zLYSprRRXvAXdu%2F2fbHuQjxhtQKzPDAvTkVc2A%3D%3D",
    "source": "嘉義市文化局・藝文活動",
    "job": "嘉義市文化局・藝文活動",
+   "also": [
+    {
+     "source": "嘉義市政府・活動總覽",
+     "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958833"
+    },
+    {
+     "source": "嘉義市觀光旅遊網",
+     "url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=90696b1b-139b-46c7-9dc3-8eacbd1b11e2&PageIndex=1&PageType=1"
+    }
+   ],
    "id": "a72dfe76e4"
   },
   {
@@ -247,6 +268,24 @@
    "id": "c850c600a3"
   },
   {
+   "venue": "嘉義市・其他地點",
+   "hall": "新光三越嘉義垂楊店",
+   "category": "活動",
+   "title": "新光三越嘉義垂楊店 寶可夢耶誕樹",
+   "start": "2026-11-20",
+   "end": "2027-01-03",
+   "allDay": true,
+   "intro": "寶可夢主題巨型耶誕樹，免費拍照打卡。實際以",
+   "price": "",
+   "organizer": "新聞報導",
+   "url": "https://happenhere.tw/events/evt_84f1148158336671d2c0959b6e067c1d6107227b02ddce820719e764895b7422/",
+   "ticket": "https://n.yam.com/Article/20261120594402",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "b8e3d4737c"
+  },
+  {
    "venue": "嘉義市立美術館",
    "hall": "本館棟1-3樓",
    "category": "展覽",
@@ -258,10 +297,16 @@
    "price": "",
    "organizer": "嘉義市立美術館",
    "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352",
-   "ticket": "",
+   "ticket": "https://chiayiartmuseum.chiayi.gov.tw/News_Photo.aspx?n=13589&sms=14831?item=cy-artmuseum-836ba1ac",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/958352/e0896e6a-5a29-41ca-946b-d2feee2f1d13@710x470.png",
    "source": "嘉義市立美術館官網・當期展覽",
    "job": "美術館・當期展覽",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_ea4d2bb224c37ea2c2922913b532b6da42e6d10aa900b632aeca0e5d4b9d42c4/"
+    }
+   ],
    "id": "afc198d1df"
   },
   {
@@ -330,10 +375,17 @@
    "price": "",
    "organizer": "嘉義市立美術館",
    "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=961301",
-   "ticket": "",
+   "ticket": "https://www.g9cip.com/activity/%e2%96%b82026%e7%ac%ac30%e5%b1%86%e6%a1%83%e5%9f%8e%e7%be%8e%e5%b1%95/",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/961301/fc21e8c0-f3a8-47d2-99a8-3222b510beb8@710x470.jpg",
    "source": "嘉義市立美術館官網・當期展覽",
    "job": "美術館・當期展覽",
+   "timeText": "每天 09:00–17:00",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_adf73e2d90dcfd311b0d4527d103c71cebeb4cb502e3ca397f7fa21ad3157ba9/"
+    }
+   ],
    "id": "384711ad48"
   },
   {
@@ -374,6 +426,62 @@
   },
   {
    "venue": "嘉義市・其他地點",
+   "hall": "",
+   "category": "活動",
+   "title": "115年長青健行活動 租稅常識問答送好禮",
+   "start": "2026-12-10",
+   "end": "2026-12-21",
+   "allDay": true,
+   "intro": "主辦單位：嘉義市政府財政稅務局 活動時間： 115 年 12 月 19 日（星期六）上午 8 時 活動地點：北香湖公園入口處廣場 活動內容： 嘉義市政府社會處舉辦「嘉義市 115 年度 『長青健行 樂活同行』 長青健行活動」 ，財稅局於現場設置多元租稅宣導站，宣導統一發票兌獎 APP 及綁定領獎帳戶、地方稅節稅撇步 ，並辦理租稅常識有獎徵答，參加民眾只要答對即獲得精美小禮物 1 份 ， 數量有限，送完為止。歡迎大家相招來拿好禮！ 選單",
+   "price": "",
+   "organizer": "財政稅務局",
+   "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=962784",
+   "ticket": "",
+   "image": "",
+   "source": "嘉義市政府・活動總覽",
+   "job": "嘉義市政府・活動總覽",
+   "id": "f0613848c2"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉義文化創意產業園區S棟 ─ 1F",
+   "category": "活動",
+   "title": "文化科技 OpenLab —— 文化釀造．科技新貌",
+   "start": "2026-12-12",
+   "end": "2027-01-03",
+   "allDay": true,
+   "intro": "嘉義文化創意產業園區活動。時間 12:00-17:00。詳細內容請見官方頁面。",
+   "price": "",
+   "organizer": "嘉義文化創意產業園區",
+   "url": "https://happenhere.tw/events/evt_88880786f9b4de67ef60ccd7ca2fdb6bea1ff7a28eb0360de77d7fecbcc5e477/",
+   "ticket": "https://www.g9cip.com/activity/%e2%96%b8%e6%96%87%e5%8c%96%e7%a7%91%e6%8a%80-openlab-%e6%96%87%e5%8c%96%e9%87%80%e9%80%a0%ef%bc%8e%e7%a7%91%e6%8a%80%e6%96%b0%e8%b2%8c/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "timeText": "每天 12:00–17:00",
+   "job": "HappenHere",
+   "id": "f0e2577be3"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉義文化創意產業園區S棟 ─ 2F 202",
+   "category": "活動",
+   "title": "《形與境之間》 Beyond the Realm of Forms",
+   "start": "2026-12-15",
+   "end": "2027-01-14",
+   "allDay": true,
+   "intro": "嘉義文化創意產業園區活動。時間 10:00-17:30。詳細內容請見官方頁面。",
+   "price": "",
+   "organizer": "嘉義文化創意產業園區",
+   "url": "https://happenhere.tw/events/evt_96c973acf3966ed87b7183c497473fb1a0da36d0a82b6a71f06fb7361286729f/",
+   "ticket": "https://www.g9cip.com/activity/%e2%96%b8open-house-%e2%9e%ab-%e3%80%8a%e5%bd%a2%e8%88%87%e5%a2%83%e4%b9%8b%e9%96%93%e3%80%8b-beyond-the-realm-of-forms/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "timeText": "每天 10:00–17:30",
+   "job": "HappenHere",
+   "id": "7eb4a7178a"
+  },
+  {
+   "venue": "嘉義市・其他地點",
    "hall": "尊皇大飯店",
    "category": "活動",
    "title": "12/16嘉義創新交流會",
@@ -406,6 +514,12 @@
    "image": "",
    "source": "KKTIX",
    "job": "KKTIX",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_2ea3353f6467ab211abd7a1b77362ccf1a107602594dc9fe2e3b83195fee6bec/"
+    }
+   ],
    "id": "465070ab39"
   },
   {
@@ -446,6 +560,109 @@
   },
   {
    "venue": "嘉義市・其他地點",
+   "hall": "嘉義文化創意產業園區",
+   "category": "市集",
+   "title": "Merry Christmas ➫ 嘉＋酒市集",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "allDay": true,
+   "intro": "嘉義文化創意產業園區活動。時間 13:00-18:00。詳細內容請見官方頁面。",
+   "price": "",
+   "organizer": "嘉義文化創意產業園區",
+   "url": "https://happenhere.tw/events/evt_eceeea1c5bc9981d2d971786723bca67b290e2f5061021379288a7fc8b872943/",
+   "ticket": "https://www.g9cip.com/activity/%e2%96%b8merry-christmas-%e2%9e%ab-%e5%98%89%ef%bc%8b%e9%85%92%e5%b8%82%e9%9b%86/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "timeText": "每天 13:00–18:00",
+   "job": "HappenHere",
+   "maybeDup": [
+    "嘉+酒 ➫ 12月把日子過成聖誕節"
+   ],
+   "id": "3e3b262a89"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉義文化創意產業園區",
+   "category": "市集",
+   "title": "嘉+酒 ➫ 12月把日子過成聖誕節",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "allDay": true,
+   "intro": "嘉義文化創意產業園區活動。時間 13:00-18:00。詳細內容請見官方頁面。",
+   "price": "",
+   "organizer": "嘉義文化創意產業園區",
+   "url": "https://happenhere.tw/events/evt_8a2d2c615e759d7101301f7f394f7dc51eeeec1cdbe7a5f682043f835e482a90/",
+   "ticket": "https://www.g9cip.com/activity/%e2%96%b8%e5%98%89%e9%85%92-%e2%9e%ab-12%e6%9c%88%e6%8a%8a%e6%97%a5%e5%ad%90%e9%81%8e%e6%88%90%e8%81%96%e8%aa%95%e7%af%80/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "timeText": "每天 13:00–18:00",
+   "job": "HappenHere",
+   "maybeDup": [
+    "Merry Christmas ➫ 嘉＋酒市集"
+   ],
+   "id": "283237f922"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "嘉藝點水道頭文創聚落",
+   "category": "市集",
+   "title": "嘉義朴子學習好日集・朴通市集",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "allDay": true,
+   "intro": "共 2 天：12/19、12/20。主辦單位：嘉義縣文化觀光局。 朴子水道頭「學習好日集・朴通市集」於嘉藝點水道頭文創聚落登場，結合市集、手作課程與聖誕氛圍。手作課為同檔活動。活動時間11:00–18:00。入場費官方未載明。",
+   "price": "",
+   "organizer": "",
+   "url": "https://jstmarket.tw/markets/chiayi-puzi-learning-good-day-market-20261219",
+   "ticket": "",
+   "image": "",
+   "source": "集時通",
+   "timeText": "每天 11:00–18:00",
+   "job": "集時通",
+   "id": "a64bb7a4ba"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "中埔穀倉農創園區",
+   "category": "市集",
+   "title": "穀倉市集（中埔穀倉農創園區）",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "allDay": true,
+   "intro": "共 2 天：12/19、12/20。穀倉市集（中埔穀倉農創園區），12/19（週六） 10:00–17:00，中埔穀倉農創園區（嘉義縣中埔鄉金蘭村14鄰頂山門36號）。阿里山世界遺產協會在中埔穀倉辦的週末市集，12 月只有 12/19–20 兩天。主辦阿里山世界遺產協會活動頁「穀倉市集 12月19、20日」：12/19–12/20，中埔穀倉農創園區，免費入場；活動頁未列時段，10:00–17:00 依 17847 招商文。",
+   "price": "免費",
+   "organizer": "",
+   "url": "https://jstmarket.tw/markets/chiayi-county-zhongpu-granary-market-20261219",
+   "ticket": "",
+   "image": "",
+   "source": "集時通",
+   "timeText": "每天 10:00–17:00",
+   "job": "集時通",
+   "id": "23e1e4426c"
+  },
+  {
+   "venue": "嘉義縣表演藝術中心",
+   "hall": "演藝廳",
+   "category": "表演",
+   "title": "魔幻樂章",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "allDay": true,
+   "intro": "嘉義縣表演藝術中心 演藝廳",
+   "price": "",
+   "organizer": "嘉義縣表演藝術中心",
+   "url": "https://happenhere.tw/events/evt_b5152f9b6a37468e4e81dcaaff861f57cb1a828edb89a553209907ea1789aaed/",
+   "ticket": "https://cypac.cyhg.gov.tw/News_Content.aspx?n=9232&s=1302583",
+   "image": "https://happenhere.tw/og/home.png",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "maybeDup": [
+    "魔幻樂章-銅管村嘉年華"
+   ],
+   "id": "6f41ff87df"
+  },
+  {
+   "venue": "嘉義市・其他地點",
    "hall": "1F古蹟棟中庭",
    "category": "活動",
    "title": "︙誠品書店嘉美館限定店 時光小聚⇥ 眾讀時光：午後微醺繪畫🍷",
@@ -460,7 +677,67 @@
    "image": "https://static.accupass.com/eventbanner/2611090603111550692827.jpg",
    "source": "ACCUPASS 活動通",
    "job": "ACCUPASS",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_b14552402a01843d5b6d5d9553e667028181a8ab01d661b1185e3db4394ab3c1/"
+    }
+   ],
    "id": "c9c73115b4"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "",
+   "category": "市集",
+   "title": "【茶の英語課】以茶會友 x 沉浸式英語 x 模擬茶市集",
+   "start": "2026-12-19 13:00",
+   "end": "2026-12-19 16:00",
+   "allDay": false,
+   "intro": "活動資訊整理自 Accupass 活動通，報名與票價請以活動頁為準。",
+   "price": "",
+   "organizer": "各活動主辦單位",
+   "url": "https://happenhere.tw/events/evt_dac1f052950e493b834e6c3dfae3d89a14246b66c17f815292dcfea495ba486b/",
+   "ticket": "https://www.accupass.com/event/2611260642281832046550",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "e57f342af2"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "中央噴水池圓環",
+   "category": "節慶",
+   "title": "嘉義市管樂節 管樂踩街嘉年華",
+   "start": "2026-12-19 14:00",
+   "end": "",
+   "allDay": false,
+   "intro": "管樂團從噴水池圓環出發踩街，免費看；晚上另有歌手演出。資料整理自〈嘉義市政府〉公開頁面，以",
+   "price": "",
+   "organizer": "嘉義市政府",
+   "url": "https://happenhere.tw/events/evt_be57e3b5c6597a7765aebd36d60c498cfbee83f757ba87aaaa34463ded858c95/",
+   "ticket": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962523",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "71b4992197"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "晴晴百寶盒",
+   "category": "活動",
+   "title": "聖誕新年幸福收藏派對",
+   "start": "2026-12-19 14:00",
+   "end": "",
+   "allDay": false,
+   "intro": "親子競賽、交換禮物與家庭攝影，每組2999元，限有12歲以下兒童的家庭。實際以",
+   "price": "",
+   "organizer": "晴晴百寶盒",
+   "url": "https://happenhere.tw/events/evt_8ca9489fabb6da90cf994ecb801fb0826e578a3615b568b75e78ffbdc5a1eaa4/",
+   "ticket": "https://www.qingtbox.com/product/cany/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "6b8d921c50"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -478,7 +755,35 @@
    "image": "https://s3.resource.opentix.life/upload/program/1787904781557raA1j1l4go.png",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
+   "timeText": "每天 14:30–16:30",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_a5ba8e8cd6ab68e61d5f400ae59c1d4fab2d672a6b974f1051f9a22e8d97fb20/"
+    }
+   ],
+   "maybeDup": [
+    "魔幻樂章"
+   ],
    "id": "9cdb070980"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "嘉義縣大林鎮中坑里南華路一段55號",
+   "category": "運動",
+   "title": "2026南華30 南華盃-遇見Darling城堡馬拉松",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "allDay": true,
+   "intro": "項目：42K、21K、14K、8K、3K。報名狀態：已截止報名。賽事資訊整理自運動筆記，報名與最新公告請以",
+   "price": "",
+   "organizer": "各賽事主辦單位",
+   "url": "https://happenhere.tw/events/evt_91893d3bf096732138a5a9de900bf1b7b974cb8abc55dad06a0cfe691d32eff5/",
+   "ticket": "https://running.biji.co/index.php?q=competition&act=info&cid=12992",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "9141dd5427"
   },
   {
    "venue": "嘉義市文化中心音樂廳",
@@ -496,6 +801,15 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795054612638pGMbXRWOe7.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_7f40529e6341a89089ff7d685fe7914ce1801ac607c8455043a2545e7b3064e1/"
+    }
+   ],
+   "maybeDup": [
+    "2026嘉義市國際管樂節-美國德州三一大學交響管樂團"
+   ],
    "id": "b6cbe124dc"
   },
   {
@@ -514,6 +828,9 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795054664158LKWzc2oLsC.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
+   "maybeDup": [
+    "2026嘉義市國際管樂節-日本早稻田大學爵士大樂隊"
+   ],
    "id": "27fe8b4cbb"
   },
   {
@@ -532,6 +849,12 @@
    "image": "https://s3.resource.opentix.life/upload/program/1796369119389sLf9Qx4bZw.png",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_0bf52e62a2d649552a400abece31b18f3aec2a68d753393e664d20f706a2f24a/"
+    }
+   ],
    "id": "4ab36fe636"
   },
   {
@@ -589,6 +912,24 @@
    "id": "9d5b325fe4"
   },
   {
+   "venue": "嘉義市・其他地點",
+   "hall": "遠東百貨陽光廣場",
+   "category": "市集",
+   "title": "小日市集 冬日祭典（遠東百貨陽光廣場）",
+   "start": "2026-12-25",
+   "end": "2026-12-27",
+   "allDay": true,
+   "intro": "市集檔期整理自台灣市集網（攤商招商資訊），實際營業時間與攤位以",
+   "price": "",
+   "organizer": "各市集主辦單位",
+   "url": "https://happenhere.tw/events/evt_a209886d255012e67a22e6cdbcf3ed6589c6f6cf5186a10bb9b44c0aff124e32/",
+   "ticket": "https://www.twmarket.tw/2026-12-2512-27-%e5%98%89%e7%be%a9%e5%b8%82-%e9%81%a0%e6%9d%b1%e7%99%be%e8%b2%a8%e9%99%bd%e5%85%89%e5%bb%a3%e5%a0%b4-%e5%b0%8f%e6%97%a5%e5%b8%82%e9%9b%86-%e5%86%ac%e6%97%a5%e7%a5%ad%e5%85%b8/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "e1ff9e36fe"
+  },
+  {
    "venue": "嘉義縣表演藝術中心",
    "hall": "演藝廳",
    "category": "音樂",
@@ -607,6 +948,24 @@
    "id": "e81fadd9d0"
   },
   {
+   "venue": "嘉義縣・其他地點",
+   "hall": "東石塭仔慈安宮",
+   "category": "市集",
+   "title": "東石FUN肆玩 塭仔市集",
+   "start": "2026-12-27 15:00",
+   "end": "2026-12-27 19:00",
+   "allDay": false,
+   "intro": "東石FUN肆玩 塭仔市集於2026-12-27（週日）在東石塭仔慈安宮舉行。時段15:00–19:00。東石塭仔慈安宮前的在地市集。主辦：Rise活動企劃。",
+   "price": "",
+   "organizer": "",
+   "url": "https://jstmarket.tw/markets/chiayi-county-dongshi-wenzi-market-20261227",
+   "ticket": "",
+   "image": "",
+   "source": "集時通",
+   "job": "集時通",
+   "id": "6c96e735b2"
+  },
+  {
    "venue": "嘉義縣表演藝術中心",
    "hall": "演藝廳",
    "category": "音樂",
@@ -623,6 +982,42 @@
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
    "id": "d4388d677b"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉義市立體育場",
+   "category": "音樂",
+   "title": "迎接2027嘉義市跨年晚會",
+   "start": "2026-12-31 18:00",
+   "end": "",
+   "allDay": false,
+   "intro": "以「綻放」為主題，12/31 18:00 起。首波卡司 U:NUS、香蕉哥哥、張文綺、禾羽、BK&Vigoz，更多卡司陸續公布。資料整理自〈嘉義市政府文化局〉公開頁面，以",
+   "price": "",
+   "organizer": "嘉義市政府文化局",
+   "url": "https://happenhere.tw/events/evt_b1cb1fc0231fdd9ec96f1c41a472f27158b311412279e58292e94cf95d997e4e/",
+   "ticket": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960595",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "d1e0531c5b"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "阿里山森林遊樂區祝山觀日平台",
+   "category": "音樂",
+   "title": "2027 阿里山日出印象音樂會（元旦第一道曙光）",
+   "start": "2027-01-01 05:30",
+   "end": "",
+   "allDay": false,
+   "intro": "元旦清晨在祝山觀日平台聽音樂會迎曙光，樂興之時管絃樂團、李齊、離譜樂團演出。林鐵元旦凌晨開出祝山觀日列車，車票分階段預售。資料整理自〈阿里山林業鐵路及文化資產管理處〉公開頁面，以",
+   "price": "",
+   "organizer": "阿里山林業鐵路及文化資產管理處",
+   "url": "https://happenhere.tw/events/evt_a8995eba7b722f8fd41d224d16e99be96366b23da42f3f0670b38d8ce4b38400/",
+   "ticket": "https://afrch.forest.gov.tw/AllNews/0079748",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "40e4a4267e"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -658,7 +1053,31 @@
    "image": "https://s3.resource.opentix.life/upload/program/1793177745795ZzwSeiHRbz.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_821fc3a7e9dfaeef1c67572aaacebafb05d7253cc756b59318bbbeb7d35d0d50/"
+    }
+   ],
    "id": "0c65afe66f"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "檜意森活村",
+   "category": "市集",
+   "title": "森㗊市 迎春公益市集（檜意森活村）",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "allDay": true,
+   "intro": "市集檔期整理自台灣市集網（攤商招商資訊），實際營業時間與攤位以",
+   "price": "",
+   "organizer": "各市集主辦單位",
+   "url": "https://happenhere.tw/events/evt_399051407ee2343751a98da3199f370f6678960079cae94cceb88642bb26f944/",
+   "ticket": "https://www.twmarket.tw/2027-01-0901-10-%e5%98%89%e7%be%a9%e5%b8%82-%e6%aa%9c%e6%84%8f%e6%a3%ae%e6%b4%bb%e6%9d%91-%e6%a3%ae%e3%97%8a%e5%b8%82-%e8%bf%8e%e6%98%a5%e5%85%ac%e7%9b%8a%e5%b8%82%e9%9b%86/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "0c7cec450e"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -676,6 +1095,9 @@
    "image": "https://s3.resource.opentix.life/upload/program/1793177745795ZzwSeiHRbz.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
+   "maybeDup": [
+    "職男人生3-達成激笑"
+   ],
    "id": "f3c2e444b3"
   },
   {
@@ -694,6 +1116,9 @@
    "image": "https://s3.resource.opentix.life/upload/program/1793177745795ZzwSeiHRbz.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
+   "maybeDup": [
+    "職男人生3-達成激笑"
+   ],
    "id": "d7cce49702"
   },
   {
@@ -734,6 +1159,27 @@
   },
   {
    "venue": "嘉義縣表演藝術中心",
+   "hall": "演藝廳",
+   "category": "表演",
+   "title": "神韻2027台灣巡迴演出",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "allDay": true,
+   "intro": "每年，神韻會從古代二十多個朝代及五十族裔的文化遺產中擷取表演的題材，推出一套全新的節目。演員們在短短的二小時內20個節目，以短小的舞劇，展現中華五千年歷史文化中的精髓，從漢唐盛世到明清宮廷，從江南美景到西北高原，舞蹈和舞劇節目的場景設置涵蓋神州每一處土地、每一段時光。 節目中也展現了各式各樣的人物，從端莊秀美的仕女到馳騁沙場的大將，從仙風道骨的道教祖師到嬉笑怒罵的市井小民，個個都栩栩如生。 隨著一聲鑼響，大幕拉開，天國聖界的勝景、神州大…",
+   "price": "",
+   "organizer": "嘉義縣表演藝術中心",
+   "url": "https://happenhere.tw/events/evt_d2d6581a17255abebaab727c328ce8d11af07c57412095f5774904a998f38944/",
+   "ticket": "https://cypac.cyhg.gov.tw/News_Content.aspx?n=9232&s=1322863",
+   "image": "https://happenhere.tw/og/home.png",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "maybeDup": [
+    "神韻藝術團"
+   ],
+   "id": "e3a74c5eb1"
+  },
+  {
+   "venue": "嘉義縣表演藝術中心",
    "hall": "",
    "category": "舞蹈",
    "title": "神韻藝術團",
@@ -745,9 +1191,12 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797377567",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797384590",
    "source": "神韻官網",
    "job": "神韻官網",
+   "maybeDup": [
+    "神韻2027台灣巡迴演出"
+   ],
    "id": "f49684b034"
   },
   {
@@ -781,7 +1230,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797377567",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797384590",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -799,7 +1248,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797377567",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797384590",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -817,7 +1266,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797377567",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797384590",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
@@ -857,6 +1306,42 @@
    "source": "ACCUPASS 活動通",
    "job": "ACCUPASS",
    "id": "acb4c3bde3"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉義大福興宮月老廟",
+   "category": "市集",
+   "title": "新春祈福嘉年華（嘉義大福興宮月老廟）",
+   "start": "2027-02-06",
+   "end": "2027-02-10",
+   "allDay": true,
+   "intro": "市集檔期整理自台灣市集網（攤商招商資訊），實際營業時間與攤位以",
+   "price": "",
+   "organizer": "各市集主辦單位",
+   "url": "https://happenhere.tw/events/evt_b6f88167e12517931c15841bcfd5e8f879e7a420e17a5e82061f4967ba4e003a/",
+   "ticket": "https://www.twmarket.tw/2027-02-0602-10-%e5%98%89%e7%be%a9%e5%b8%82-%e5%98%89%e7%be%a9%e5%a4%a7%e7%a6%8f%e8%88%88%e5%ae%ae%e6%9c%88%e8%80%81%e5%bb%9f-%e6%96%b0%e6%98%a5%e7%a5%88%e7%a6%8f%e5%98%89%e5%b9%b4%e8%8f%af/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "aa3bfc64af"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "檜意森活村",
+   "category": "市集",
+   "title": "山杉市集尋福記（檜意森活村）",
+   "start": "2027-02-08",
+   "end": "2027-02-09",
+   "allDay": true,
+   "intro": "市集檔期整理自台灣市集網（攤商招商資訊），實際營業時間與攤位以",
+   "price": "",
+   "organizer": "各市集主辦單位",
+   "url": "https://happenhere.tw/events/evt_9fa6497ca1c8eaaaa1593e8dcbaad1e2544cf4347a55b593d888b4618418e7c8/",
+   "ticket": "https://www.twmarket.tw/2027-02-0802-09-%e5%98%89%e7%be%a9%e5%b8%82-%e6%aa%9c%e6%84%8f%e6%a3%ae%e6%b4%bb%e6%9d%91-%e5%b1%b1%e6%9d%89%e5%b8%82%e9%9b%86%e5%b0%8b%e7%a6%8f%e8%a8%98/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "74a3e9d4d0"
   },
   {
    "venue": "嘉義市・其他地點",

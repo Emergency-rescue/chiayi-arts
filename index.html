@@ -64,6 +64,10 @@ tbody tr:hover{background:color-mix(in srgb,var(--accent-soft) 40%,transparent)}
 .b.cat{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:400}
 .b.now{background:#2f7d4f;color:#fff}
 .b.today{background:var(--accent);color:#fff}
+.b.dup{background:#fff4d6;color:#8a5a00;border:1px solid #f0c75e;font-weight:700}
+.dupnote{font-size:12px;color:#8a5a00;margin-top:3px}
+.also{font-size:12px;color:var(--muted);margin-top:4px}
+.also a{font-size:12px;margin-right:6px}
 .intro{color:var(--muted);max-width:440px}
 .intro p{margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .intro.open p{display:block}
@@ -197,7 +201,8 @@ dialog h2{font-family:var(--serif);margin:0 0 12px;font-size:22px}
     <li>嘉義縣表演藝術中心、嘉義市文化中心音樂廳：OPENTIX 售票系統、文化部「文化活動」開放資料、ACCUPASS 活動通、神韻官網</li>
     <li>嘉義市立美術館：官網「當期展覽」「新展預告」「活動及推廣」</li>
     <li>嘉義市立博物館：官網「當期特展」「特展預告」「活動報名」「常設展」</li>
-    <li>嘉義縣市其他地點：嘉義市政府「活動總覽」、嘉義市文化局「藝文活動」、嘉義市觀光旅遊網、KKTIX、ACCUPASS 活動通，以及同仁自行新增的活動</li>
+    <li>嘉義縣市其他地點：嘉義市政府「活動總覽」、嘉義市文化局「藝文活動」、嘉義市觀光旅遊網、KKTIX、ACCUPASS 活動通、集時通（市集）、HappenHere 好事有約，以及同仁自行新增的活動</li>
+    <li>重複檢核：同一個活動出現在好幾個網站時，只保留資料最完整的一筆，其他網站列在「也刊登於」；不確定是不是同一個的，會標上「可能重複」交給同仁判斷</li>
   </ul>
   <div id="srcstat"></div>
   <div id="warnbox" class="warnbox" hidden></div>
@@ -248,6 +253,20 @@ const store={get(k){try{return localStorage.getItem(k)||""}catch(e){return ""}},
 let myName=store.get("cyName");
 
 function dayOf(s){return (s||"").slice(0,10)}
+// ---- 重複檢核：名稱相近、日期重疊，就視為可能是同一個活動 ----
+function normT(t){return String(t||"").toLowerCase().replace(/[^\p{L}\p{N}]/gu,"")}
+function bigrams(x){const a=[];for(let i=0;i<x.length-1;i++)a.push(x.slice(i,i+2));return a}
+function similarTitle(a,b){
+  const x=normT(a),y=normT(b);if(!x||!y)return false;
+  if(x===y)return true;
+  if(Math.min(x.length,y.length)>=4&&(x.includes(y)||y.includes(x)))return true;
+  const A=bigrams(x),B=bigrams(y);if(!A.length||!B.length)return false;
+  const pool=B.slice();let hit=0;
+  for(const g of A){const i=pool.indexOf(g);if(i>=0){hit++;pool.splice(i,1)}}
+  return 2*hit/(A.length+B.length)>=0.6;
+}
+function datesOverlap(a,b){if(!a.start||!b.start)return false;return dayOf(a.start)<=lastDay(b)&&dayOf(b.start)<=lastDay(a)}
+function findSimilar(ev,list){return list.filter(o=>o.id!==ev.id&&datesOverlap(o,ev)&&similarTitle(o.title,ev.title))}
 function lastDay(e){return dayOf(e.end)||dayOf(e.start)}
 function fmtDay(s){if(!s)return"";const d=new Date(s.slice(0,10)+"T00:00");return `${d.getFullYear()}/${pad(d.getMonth()+1)}/${pad(d.getDate())}<span class="wk">（${WD[d.getDay()]}）</span>`}
 function whenHTML(e){
@@ -338,16 +357,18 @@ function update(){
     const v=VENUES.find(x=>x.name===e.venue)||{color:"var(--muted)"};
     const links=[e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">詳細資訊 ↗</a>`:"",
       e.ticket&&e.ticket!==e.url?`<a href="${esc(e.ticket)}" target="_blank" rel="noopener">購票 ↗</a>`:""].join("");
+    const also=(e.also||[]).filter(x=>x.url).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)} ↗</a>`).join("");
     return `<tr>
       <td class="c-img">${e.image?`<img class="thumb" loading="lazy" src="${esc(e.image)}" alt="" onerror="this.remove()">`:""}</td>
       <td><div class="venue"><span class="bar" style="background:${v.color}"></span><span>${esc(e.venue)}${e.hall?`<span class="hall">${esc(e.hall)}</span>`:""}</span></div></td>
       <td class="when">${whenHTML(e)}</td>
       <td class="c-title"><div class="title">${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>`:esc(e.title)}</div>
-        <div class="badges">${status(e)}<span class="b cat">${esc(e.category)}</span>${e.price?`<span class="b cat">${/^\d/.test(e.price)?"NT$ "+esc(e.price):esc(e.price)}</span>`:""}</div>
-        ${e.organizer?`<div class="org">主辦：${esc(e.organizer)}</div>`:""}</td>
+        <div class="badges">${status(e)}${e.dupWith&&e.dupWith.length?'<span class="b dup">可能重複</span>':""}<span class="b cat">${esc(e.category)}</span>${e.price?`<span class="b cat">${/^\d/.test(e.price)?"NT$ "+esc(e.price):esc(e.price)}</span>`:""}</div>
+        ${e.organizer?`<div class="org">主辦：${esc(e.organizer)}</div>`:""}
+        ${e.dupWith&&e.dupWith.length?`<div class="dupnote">可能跟「${e.dupWith.map(esc).join("」「")}」是同一個活動，請確認後再分級、認領</div>`:""}</td>
       ${team.role?`<td class="c-promo">${promoHTML(e)}</td>`:""}
       <td class="c-intro"><div class="intro">${e.intro?`<p>${esc(e.intro)}</p>${e.intro.length>70?'<button class="more">展開</button>':""}`:'<p style="opacity:.6">（來源未提供簡介）</p>'}</div></td>
-      <td class="c-links links">${links}${e.custom&&(team.role==="grader"||e.addedBy===myName)?`<br><button class="btn ghost small" data-act="delEvent" data-id="${esc(e.id)}">刪除這筆</button>`:""}</td></tr>
+      <td class="c-links links">${links}${also?`<div class="also">也刊登於：<br>${also}</div>`:""}${e.custom&&(team.role==="grader"||e.addedBy===myName)?`<br><button class="btn ghost small" data-act="delEvent" data-id="${esc(e.id)}">刪除這筆</button>`:""}</td></tr>
       ${team.role&&team.open.has(e.id)?`<tr class="detail"><td colspan="7">${detailHTML(e)}</td></tr>`:""}`;
   }).join("");
   document.querySelectorAll(".teamonly").forEach(x=>x.hidden=!team.role);
@@ -416,7 +437,18 @@ function apply(d){
     start:(c.start||"").replace(/\//g,"-").slice(0,10),end:(c.end||c.start||"").replace(/\//g,"-").slice(0,10),allDay:true,timeText:c.time,category:c.category||"其他",
     intro:c.intro,price:"",organizer:"同仁新增："+c.addedBy,url:c.url,ticket:"",image:"",custom:true,addedBy:c.addedBy}))
     .filter(e=>!e.start||lastDay(e)>=today));
+  markDups();
   document.getElementById("total").textContent=EVENTS.length;
+}
+// 自動抓取時已標好的「可能重複」，加上同仁新增的活動跟列表中相近活動的比對
+function markDups(){
+  for(const e of EVENTS)e.dupWith=(e.maybeDup||[]).slice();
+  for(const c of EVENTS.filter(e=>e.custom)){
+    for(const o of findSimilar(c,EVENTS)){
+      if(!c.dupWith.includes(o.title))c.dupWith.push(o.title);
+      if(!o.dupWith.includes(c.title))o.dupWith.push(c.title);
+    }
+  }
 }
 function info(e){return {id:e.id,title:e.title,venue:e.venue,date:(e.start||"").slice(0,16)+(e.end&&dayOf(e.end)!==dayOf(e.start)?" ～ "+dayOf(e.end):"")}}
 async function onAct(a){
@@ -478,6 +510,9 @@ function openAdd(){
     if(!await needName())return;
     const ev=Object.fromEntries(new FormData(f).entries());
     if(ev.end&&ev.end<ev.start)ev.end=ev.start;
+    const sim=findSimilar({id:"",title:ev.title,start:ev.start,end:ev.end||ev.start},EVENTS);
+    if(sim.length&&!confirm("列表裡已經有相近的活動：\n\n"+sim.slice(0,5).map(o=>"・"+o.title+"（"+dayOf(o.start)+(lastDay(o)!==dayOf(o.start)?" ～ "+lastDay(o):"")+"）").join("\n")+
+      "\n\n可能是同一個活動。確定還要新增嗎？\n（按「取消」就不新增）"))return;
     call({action:"addEvent",event:ev});
   };
 }
@@ -489,7 +524,7 @@ function initTeam(){
 }
 
 fetch("events.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  BASE=d.events;EVENTS=BASE.slice();
+  BASE=d.events;EVENTS=BASE.slice();markDups();
   document.getElementById("updated").textContent=d.updated;
   document.getElementById("total").textContent=EVENTS.length;
   document.getElementById("srcstat").innerHTML="本次抓取："+d.sources.map(s=>

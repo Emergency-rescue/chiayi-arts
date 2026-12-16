@@ -8,7 +8,8 @@
   - 嘉義市立美術館：官網「當期展覽」「新展預告」「活動及推廣」
   - 嘉義市立博物館：官網「當期特展」「特展預告」「活動報名」「常設展」
   - 嘉義縣市其他地點：嘉義市政府「活動總覽」、嘉義市文化局「藝文活動」、
-    嘉義市觀光旅遊網「活動消息」、KKTIX 與 ACCUPASS（搜尋「嘉義」）
+    嘉義市觀光旅遊網「活動消息」、KKTIX 與 ACCUPASS（搜尋「嘉義」）、
+    集時通（市集）、HappenHere 好事有約（嘉義活動整理）
 只用 Python 標準函式庫，可直接放到 GitHub Actions 排程執行。
 """
 import difflib
@@ -397,6 +398,214 @@ def from_travel():
     return rows
 
 
+# ---------- HappenHere 好事有約：嘉義各分類頁，逐一讀活動頁的結構化資料 ----------
+HH_PAGES = ("events", "events/this-week", "events/this-month", "events/next-month",
+            "markets", "exhibitions", "family", "christmas", "countdown")
+
+
+def guess_cat(title, label=""):
+    t = f"{label} {title}"
+    for k, c in (("市集", "市集"), ("展", "展覽"), ("講座", "講座"), ("課", "課程"),
+                 (r"音樂|演唱|樂團|爵士", "音樂"), (r"劇|戲|舞", "戲劇舞蹈"), (r"節|祭|嘉年華|跨年|晚會|踩街", "節慶")):
+        if re.search(k, t):
+            return c
+    return label or "活動"
+
+
+def ld_event(page):
+    for m in re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S):
+        try:
+            d = json.loads(m)
+        except ValueError:
+            continue
+        for x in (d.get("@graph") or [d]) if isinstance(d, dict) else []:
+            if isinstance(x, dict) and x.get("@type") == "Event":
+                return x
+    return None
+
+
+def ld_row(e, **kw):
+    """把網頁裡 schema.org 的 Event 轉成一筆活動；不在嘉義就回傳 None。"""
+    loc = e.get("location") or {}
+    addr = loc.get("address") or {}
+    if isinstance(addr, dict):
+        addr = "".join(str(addr.get(k) or "") for k in ("addressRegion", "addressLocality", "streetAddress"))
+    place = (loc.get("name") or "").strip()
+    venue = place_venue(f"{place} {addr}")
+    if not venue:
+        return None
+    t0, t1 = e.get("startDate") or "", e.get("endDate") or ""
+    multi = bool(t1) and t0[:10] != t1[:10]
+    tm = ""
+    if multi and len(t0) > 10 and len(t1) > 10 and t0[11:16] != "00:00":
+        tm = f"每天 {t0[11:16]}–{t1[11:16]}"
+    org = e.get("organizer") or {}
+    row = ev(venue=venue, hall=place if venue in (V_CITY_OTHER, V_CNTY_OTHER) else "",
+             title=html.unescape(e.get("name") or "").strip(), intro=short(e.get("description") or ""),
+             organizer=(org.get("name") or "") if isinstance(org, dict) else "",
+             price="免費" if e.get("isAccessibleForFree") else "",
+             start=t0[:10] if multi else t0[:16].replace("T", " "),
+             end=(t1[:10] if multi else t1[:16].replace("T", " ")), allDay=multi, **kw)
+    if tm:
+        row["timeText"] = tm
+    if venue == V_PAC:
+        row["hall"] = next((h for h in ("演藝廳", "實驗劇場", "展覽室", "戶外廣場") if h in place), "")
+    return row
+
+
+def md_date(m, d):
+    """「12/17」這種沒有年份的日期：取離今天最近的那一年。"""
+    best = None
+    for y in (TODAY.year - 1, TODAY.year, TODAY.year + 1):
+        try:
+            x = date(y, m, d)
+        except ValueError:
+            continue
+        if best is None or abs((x - TODAY).days) < abs((best - TODAY).days):
+            best = x
+    return best
+
+
+def hh_page(s, u):
+    """讀 HappenHere 活動頁。有結構化資料就用；沒有（不少活動頁是空的）就讀畫面上的日期、時間、地點欄位。"""
+    e = ld_event(s)
+    title = clean((re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S) or [None, ""])[1])
+    label = clean((re.search(r'class="category-badge[^"]*">(.*?)</span>', s, re.S) or [None, ""])[1])
+    link = re.search(r'class="official-action[^"]*" href="([^"]+)"', s) or \
+        re.search(r'href="([^"]+)" class="official-action', s)
+    kw = dict(category=guess_cat(title or (e or {}).get("name", ""), "" if label == "其他" else label),
+              url=u, ticket=html.unescape(link.group(1)) if link else "", source="HappenHere 好事有約")
+    row = ld_row(e, **kw) if e else hh_fields(s, title, kw) if title else None
+    if not row or not_event(row["title"]):
+        return None
+    a, b = day_range(row)
+    if a and b and (date.fromisoformat(b) - date.fromisoformat(a)).days > 120:
+        return None  # 長期公告、常態服務，不是單一活動
+    if row["end"].endswith("23:59"):
+        row["end"] = ""
+    if row["hall"] in ("線上活動", "嘉義市", "嘉義縣"):
+        row["hall"] = ""
+    return row
+
+
+def hh_fields(s, title, kw):
+    # 只讀主要活動區塊；頁面下方「相關活動」也有同樣的日期、地點欄位，不能混進來
+    main = s[s.find("<h1"):]
+    cut = [x for x in (main.find("action-dock"), main.find("相關活動")) if x > 0]
+    main = main[:min(cut)] if cut else main
+    fields = {}
+    for k, v in re.findall(r"<dt>(.*?)</dt>\s*<dd[^>]*>(.*?)</dd>", main, re.S):
+        fields.setdefault(clean(k), clean(v))
+    txt = fields.get("日期", "")
+    full = re.findall(r"(\d{4})[/.-](\d{1,2})[/.-](\d{1,2})", txt)
+    if full:
+        d0, d1 = (date(int(a), int(b), int(c)) for a, b, c in (full[0], full[-1]))
+    else:
+        md = re.findall(r"(?<!\d)(\d{1,2})/(\d{1,2})(?!\d)", txt)
+        if not md:
+            return None
+        d0 = md_date(int(md[0][0]), int(md[0][1]))
+        d1 = md_date(int(md[-1][0]), int(md[-1][1]))
+    if not d0 or not d1:
+        return None
+    if d1 < d0:
+        d1 = date(d0.year + (1 if d1.month < d0.month else 0), d1.month, d1.day)
+    where = fields.get("地點", "")
+    venue = place_venue(where) or V_CITY_OTHER  # 這些頁面都來自 HappenHere 的嘉義分類
+    tm = re.findall(r"\d{1,2}:\d{2}", fields.get("時間", ""))
+    body = s[s.find("<h1"):]
+    body = body[:body.find("相關活動")] if "相關活動" in body else body
+    intro = re.search(r"活動介紹\s*</[^>]+>(.*?)(?:主辦單位|<div class=\"action-dock)", body, re.S)
+    org = re.search(r"主辦單位\s*</[^>]+>\s*(.*?)(?:資料來源|</div>)", body, re.S)
+    row = ev(venue=venue, title=title, intro=short(intro.group(1)) if intro else "",
+             organizer=clean(org.group(1)) if org else "", **kw)
+    row["hall"] = where.split(" ")[0] if venue in (V_CITY_OTHER, V_CNTY_OTHER) else ""
+    if venue == V_PAC:
+        row["hall"] = next((h for h in ("演藝廳", "實驗劇場", "展覽室", "戶外廣場") if h in where), "")
+    if d0 == d1 and tm:
+        row.update(start=f"{d0} {tm[0]:0>5}", end=f"{d0} {tm[1]:0>5}" if len(tm) > 1 else "", allDay=False)
+    else:
+        row.update(start=d0.isoformat(), end=d1.isoformat(), allDay=True)
+        if tm:
+            row["timeText"] = f"每天 {tm[0]}–{tm[1]}" if len(tm) > 1 else f"每天 {tm[0]} 起"
+    return row
+
+
+def from_happenhere():
+    base = "https://happenhere.tw"
+    urls = []
+    for p in HH_PAGES:
+        try:
+            s = get(f"{base}/chiayi/{p}/", timeout=30)
+        except Exception:
+            if p == "events":
+                raise
+            continue
+        urls += [u for u in re.findall(r'https://happenhere\.tw/events/evt_[0-9a-f]+/', s) +
+                 [base + x for x in re.findall(r'href="(/events/evt_[0-9a-f]+/)"', s)] if u not in urls]
+    if not urls:
+        raise RuntimeError("HappenHere 嘉義頁面讀不到任何活動連結，網站格式可能改了")
+    rows, missing = [], 0
+    for u in urls:
+        try:
+            s = get(u, timeout=30)
+        except Exception:
+            continue
+        r = hh_page(s, u)
+        if r:
+            rows.append(r)
+        else:
+            missing += 1
+    if missing == len(urls):
+        raise RuntimeError("HappenHere 活動頁都讀不到日期和名稱，網站格式可能改了")
+    return rows
+
+
+# ---------- 集時通：嘉義縣、嘉義市的市集 ----------
+def from_jstmarket():
+    base = "https://jstmarket.tw"
+    slugs = []
+    for city in ("chiayi-county", "chiayi-city"):
+        s = get(f"{base}/markets?region=south&city={city}", timeout=40)
+        if "場市集" not in s:
+            raise RuntimeError("集時通市集列表不是預期的格式，網站可能改了")
+        found = [x for x in re.findall(r'href="/markets/([a-z0-9-]+)"', s) if x != "past"]
+        total = re.search(r"共\s*(?:<!--.*?-->\s*|<[^>]+>\s*)*(\d+)\s*(?:<!--.*?-->\s*|<[^>]+>\s*)*場市集", s, re.S)
+        if total and int(total.group(1)) > len(set(found)):
+            WARN.append(f"集時通 {city} 顯示 {total.group(1)} 場市集，只讀到 {len(set(found))} 場")
+        slugs += [x for x in found if x not in slugs]
+    groups = {}
+    for slug in slugs:
+        try:
+            e = ld_event(get(f"{base}/markets/{slug}", timeout=30))
+        except Exception:
+            continue
+        if not e:
+            continue
+        r = ld_row(e, category="市集", url=f"{base}/markets/{slug}", source="集時通")
+        if r:
+            groups.setdefault((norm(r["title"]), r["venue"], r["hall"]), []).append(r)
+    if slugs and not groups:
+        raise RuntimeError("集時通市集頁都讀不到活動資料，網站格式可能改了")
+    rows = []
+    for g in groups.values():
+        # 同一個市集辦好幾天，集時通是一天一頁：合併成一筆，簡介寫出每一天
+        g.sort(key=lambda r: r["start"])
+        if len(g) == 1:
+            rows.append(g[0])
+            continue
+        r = dict(g[0])
+        days = sorted({x["start"][:10] for x in g})
+        tm = {(x["start"][11:16], (x["end"] or "")[11:16]) for x in g if not x["allDay"]}
+        r.update(start=days[0], end=max((x["end"] or x["start"])[:10] for x in g), allDay=True,
+                 intro=f"共 {len(days)} 天：" + "、".join(d[5:].replace("-", "/") for d in days) + "。" + r["intro"])
+        if len(tm) == 1:
+            a, b = tm.pop()
+            r["timeText"] = f"每天 {a}–{b}" if b else f"每天 {a} 起"
+        rows.append(r)
+    return rows
+
+
 # ---------- 嘉義市立美術館 ----------
 def art_exhibitions(n, label):
     s = get(f"{ART}/News_Photo.aspx?n={n}&sms=14831")
@@ -529,7 +738,8 @@ def enrich(rows):
 
 # 同一場演出常同時出現在好幾個來源，依這個順序保留資料最完整的一筆
 PRIORITY = {"OPENTIX": 0, "文化部開放資料": 1, "ACCUPASS": 2, "神韻官網": 3, "KKTIX": 4,
-            "嘉義市文化局・藝文活動": 5, "嘉義市政府・活動總覽": 6, "嘉義市觀光旅遊網": 7}
+            "嘉義市文化局・藝文活動": 5, "嘉義市政府・活動總覽": 6, "嘉義市觀光旅遊網": 7,
+            "集時通": 8, "HappenHere": 10}
 
 
 def norm(t):
@@ -557,27 +767,78 @@ def event_id(r):
     return hashlib.sha1(key.encode("utf-8")).hexdigest()[:10]
 
 
+def day_range(r):
+    a = (r["start"] or "")[:10]
+    return a, ((r["end"] or r["start"]) or "")[:10]
+
+
+def near_venue(a, b):
+    return a["venue"] == b["venue"] or bool({a["venue"], b["venue"]} & {V_CITY_OTHER, V_CNTY_OTHER})
+
+
+def find_twin(out, r):
+    """在已收錄的活動中，找出跟 r 是同一個活動的那一筆（確定是同一個才合併）。"""
+    if not r["start"]:
+        return None
+    a, b = day_range(r)
+    for o in out:
+        if not o["start"]:
+            continue
+        oa, ob = day_range(o)
+        if not (oa <= b and a <= ob):
+            continue  # 日期沒有重疊
+        if not r["allDay"] and not o["allDay"]:
+            # 兩筆都是單場演出：同場館、同一開演時間、名稱相近
+            if o["venue"] == r["venue"] and o["start"][:16] == r["start"][:16] and same_show(o, r):
+                return o
+        elif close_title(o, r) and near_venue(o, r):
+            # 至少一筆是多日活動（或一個網站寫單場、另一個寫成期間）：名稱很接近、日期重疊
+            return o
+    return None
+
+
 def dedupe(rows):
     rows.sort(key=lambda r: PRIORITY.get(r.get("job"), 9))
     out = []
     for r in rows:
-        twin = None
-        if not r["allDay"] and r["start"]:
-            twin = next((o for o in out if not o["allDay"] and o["venue"] == r["venue"]
-                         and o["start"] == r["start"] and same_show(o, r)), None)
-        elif r["start"]:
-            # 多日活動：不同網站常各登一次，名稱相近、日期重疊就視為同一個
-            twin = next((o for o in out if o["allDay"] and o["start"] and close_title(o, r)
-                         and (o["venue"] == r["venue"] or {o["venue"], r["venue"]} & {V_CITY_OTHER, V_CNTY_OTHER})
-                         and o["start"][:10] <= (r["end"] or r["start"])[:10]
-                         and r["start"][:10] <= (o["end"] or o["start"])[:10]), None)
+        twin = find_twin(out, r)
         if twin:
-            for k in ("hall", "intro", "price", "organizer", "image", "ticket", "end"):
-                if not twin[k] and r[k]:
+            for k in ("hall", "intro", "price", "organizer", "image", "ticket", "end", "timeText"):
+                if not twin.get(k) and r.get(k):
                     twin[k] = r[k]
+            also = twin.setdefault("also", [])
+            if r["source"] != twin["source"] and all(x["source"] != r["source"] for x in also):
+                also.append({"source": r["source"], "url": r["url"]})
         else:
             out.append(r)
     return out
+
+
+def flag_maybe_dups(rows):
+    """不確定是不是同一個活動的，不合併，只在網頁上提醒「可能重複」，交給人判斷。
+    條件：日期完全相同且地點相同、名稱卻不同；或名稱有幾分像、日期又重疊。"""
+    for i, r in enumerate(rows):
+        if not r["start"]:
+            continue
+        for o in rows[i + 1:]:
+            if not o["start"] or not near_venue(o, r):
+                continue
+            ra, rb = day_range(r)
+            oa, ob = day_range(o)
+            if not (oa <= rb and ra <= ob):
+                continue
+            same_place = (r["hall"] and r["hall"] == o["hall"] and (ra, rb) == (oa, ob)
+                          and (r["allDay"] or o["allDay"] or r["start"][:16] == o["start"][:16]))
+            x, y = norm(r["title"]), norm(o["title"])
+            m = difflib.SequenceMatcher(None, x, y).find_longest_match(0, len(x), 0, len(y))
+            # 同一場館、同一天，名稱有一段相同（例如「神韻」）：一邊寫單場、一邊寫整天，常是同一個
+            same_day = (r["venue"] == o["venue"] and r["venue"] in MAIN_VENUES and ra == rb == oa == ob
+                        and (r["allDay"] or o["allDay"]) and m.size >= 2)
+            if same_place or same_day or (same_show(o, r) and (r["allDay"] or o["allDay"] or r["start"][:16] == o["start"][:16])):
+                if o["title"] not in r.setdefault("maybeDup", []):
+                    r["maybeDup"].append(o["title"])
+                if r["title"] not in o.setdefault("maybeDup", []):
+                    o["maybeDup"].append(r["title"])
 
 
 def alive(r):
@@ -603,6 +864,8 @@ def main():
         ("嘉義市文化局・藝文活動", from_cabcy, False),
         ("嘉義市政府・活動總覽", from_city_calendar, True),
         ("嘉義市觀光旅遊網", from_travel, False),
+        ("集時通", from_jstmarket, False),
+        ("HappenHere", from_happenhere, True),
     ]
     # 上一次的結果：某個來源這次抓失敗或筆數異常時，沿用它上次的資料，避免網頁上整館消失
     previous = []
@@ -647,6 +910,7 @@ def main():
     rows = dedupe(merge_runs(rows))
     keep = [r for r in rows if alive(r)]
     enrich(keep)
+    flag_maybe_dups(keep)
     keep.sort(key=lambda r: (r["start"] or "0000", r["venue"], r["title"]))
     seen_ids = {}
     for r in keep:
