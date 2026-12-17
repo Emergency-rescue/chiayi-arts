@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 06:53",
+ "updated": "2026-12-18 06:52",
  "sources": [
   {
    "source": "OPENTIX",
@@ -14,7 +14,7 @@
   {
    "source": "ACCUPASS",
    "ok": true,
-   "count": 24
+   "count": 22
   },
   {
    "source": "神韻官網",
@@ -70,7 +70,7 @@
   {
    "source": "嘉義市政府・活動總覽",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "source": "嘉義市觀光旅遊網",
@@ -85,7 +85,7 @@
   {
    "source": "HappenHere",
    "ok": true,
-   "count": 29
+   "count": 33
   }
  ],
  "warnings": [
@@ -217,7 +217,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f17&EndDate=2026%2f12%2f17&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f18&EndDate=2026%2f12%2f18&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -488,24 +488,6 @@
     }
    ],
    "id": "465070ab39"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "博愛社區大學3樓地板教室",
-   "category": "活動",
-   "title": "一人一故事劇場演出《你是在吠三小！？》",
-   "start": "2026-12-17 19:30",
-   "end": "2026-12-17 20:30",
-   "allDay": false,
-   "intro": "一人一故事劇場（ Playback Theatre ）聆聽你的故事，即興回演。 這次演出由博愛社大一人一故事劇場的學員們，將以即興的肢體與聲音，溫柔接住你的故事，把那些生活中的衝突、雜音與壓抑，化為舞台上共鳴與療癒的瞬間。 邀請你帶著你的火氣、你的委屈、或者那些說不出口的遺憾，一起來傾聽與被傾聽。",
-   "price": "",
-   "organizer": "迪家七桃",
-   "url": "https://www.accupass.com/event/2611041346281147328837",
-   "ticket": "https://www.accupass.com/event/2611041346281147328837",
-   "image": "https://static.accupass.com/eventbanner/2611041353258462721220.jpg",
-   "source": "ACCUPASS 活動通",
-   "job": "ACCUPASS",
-   "id": "57e0e707d3"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -786,6 +768,12 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795054612638pGMbXRWOe7.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_6cef4bcc8a9bea4185d97077e5e4655a4f4d47746601e708aa0bfd9e1d9f7d75/"
+    }
+   ],
    "id": "b6cbe124dc"
   },
   {
@@ -903,6 +891,25 @@
    "id": "e1ff9e36fe"
   },
   {
+   "venue": "嘉義縣・其他地點",
+   "hall": "鰲鼓濕地生態展示館",
+   "category": "學習成長",
+   "title": "鰲鼓濕地「繽紛綠聖誕」森林祝福卡手作（免費）",
+   "start": "2026-12-25",
+   "end": "2027-01-03",
+   "allDay": true,
+   "intro": "12/25–12/27、1/1–1/3 兩梯次，每天 10:00–12:00、14:00–16:00。用枝條、紙材、種子做祝福卡，免報名免費，每時段 5 份、每天 60 份，額滿為止。 順便看冬候鳥。資料整理自〈林業及自然保育署嘉義分署〉公開頁面，以",
+   "price": "",
+   "organizer": "林業及自然保育署嘉義分署",
+   "url": "https://happenhere.tw/events/evt_f0741e116d2a59caa2dcd6464c7c7274bbb1ad9f2cc0ee62b958402bad011b18/",
+   "ticket": "https://www.cna.com.tw/news/aloc/202612150160.aspx",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "timeText": "每天 10:00–16:00",
+   "job": "HappenHere",
+   "id": "25ffec659c"
+  },
+  {
    "venue": "嘉義縣表演藝術中心",
    "hall": "演藝廳",
    "category": "音樂",
@@ -991,6 +998,24 @@
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
    "id": "40e4a4267e"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "棒棒積木飯店",
+   "category": "市集",
+   "title": "市集活動（棒棒積木飯店）",
+   "start": "2027-01-05",
+   "end": "2027-01-06",
+   "allDay": true,
+   "intro": "市集檔期整理自台灣市集網（攤商招商資訊），實際營業時間與攤位以",
+   "price": "",
+   "organizer": "各市集主辦單位",
+   "url": "https://happenhere.tw/events/evt_a9322a2a171987a3929329f9cfec9114fe5d4dfc982730e459c129c01df90532/",
+   "ticket": "https://www.twmarket.tw/2027-01-0501-06-%e5%98%89%e7%be%a9%e5%b8%82-%e6%a3%92%e6%a3%92%e7%a9%8d%e6%9c%a8%e9%a3%af%e5%ba%97-%e5%b8%82%e9%9b%86%e6%b4%bb%e5%8b%95/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "3859720e7e"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -1158,7 +1183,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797461618",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797547943",
    "source": "神韻官網",
    "job": "神韻官網",
    "maybeDup": [
@@ -1197,7 +1222,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797461618",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797547943",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -1215,7 +1240,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797461618",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797547943",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -1233,7 +1258,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797461618",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797547943",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
@@ -1291,6 +1316,24 @@
    "source": "ACCUPASS 活動通",
    "job": "ACCUPASS",
    "id": "acb4c3bde3"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "仁義潭南恩禪寺",
+   "category": "市集",
+   "title": "新春市集（仁義潭南恩禪寺）",
+   "start": "2027-02-06",
+   "end": "2027-02-14",
+   "allDay": true,
+   "intro": "市集檔期整理自台灣市集網（攤商招商資訊），實際營業時間與攤位以",
+   "price": "",
+   "organizer": "各市集主辦單位",
+   "url": "https://happenhere.tw/events/evt_4d828d4d5851578957ecce01dafc7d0454a5496da8408cf67f75fdb99e500a1a/",
+   "ticket": "https://www.twmarket.tw/2027-02-0602-14-%e5%98%89%e7%be%a9%e5%b8%82-%e4%bb%81%e7%be%a9%e6%bd%ad%e5%8d%97%e6%81%a9%e7%a6%aa%e5%af%ba-%e6%96%b0%e6%98%a5%e5%b8%82%e9%9b%86/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "5031fde766"
   },
   {
    "venue": "嘉義市・其他地點",
