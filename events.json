@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 06:52",
+ "updated": "2026-12-19 06:51",
  "sources": [
   {
    "source": "OPENTIX",
@@ -14,7 +14,7 @@
   {
    "source": "ACCUPASS",
    "ok": true,
-   "count": 22
+   "count": 20
   },
   {
    "source": "神韻官網",
@@ -34,7 +34,7 @@
   {
    "source": "美術館・活動",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "source": "博物館・當期特展",
@@ -217,7 +217,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f18&EndDate=2026%2f12%2f18&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f19&EndDate=2026%2f12%2f19&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -328,6 +328,9 @@
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14832/942163/00eb6397-fb17-4bab-a8ac-05022c521c51@710x470.png",
    "source": "嘉義市立美術館官網・活動及推廣",
    "job": "美術館・活動",
+   "maybeDup": [
+    "移動的廣波S7｜EP08_SP 記憶的工藝 張允菡ft.朝海裱畫店"
+   ],
    "id": "56a7139df3"
   },
   {
@@ -490,6 +493,27 @@
    "id": "465070ab39"
   },
   {
+   "venue": "嘉義市立美術館",
+   "hall": "",
+   "category": "廣播",
+   "title": "移動的廣波S7｜EP08_SP 記憶的工藝 張允菡ft.朝海裱畫店",
+   "start": "2026-12-17",
+   "end": "2027-05-01",
+   "allDay": true,
+   "intro": "本集特別企劃團隊來到了嘉義老牌裝裱店－朝海裱畫店，我們訪問三代羅文冶與蔡慶謀老闆。 這間承襲四代的裝裱工坊經歷九十六年的時代與產業變遷，一開始業務內容有裱褙與禮品，一代門面羅朝海老闆非常會寫字，許多嘉義文人雅士都會前來拜訪。 文冶與慶謀老闆娓娓道來從朝海裱畫店到成立美街藝廊的過程，不止技術的精進，工作的環境也不斷調整增建，目前裱畫業務都轉至美街藝廊。 朝海裱畫店址轉為裱褙工具及裱畫過程、歷史的展示空間，非常完整與精彩，推薦各位聽眾聽完廣…",
+   "price": "",
+   "organizer": "嘉義市立美術館",
+   "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Photo_Content.aspx?n=13594&s=963127",
+   "ticket": "",
+   "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14832/963127/a2d605cd-7388-4ab0-93f4-04007d5de727@710x470.png",
+   "source": "嘉義市立美術館官網・活動及推廣",
+   "job": "美術館・活動",
+   "maybeDup": [
+    "移動的廣波S7｜EP07_SP 味蕾的歷史 張允菡ft.新台灣餅舖"
+   ],
+   "id": "e0526ee09b"
+  },
+  {
    "venue": "嘉義市・其他地點",
    "hall": "南美里活動中心",
    "category": "戲劇舞蹈",
@@ -506,24 +530,6 @@
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
    "id": "460288dc3e"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "集合地點：嘉義火車站",
-   "category": "活動",
-   "title": "搭阿里山林鐵去竹崎｜竹崎百年車站與老街一日走讀",
-   "start": "2026-12-18 09:40",
-   "end": "2026-12-18 17:00",
-   "allDay": false,
-   "intro": "阿里山林業鐵路入山前的最後一站──「竹崎」，位於平地與山地交界，周邊擁有百年木造車站建築，以及昔日「上、中、下街」的聚落紋理。這裡既是鐵道工程史蹟的現場，也是至今仍在運作的地方生活場域。 本次，將由擁有十年經驗的在地青年團隊「阿里山青年大使」帶路，走進竹崎街區再回到車站，一天內讀懂，這座既是鐵道技術的舞台，也是竹崎人的日常的「入山門戶」的兩種面貌。 本活動為免費報名的公開走讀，歡迎對嘉義文化、林業鐵道歷史、老建築與聚落空間有興趣的朋友一…",
-   "price": "",
-   "organizer": "道地新傳媒股份有限公司",
-   "url": "https://www.accupass.com/event/2611020708542141462007",
-   "ticket": "https://www.accupass.com/event/2611020708542141462007",
-   "image": "https://static.accupass.com/eventbanner/2611020708051803839025.jpg",
-   "source": "ACCUPASS 活動通",
-   "job": "ACCUPASS",
-   "id": "7ba3d4005d"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -586,7 +592,32 @@
    "source": "集時通",
    "timeText": "每天 11:00–18:00",
    "job": "集時通",
+   "maybeDup": [
+    "朴子「學習好日集」聖誕市集（水道頭文創聚落）"
+   ],
    "id": "a64bb7a4ba"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "嘉藝點水道頭文創聚落",
+   "category": "市集",
+   "title": "朴子「學習好日集」聖誕市集（水道頭文創聚落）",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "allDay": true,
+   "intro": "文創市集、在地美食、街頭藝人。12/19 有聖誕花圈手作、繪本說故事，12/20 金工體驗；打卡可領水滴貼紙。資料整理自〈嘉義縣文化觀光局〉公開頁面，以主辦單位公告為準。",
+   "price": "",
+   "organizer": "嘉義縣文化觀光局",
+   "url": "https://happenhere.tw/events/evt_7edf38cd593ba9a5224c3dd0efac395501c051c8f64bfad44648fbdf5a58f7f9/",
+   "ticket": "https://life.tw/article/%E5%98%89%E7%BE%A9%E6%9C%B4%E5%AD%90%E6%B0%B4%E9%81%93%E9%A0%AD12%E6%9C%8819%E6%97%A5-20%E6%97%A5%E5%B8%82%E9%9B%86-%E9%80%9B%E5%B8%82%E9%9B%86%E7%8E%A9%E6%89%8B%E4%BD%9C%E8%BF%8E%E8%81%96%E8%AA%95-3259566",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "timeText": "每天 11:00–18:00",
+   "job": "HappenHere",
+   "maybeDup": [
+    "嘉義朴子學習好日集・朴通市集"
+   ],
+   "id": "8c84fc8c22"
   },
   {
    "venue": "嘉義縣・其他地點",
@@ -768,12 +799,6 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795054612638pGMbXRWOe7.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_6cef4bcc8a9bea4185d97077e5e4655a4f4d47746601e708aa0bfd9e1d9f7d75/"
-    }
-   ],
    "id": "b6cbe124dc"
   },
   {
@@ -1183,7 +1208,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797547943",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797634313",
    "source": "神韻官網",
    "job": "神韻官網",
    "maybeDup": [
@@ -1222,7 +1247,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797547943",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797634313",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -1240,7 +1265,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797547943",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797634313",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -1258,7 +1283,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797547943",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797634313",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
