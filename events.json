@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-20 06:45",
+ "updated": "2026-12-21 06:59",
  "sources": [
   {
    "source": "OPENTIX",
    "ok": true,
-   "count": 15
+   "count": 12
   },
   {
    "source": "文化部開放資料",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 1
+   "ok": true,
+   "count": 2
   },
   {
    "source": "ACCUPASS",
@@ -25,7 +24,7 @@
   {
    "source": "美術館・當期展覽",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "source": "美術館・新展預告",
@@ -81,16 +80,15 @@
   {
    "source": "集時通",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "source": "HappenHere",
    "ok": true,
-   "count": 38
+   "count": 37
   }
  ],
  "warnings": [
-  "文化部開放資料：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
   "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 1 筆"
  ],
  "events": [
@@ -185,6 +183,24 @@
    "id": "5c1aae6076"
   },
   {
+   "venue": "嘉義縣・其他地點",
+   "hall": "本平台公告活動地點資訊形式有限，所顯示地圖並非正確位置，實際騎乘路線為雲林路段、嘉義路段、臺南路段-北段，認證點請以活動主題官網公告為主。",
+   "category": "展覽",
+   "title": "2026水圳綠道自行車認證",
+   "start": "2026-10-21",
+   "end": "2027-01-11",
+   "allDay": true,
+   "intro": "參加者完騎指定的水圳綠道路段，於本主題網站進行Facebook或帳號建立會員註冊，登入後至「認證申請」選擇路段進行認證相關資料填寫上傳，包含騎乘路段、完成日期、完成公里數、騎乘日期，並上傳與指定認證點之合照與騎乘路徑軌跡圖截圖，待本活動單位審核資料後，將透過系統通知審核結果，申請通過者即可獲得眾多好禮抽獎資格！ 如未審核通過者則請再次透過本網站補上傳所需認證資料，並等候通知。",
+   "price": "",
+   "organizer": "農業部農田水利署",
+   "url": "https://www.accupass.com/event/2611100804391369618899",
+   "ticket": "https://www.accupass.com/event/2611100804391369618899",
+   "image": "https://static.accupass.com/eventbanner/2611100758526119640390.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "2bb1891995"
+  },
+  {
    "venue": "嘉義市立博物館",
    "hall": "1樓特展廳",
    "category": "特展",
@@ -195,36 +211,12 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f20&EndDate=2026%2f12%2f20&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f21&EndDate=2026%2f12%2f21&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
    "job": "博物館・當期特展",
    "id": "f24b4d62d2"
-  },
-  {
-   "venue": "嘉義市立美術館",
-   "hall": "側棟二樓特展廳",
-   "category": "展覽",
-   "title": "手捧圓月半導體：lololol、eteam雙個展",
-   "start": "2026-10-24",
-   "end": "2026-12-20",
-   "allDay": true,
-   "intro": "「手捧圓月半導體：lololol、eteam雙個展」為台北藝術組織 lololol（張欣、林亭君）以及紐約藝術團隊 eteam（范善嘉、莫翰杰）兩組藝術家團隊的...",
-   "price": "",
-   "organizer": "嘉義市立美術館",
-   "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=955781",
-   "ticket": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958362",
-   "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/955781/7fe19011-bc99-4ec6-bc6e-23a29a7e630b@710x470.jpg",
-   "source": "嘉義市立美術館官網・當期展覽",
-   "job": "美術館・當期展覽",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_7468f6b3b61f498b42675feb81add40813562571dc280a7be8aaf407dfbfabb6/"
-    }
-   ],
-   "id": "b3f9a3d5ef"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -255,24 +247,6 @@
    "id": "a72dfe76e4"
   },
   {
-   "venue": "嘉義縣・其他地點",
-   "hall": "众藝術 Zone Art",
-   "category": "展覽",
-   "title": "《橋渡銀河水》高安柏個展 駐村發表 A bridge over a shimmering river-KAO AN BO Solo Exhibition",
-   "start": "2026-11-18",
-   "end": "2026-12-20",
-   "allDay": true,
-   "intro": "你曾經仔細看過一顆溪裡的石頭嗎？ 一顆石頭，可以是守護土地的存在，也可以是微小生命棲息與生長的世界。 《橋渡銀河水》展覽觀察桃園地方水系、民間信仰、城市基礎設施與溪流生態之間的關係。透過水墨以桃園新城與舊城的溪水和礫間淨化系統之回收水描繪石頭表面細密、絲狀的生命形態，將原本容易被忽略的微小世界轉化為畫面中的主體，並將河道中的石頭想像成散落在銀河水裡的行星。石頭與水承載著地方生活與環境變遷的記憶。",
-   "price": "",
-   "organizer": "众藝術x藝術家小客廳",
-   "url": "https://www.accupass.com/event/2611180442401269065926",
-   "ticket": "https://www.accupass.com/event/2611180442401269065926",
-   "image": "https://static.accupass.com/eventbanner/2611180449351614696841.jpg",
-   "source": "ACCUPASS 活動通",
-   "job": "ACCUPASS",
-   "id": "c850c600a3"
-  },
-  {
    "venue": "嘉義市・其他地點",
    "hall": "新光三越嘉義垂楊店",
    "category": "活動",
@@ -291,9 +265,9 @@
    "id": "b8e3d4737c"
   },
   {
-   "venue": "嘉義市立美術館",
+   "venue": "嘉義市・其他地點",
    "hall": "本館棟1-3樓",
-   "category": "展覽",
+   "category": "活動",
    "title": "觀物視野—從物產至風景的生成",
    "start": "2026-11-20",
    "end": "2027-03-07",
@@ -301,18 +275,18 @@
    "intro": "過去的創作者因何種機緣與「物」相遇？當代藝術家又為何選擇與之對話？「觀物視野—從物產至風景的生成」從作品、檔案中的「物」出發，將美術史對風格、題材與...",
    "price": "",
    "organizer": "嘉義市立美術館",
-   "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352",
-   "ticket": "https://chiayiartmuseum.chiayi.gov.tw/News_Photo.aspx?n=13589&sms=14831?item=cy-artmuseum-836ba1ac",
+   "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958422",
+   "ticket": "",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/958352/e0896e6a-5a29-41ca-946b-d2feee2f1d13@710x470.png",
-   "source": "嘉義市立美術館官網・當期展覽",
-   "job": "美術館・當期展覽",
+   "source": "嘉義市政府・活動總覽",
+   "job": "嘉義市政府・活動總覽",
    "also": [
     {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_ea4d2bb224c37ea2c2922913b532b6da42e6d10aa900b632aeca0e5d4b9d42c4/"
+     "source": "嘉義市立美術館官網・當期展覽",
+     "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352"
     }
    ],
-   "id": "afc198d1df"
+   "id": "ba9ef7d9b2"
   },
   {
    "venue": "嘉義市立美術館",
@@ -422,9 +396,9 @@
    "start": "2026-12-10",
    "end": "2026-12-21",
    "allDay": true,
-   "intro": "主辦單位：嘉義市政府財政稅務局 活動時間： 115 年 12 月 19 日（星期六）上午 8 時 活動地點：北香湖公園入口處廣場 活動內容： 嘉義市政府社會處舉辦「嘉義市 115 年度 『長青健行 樂活同行』 長青健行活動」 ，財稅局於現場設置多元租稅宣導站，宣導統一發票兌獎 APP 及綁定領獎帳戶、地方稅節稅撇步 ，並辦理租稅常識有獎徵答，參加民眾只要答對即獲得精美小禮物 1 份 ， 數量有限，送完為止。歡迎大家相招來拿好禮！ 選單",
+   "intro": "",
    "price": "",
-   "organizer": "財政稅務局",
+   "organizer": "",
    "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=962784",
    "ticket": "",
    "image": "",
@@ -534,199 +508,22 @@
    "id": "e0526ee09b"
   },
   {
-   "venue": "嘉義市・其他地點",
-   "hall": "嘉義文化創意產業園區",
-   "category": "市集",
-   "title": "Merry Christmas ➫ 嘉＋酒市集",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "allDay": true,
-   "intro": "嘉義文化創意產業園區活動。時間 13:00-18:00。詳細內容請見官方頁面。",
-   "price": "",
-   "organizer": "嘉義文化創意產業園區",
-   "url": "https://happenhere.tw/events/evt_eceeea1c5bc9981d2d971786723bca67b290e2f5061021379288a7fc8b872943/",
-   "ticket": "https://www.g9cip.com/activity/%e2%96%b8merry-christmas-%e2%9e%ab-%e5%98%89%ef%bc%8b%e9%85%92%e5%b8%82%e9%9b%86/",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "timeText": "每天 13:00–18:00",
-   "job": "HappenHere",
-   "maybeDup": [
-    "嘉+酒 ➫ 12月把日子過成聖誕節"
-   ],
-   "id": "3e3b262a89"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "嘉義文化創意產業園區",
-   "category": "市集",
-   "title": "嘉+酒 ➫ 12月把日子過成聖誕節",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "allDay": true,
-   "intro": "嘉義文化創意產業園區活動。時間 13:00-18:00。詳細內容請見官方頁面。",
-   "price": "",
-   "organizer": "嘉義文化創意產業園區",
-   "url": "https://happenhere.tw/events/evt_8a2d2c615e759d7101301f7f394f7dc51eeeec1cdbe7a5f682043f835e482a90/",
-   "ticket": "https://www.g9cip.com/activity/%e2%96%b8%e5%98%89%e9%85%92-%e2%9e%ab-12%e6%9c%88%e6%8a%8a%e6%97%a5%e5%ad%90%e9%81%8e%e6%88%90%e8%81%96%e8%aa%95%e7%af%80/",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "timeText": "每天 13:00–18:00",
-   "job": "HappenHere",
-   "maybeDup": [
-    "Merry Christmas ➫ 嘉＋酒市集"
-   ],
-   "id": "283237f922"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "嘉藝點水道頭文創聚落",
-   "category": "市集",
-   "title": "朴子「學習好日集」聖誕市集（水道頭文創聚落）",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "allDay": true,
-   "intro": "文創市集、在地美食、街頭藝人。12/19 有聖誕花圈手作、繪本說故事，12/20 金工體驗；打卡可領水滴貼紙。資料整理自〈嘉義縣文化觀光局〉公開頁面，以主辦單位公告為準。",
-   "price": "",
-   "organizer": "嘉義縣文化觀光局",
-   "url": "https://happenhere.tw/events/evt_7edf38cd593ba9a5224c3dd0efac395501c051c8f64bfad44648fbdf5a58f7f9/",
-   "ticket": "https://life.tw/article/%E5%98%89%E7%BE%A9%E6%9C%B4%E5%AD%90%E6%B0%B4%E9%81%93%E9%A0%AD12%E6%9C%8819%E6%97%A5-20%E6%97%A5%E5%B8%82%E9%9B%86-%E9%80%9B%E5%B8%82%E9%9B%86%E7%8E%A9%E6%89%8B%E4%BD%9C%E8%BF%8E%E8%81%96%E8%AA%95-3259566",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "timeText": "每天 11:00–18:00",
-   "job": "HappenHere",
-   "maybeDup": [
-    "嘉義朴子學習好日集・朴通市集"
-   ],
-   "id": "8c84fc8c22"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "嘉義縣大林鎮中坑里南華路一段55號",
-   "category": "運動",
-   "title": "2026南華30 南華盃-遇見Darling城堡馬拉松",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "allDay": true,
-   "intro": "項目：42K、21K、14K、8K、3K。報名狀態：已截止報名。賽事資訊整理自運動筆記，報名與最新公告請以",
-   "price": "",
-   "organizer": "各賽事主辦單位",
-   "url": "https://happenhere.tw/events/evt_91893d3bf096732138a5a9de900bf1b7b974cb8abc55dad06a0cfe691d32eff5/",
-   "ticket": "https://running.biji.co/index.php?q=competition&act=info&cid=12992",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "9141dd5427"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "中埔穀倉農創園區",
-   "category": "市集",
-   "title": "穀倉市集（中埔穀倉農創園區）",
-   "start": "2026-12-20 10:00",
-   "end": "2026-12-20 17:00",
-   "allDay": false,
-   "intro": "穀倉市集（中埔穀倉農創園區），12/20（週日） 10:00–17:00，中埔穀倉農創園區（嘉義縣中埔鄉金蘭村14鄰頂山門36號）。阿里山世界遺產協會在中埔穀倉辦的週末市集，12 月只有 12/19–20 兩天。主辦阿里山世界遺產協會活動頁「穀倉市集 12月19、20日」：12/19–12/20，中埔穀倉農創園區，免費入場；活動頁未列時段，10:00–17:00 依 17847 招商文。",
-   "price": "免費",
-   "organizer": "",
-   "url": "https://jstmarket.tw/markets/chiayi-county-zhongpu-granary-market-20261220",
-   "ticket": "",
-   "image": "",
-   "source": "集時通",
-   "job": "集時通",
-   "id": "5eca3f3bcd"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "嘉藝點水道頭文創聚落",
-   "category": "市集",
-   "title": "嘉義朴子學習好日集・朴通市集",
-   "start": "2026-12-20 11:00",
-   "end": "2026-12-20 18:00",
-   "allDay": false,
-   "intro": "主辦單位：嘉義縣文化觀光局。 朴子水道頭「學習好日集・朴通市集」於嘉藝點水道頭文創聚落登場，結合市集、手作課程與聖誕氛圍。手作課為同檔活動。活動時間11:00–18:00。入場費官方未載明。",
-   "price": "",
-   "organizer": "",
-   "url": "https://jstmarket.tw/markets/chiayi-puzi-learning-good-day-market-20261220",
-   "ticket": "",
-   "image": "",
-   "source": "集時通",
-   "job": "集時通",
-   "maybeDup": [
-    "朴子「學習好日集」聖誕市集（水道頭文創聚落）"
-   ],
-   "id": "1d05a22ba8"
-  },
-  {
-   "venue": "嘉義市文化中心音樂廳",
-   "hall": "音樂廳",
-   "category": "音樂",
-   "title": "2026嘉義市國際管樂節-日本早稻田大學爵士大樂隊",
-   "start": "2026-12-20 14:30",
-   "end": "2026-12-20 16:30",
-   "allDay": false,
-   "intro": "早稻田大學爵士大樂隊（通稱「早稻田 High Society / WASEDA HISO」）創立於 1955 年，是代表日本的頂尖大學大樂團之一。WASEDA HISO承襲了 70 多年來的悠久傳統，至今仍由熱愛爵士樂的在校生們持續進行活躍的音樂活動。 WASEDA HISO演奏的曲風相當廣泛，從葛倫‧米勒（Glenn Miller）、杜克‧艾靈頓（Duke Ellington）、班尼‧古德曼或考特‧貝西（Count Basie）等經典…",
-   "price": "200–500",
-   "organizer": "嘉義市政府文化局",
-   "url": "https://www.opentix.life/event/2118270559072845825",
-   "ticket": "https://www.opentix.life/event/2118270559072845825",
-   "image": "https://s3.resource.opentix.life/upload/program/1795054612638pGMbXRWOe7.jpeg",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_6cef4bcc8a9bea4185d97077e5e4655a4f4d47746601e708aa0bfd9e1d9f7d75/"
-    }
-   ],
-   "id": "b6cbe124dc"
-  },
-  {
-   "venue": "嘉義市文化中心音樂廳",
-   "hall": "音樂廳",
-   "category": "音樂",
-   "title": "2026嘉義市國際管樂節-美國德州三一大學交響管樂團",
-   "start": "2026-12-20 19:30",
-   "end": "2026-12-20 21:30",
-   "allDay": false,
-   "intro": "美國德州三一大學是一所位於德克薩斯州聖安東尼奧市的博雅文理學府。校內約有 2,500 名大學生，來自不同的種族、宗教背景及多元的社經階層。平均班級人數為 20 人，且 97% 的專任教師擁有博士學位。 音樂系每學期為約 450 名學生提供樂團合奏、課程及個人指導。演出團體包括：交響管樂團（The Symphonic Wind Ensemble）、爵士樂團、長笛合奏團、打擊樂團、木管五重奏、交響樂團、手鐘樂團以及三個獨立的手風琴/合唱團（…",
-   "price": "200–500",
-   "organizer": "嘉義市政府文化局",
-   "url": "https://www.opentix.life/event/2118260772912214017",
-   "ticket": "https://www.opentix.life/event/2118260772912214017",
-   "image": "https://s3.resource.opentix.life/upload/program/1795054664158LKWzc2oLsC.jpeg",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_07316fc70a3782a563f75e4ff1c278714302fb96f3ebc0b898597d1019419680/"
-    }
-   ],
-   "id": "27fe8b4cbb"
-  },
-  {
    "venue": "嘉義縣表演藝術中心",
    "hall": "演藝廳",
    "category": "音樂",
    "title": "陣頭劇場《守破離》",
-   "start": "2026-12-20 19:30",
-   "end": "2026-12-20 20:30",
-   "allDay": false,
-   "intro": "陣頭劇場《守破離》 Leader of the Parade Theater《Keep, Break, Leave》 擊破框架 · 讓心自由 嚮往自由 ，是向外衝出規範， 還是先破除心中那層看不見的框架，讓心真正自由， 讓自己真正感受自由 ？ 《守破離》要叩問的，正是這件事。 《守破離》取意自日本茶道與武道的修行觀。 一碗茶、一柄劍，都從反覆練習開始。 「守」，是依循既有的規矩，在一次次練習中把技藝練進身體。 「破」，是熟悉規矩之後，開…",
-   "price": "400–1,000",
-   "organizer": "九天民俗技藝團",
-   "url": "https://www.opentix.life/event/2125767392604741633",
-   "ticket": "https://www.opentix.life/event/2125767392604741633",
-   "image": "https://s3.resource.opentix.life/upload/program/1796369119389sLf9Qx4bZw.png",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_0bf52e62a2d649552a400abece31b18f3aec2a68d753393e664d20f706a2f24a/"
-    }
-   ],
-   "id": "4ab36fe636"
+   "start": "2026-12-20",
+   "end": "2027-01-02",
+   "allDay": true,
+   "intro": "陣頭劇場《守破離》",
+   "price": "",
+   "organizer": "",
+   "url": "https://happenhere.tw/events/evt_04aec47845c57501a2232b43129e3d6f7ec0124e43b6c7f618fc60aa2028c532/",
+   "ticket": "https://www.opentix.life/program/2125767392604741633",
+   "image": "https://happenhere.tw/og/home.png",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "e204f045e2"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -762,6 +559,12 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795054698179n6cM8kRS43.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_97ebd9c7ee835d776be1b3560f7652fa1925a7e7cef429619e3bf8ff81bc944e/"
+    }
+   ],
    "id": "f0cf6a7f2e"
   },
   {
@@ -780,6 +583,12 @@
    "image": "https://s3.resource.opentix.life/upload/program/1795054731060kYhsjD4gZB.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_43301e49619ad90d7bb23c0512a0b0df56eaf16b630221e2228856e0a78632cd/"
+    }
+   ],
    "id": "9d5b325fe4"
   },
   {
@@ -1111,7 +920,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797720351",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797807550",
    "source": "神韻官網",
    "job": "神韻官網",
    "maybeDup": [
@@ -1150,7 +959,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797720351",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797807550",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -1168,7 +977,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797720351",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797807550",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -1186,7 +995,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797720351",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797807550",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
@@ -1316,6 +1125,24 @@
    "source": "ACCUPASS 活動通",
    "job": "ACCUPASS",
    "id": "18baad7040"
+  },
+  {
+   "venue": "嘉義縣表演藝術中心",
+   "hall": "",
+   "category": "市集",
+   "title": "第三屆 2027 嘉基愛+1 八福公益路跑暨市集",
+   "start": "2027-03-06 07:30",
+   "end": "2027-03-06 11:00",
+   "allDay": false,
+   "intro": "嘉義基督教醫院主辦「第三屆 2027 嘉基愛+1 八福公益路跑 BLESS RUN」，現場同步規劃公益攤位、商品市集與免廢市集，免費開放民眾逛市集響應公益。",
+   "price": "免費",
+   "organizer": "",
+   "url": "https://jstmarket.tw/markets/chiayi-county-cych-bless-run-charity-market-20270306",
+   "ticket": "",
+   "image": "",
+   "source": "集時通",
+   "job": "集時通",
+   "id": "7eb013c7fa"
   },
   {
    "venue": "嘉義縣表演藝術中心",
