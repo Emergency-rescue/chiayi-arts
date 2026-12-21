@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21 06:59",
+ "updated": "2026-12-22 06:52",
  "sources": [
   {
    "source": "OPENTIX",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "source": "文化部開放資料",
@@ -70,7 +70,7 @@
   {
    "source": "嘉義市政府・活動總覽",
    "ok": true,
-   "count": 5
+   "count": 3
   },
   {
    "source": "嘉義市觀光旅遊網",
@@ -85,7 +85,7 @@
   {
    "source": "HappenHere",
    "ok": true,
-   "count": 37
+   "count": 30
   }
  ],
  "warnings": [
@@ -211,7 +211,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f21&EndDate=2026%2f12%2f21&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f22&EndDate=2026%2f12%2f22&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -241,7 +241,7 @@
     },
     {
      "source": "嘉義市觀光旅遊網",
-     "url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=90696b1b-139b-46c7-9dc3-8eacbd1b11e2&PageIndex=1&PageType=1"
+     "url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=90696b1b-139b-46c7-9dc3-8eacbd1b11e2&PageIndex=2&PageType=1"
     }
    ],
    "id": "a72dfe76e4"
@@ -262,12 +262,13 @@
    "image": "",
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
+   "also": [],
    "id": "b8e3d4737c"
   },
   {
-   "venue": "嘉義市・其他地點",
+   "venue": "嘉義市立美術館",
    "hall": "本館棟1-3樓",
-   "category": "活動",
+   "category": "展覽",
    "title": "觀物視野—從物產至風景的生成",
    "start": "2026-11-20",
    "end": "2027-03-07",
@@ -275,18 +276,18 @@
    "intro": "過去的創作者因何種機緣與「物」相遇？當代藝術家又為何選擇與之對話？「觀物視野—從物產至風景的生成」從作品、檔案中的「物」出發，將美術史對風格、題材與...",
    "price": "",
    "organizer": "嘉義市立美術館",
-   "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958422",
-   "ticket": "",
+   "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352",
+   "ticket": "https://chiayiartmuseum.chiayi.gov.tw/News_Photo.aspx?n=13589&sms=14831?item=cy-artmuseum-836ba1ac",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/958352/e0896e6a-5a29-41ca-946b-d2feee2f1d13@710x470.png",
-   "source": "嘉義市政府・活動總覽",
-   "job": "嘉義市政府・活動總覽",
+   "source": "嘉義市立美術館官網・當期展覽",
+   "job": "美術館・當期展覽",
    "also": [
     {
-     "source": "嘉義市立美術館官網・當期展覽",
-     "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352"
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_ea4d2bb224c37ea2c2922913b532b6da42e6d10aa900b632aeca0e5d4b9d42c4/"
     }
    ],
-   "id": "ba9ef7d9b2"
+   "id": "afc198d1df"
   },
   {
    "venue": "嘉義市立美術館",
@@ -390,24 +391,6 @@
   },
   {
    "venue": "嘉義市・其他地點",
-   "hall": "",
-   "category": "活動",
-   "title": "115年長青健行活動 租稅常識問答送好禮",
-   "start": "2026-12-10",
-   "end": "2026-12-21",
-   "allDay": true,
-   "intro": "",
-   "price": "",
-   "organizer": "",
-   "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=962784",
-   "ticket": "",
-   "image": "",
-   "source": "嘉義市政府・活動總覽",
-   "job": "嘉義市政府・活動總覽",
-   "id": "f0613848c2"
-  },
-  {
-   "venue": "嘉義市・其他地點",
    "hall": "嘉義文化創意產業園區S棟 ─ 1F",
    "category": "活動",
    "title": "文化科技 OpenLab —— 文化釀造．科技新貌",
@@ -508,66 +491,6 @@
    "id": "e0526ee09b"
   },
   {
-   "venue": "嘉義縣表演藝術中心",
-   "hall": "演藝廳",
-   "category": "音樂",
-   "title": "陣頭劇場《守破離》",
-   "start": "2026-12-20",
-   "end": "2027-01-02",
-   "allDay": true,
-   "intro": "陣頭劇場《守破離》",
-   "price": "",
-   "organizer": "",
-   "url": "https://happenhere.tw/events/evt_04aec47845c57501a2232b43129e3d6f7ec0124e43b6c7f618fc60aa2028c532/",
-   "ticket": "https://www.opentix.life/program/2125767392604741633",
-   "image": "https://happenhere.tw/og/home.png",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "e204f045e2"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "享自由露營車、老杯杯創意製造所",
-   "category": "活動",
-   "title": "+1在地小編｜聖誕交換禮物快閃小聚🎄12/21(一)",
-   "start": "2026-12-21 19:00",
-   "end": "2026-12-21 20:00",
-   "allDay": false,
-   "intro": "「+1小編＊聖誕禮物交換快閃小聚」在嘉義市西區享自由露營車登場！ 邀請一人公司經營者、嘉義在地小編和想認識新朋友的你，帶一份 NT$300–400 的禮物，喝碗熱湯、拆開一份未知的驚喜，也為明年許個新願。活動通免費報名，每人現場繳交 NT$100，含一碗熱湯、場地及清潔費。活動時間｜12/21（一）19:00–20:00(限額15位)",
-   "price": "",
-   "organizer": "雪花設計與藝術工作坊",
-   "url": "https://www.accupass.com/event/2612041548311774088366",
-   "ticket": "https://www.accupass.com/event/2612041548311774088366",
-   "image": "https://static.accupass.com/eventbanner/2612041548236171394330.jpg",
-   "source": "ACCUPASS 活動通",
-   "job": "ACCUPASS",
-   "id": "b36657a437"
-  },
-  {
-   "venue": "嘉義市文化中心音樂廳",
-   "hall": "音樂廳",
-   "category": "音樂",
-   "title": "2026嘉義市國際管樂節-日本八王子學園八王子高等學校吹奏樂部",
-   "start": "2026-12-21 19:30",
-   "end": "2026-12-21 21:30",
-   "allDay": false,
-   "intro": "八王子學園八王子高等學校管樂團（通稱：八學吹部）以東京都八王子市為據點展開活動，秉持著傳承50多年的傳統座右銘——「能歌、善舞、精於演奏的樂團」，每天充滿活力地投入練習與各項活動。本學年度，樂團全體團員多達220人，將以熱情洋溢、充滿能量的演出，帶來直擊人心、震撼全場的精彩舞臺。 無論是定期演奏會、社區巡演或學園祭，八學吹部始終以「讓觀眾從心底樂在其中」為首要目標。除了傳統的坐姿演奏（Sit-down Concert），樂團也呈獻行進管…",
-   "price": "200–500",
-   "organizer": "嘉義市政府文化局",
-   "url": "https://www.opentix.life/event/2118541754777317377",
-   "ticket": "https://www.opentix.life/event/2118541754777317377",
-   "image": "https://s3.resource.opentix.life/upload/program/1795054698179n6cM8kRS43.jpeg",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_97ebd9c7ee835d776be1b3560f7652fa1925a7e7cef429619e3bf8ff81bc944e/"
-    }
-   ],
-   "id": "f0cf6a7f2e"
-  },
-  {
    "venue": "嘉義市文化中心音樂廳",
    "hall": "音樂廳",
    "category": "音樂",
@@ -644,7 +567,49 @@
    "image": "https://s3.resource.opentix.life/upload/program/1789959397358bTgHlCJIL8.png",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
+   "also": [
+    {
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_17a59572bb3d9a691f28ec3f5a192a9ef1511214cfcae286c24c18f6161bc2aa/"
+    }
+   ],
    "id": "e81fadd9d0"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "",
+   "category": "活動",
+   "title": "歲末，捲一捲（雞卷DIY）",
+   "start": "2026-12-27 10:00",
+   "end": "2026-12-27 11:30",
+   "allDay": false,
+   "intro": "活動資訊整理自 Accupass 活動通，報名與票價請以活動頁為準。",
+   "price": "",
+   "organizer": "各活動主辦單位",
+   "url": "https://happenhere.tw/events/evt_fba2a810d315f2bcbe02f25718fe0e1936dd2721449b494a67e4e5914113c601/",
+   "ticket": "https://www.accupass.com/event/2611260824032045369771",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "ff965c4a8c"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "尋俠堂葡萄酒嘉義店",
+   "category": "音樂",
+   "title": "微醺聖誕｜冬日午後弦樂二重奏",
+   "start": "2026-12-27 14:30",
+   "end": "",
+   "allDay": false,
+   "intro": "小提琴與大提琴演出聖誕與古典曲目，搭配飲品，公開報名900元。實際以主辦單位公告為準。資料整理自〈尋俠堂葡萄酒舖〉公開頁面，以主辦單位公告為準。",
+   "price": "",
+   "organizer": "尋俠堂葡萄酒舖",
+   "url": "https://happenhere.tw/events/evt_1c8eae964831ab0f686f36f6238cdc788b8eb0f90e36b9710b35faa2ff257035/",
+   "ticket": "https://www.sunshine-town.com/events/jia-yi-dian-2026-12-27-ri-wei-xun-sheng-dan-dong-ri-wu-houxian-le-er-zhong-zou-lai-luo",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "c285067e09"
   },
   {
    "venue": "嘉義縣・其他地點",
@@ -920,7 +885,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797807550",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797893545",
    "source": "神韻官網",
    "job": "神韻官網",
    "maybeDup": [
@@ -959,10 +924,28 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797807550",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797893545",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "HERMIT",
+   "category": "活動",
+   "title": "百年木屋裡的活字印刷體驗（含飲品+霜淇淋+工作坊）｜1月場次",
+   "start": "2027-01-16 18:30",
+   "end": "2027-01-16 20:30",
+   "allDay": false,
+   "intro": "Hermit有寄居蟹之意，自1924年駐足在此的百年木屋，經歷過日料店、餐廳、甜點店、印刷廠依然恆在。像是和時間玩起了捉迷藏，隱身在城市裡，時間只沖刷走了歷史卻未帶走它的殼，它就這樣深埋在細沙裡靜待被尋回。 - 百年木屋內，伴著印刷廠走過42年的凸版印刷機，在此保留。We hide and seek ! 只出現在週末的印刷體驗工作坊，結合咖啡茶飲、霜淇淋、印刷體驗，一起打開這封寫給時代的情書！",
+   "price": "",
+   "organizer": "HERMIT",
+   "url": "https://www.accupass.com/event/2612180242443156438100",
+   "ticket": "https://www.accupass.com/event/2612180242443156438100",
+   "image": "https://static.accupass.com/eventbanner/2612180400181244199590.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "51aad450b3"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -977,7 +960,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797807550",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797893545",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -995,7 +978,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797807550",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797893545",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
