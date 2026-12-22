@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 06:52",
+ "updated": "2026-12-23 06:54",
  "sources": [
   {
    "source": "OPENTIX",
@@ -8,8 +8,9 @@
   },
   {
    "source": "文化部開放資料",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 1
   },
   {
    "source": "ACCUPASS",
@@ -70,7 +71,7 @@
   {
    "source": "嘉義市政府・活動總覽",
    "ok": true,
-   "count": 3
+   "count": 5
   },
   {
    "source": "嘉義市觀光旅遊網",
@@ -89,6 +90,7 @@
   }
  ],
  "warnings": [
+  "文化部開放資料：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
   "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 1 筆"
  ],
  "events": [
@@ -211,7 +213,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f22&EndDate=2026%2f12%2f22&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f23&EndDate=2026%2f12%2f23&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -266,9 +268,9 @@
    "id": "b8e3d4737c"
   },
   {
-   "venue": "嘉義市立美術館",
+   "venue": "嘉義市・其他地點",
    "hall": "本館棟1-3樓",
-   "category": "展覽",
+   "category": "活動",
    "title": "觀物視野—從物產至風景的生成",
    "start": "2026-11-20",
    "end": "2027-03-07",
@@ -276,18 +278,18 @@
    "intro": "過去的創作者因何種機緣與「物」相遇？當代藝術家又為何選擇與之對話？「觀物視野—從物產至風景的生成」從作品、檔案中的「物」出發，將美術史對風格、題材與...",
    "price": "",
    "organizer": "嘉義市立美術館",
-   "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352",
-   "ticket": "https://chiayiartmuseum.chiayi.gov.tw/News_Photo.aspx?n=13589&sms=14831?item=cy-artmuseum-836ba1ac",
+   "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958422",
+   "ticket": "",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/958352/e0896e6a-5a29-41ca-946b-d2feee2f1d13@710x470.png",
-   "source": "嘉義市立美術館官網・當期展覽",
-   "job": "美術館・當期展覽",
+   "source": "嘉義市政府・活動總覽",
+   "job": "嘉義市政府・活動總覽",
    "also": [
     {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_ea4d2bb224c37ea2c2922913b532b6da42e6d10aa900b632aeca0e5d4b9d42c4/"
+     "source": "嘉義市立美術館官網・當期展覽",
+     "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352"
     }
    ],
-   "id": "afc198d1df"
+   "id": "ba9ef7d9b2"
   },
   {
    "venue": "嘉義市立美術館",
@@ -410,43 +412,6 @@
   },
   {
    "venue": "嘉義市・其他地點",
-   "hall": "嘉義文化創意產業園區S棟 ─ 2F 202",
-   "category": "活動",
-   "title": "《形與境之間》 Beyond the Realm of Forms",
-   "start": "2026-12-15",
-   "end": "2027-01-14",
-   "allDay": true,
-   "intro": "嘉義文化創意產業園區活動。時間 10:00-17:30。詳細內容請見官方頁面。",
-   "price": "",
-   "organizer": "嘉義文化創意產業園區",
-   "url": "https://happenhere.tw/events/evt_96c973acf3966ed87b7183c497473fb1a0da36d0a82b6a71f06fb7361286729f/",
-   "ticket": "https://www.g9cip.com/activity/%e2%96%b8open-house-%e2%9e%ab-%e3%80%8a%e5%bd%a2%e8%88%87%e5%a2%83%e4%b9%8b%e9%96%93%e3%80%8b-beyond-the-realm-of-forms/",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "timeText": "每天 10:00–17:30",
-   "job": "HappenHere",
-   "id": "7eb4a7178a"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "台灣嘉義市世賢路四段120號301教室",
-   "category": "展覽",
-   "title": "放鬆充電時光｜幸福生活，從內心開始",
-   "start": "2026-12-15",
-   "end": "2026-12-22",
-   "allDay": true,
-   "intro": "幸福的生活，不只是每天忙碌充實， 更重要的是，給自己一段時間，為內心充充電🔦 透過瑜伽智慧的啟發、瑜伽語音冥想的引導，以及輕鬆愉快的歌舞，讓身心放鬆、在智慧中成長，增添內心的平靜與快樂🥰",
-   "price": "",
-   "organizer": "活出健康快樂",
-   "url": "https://www.accupass.com/event/2611170527239886456910",
-   "ticket": "https://www.accupass.com/event/2611170527239886456910",
-   "image": "https://static.accupass.com/eventbanner/2612081138151579916706.jpg",
-   "source": "ACCUPASS 活動通",
-   "job": "ACCUPASS",
-   "id": "aa5bfe0ceb"
-  },
-  {
-   "venue": "嘉義市・其他地點",
    "hall": "嘉義文化創意產業園區 新嘉義座",
    "category": "活動",
    "title": "2026 阮劇團封箱感謝祭「花開的理由」",
@@ -516,6 +481,42 @@
   },
   {
    "venue": "嘉義市・其他地點",
+   "hall": "嘉義基督教醫院",
+   "category": "節慶",
+   "title": "「愛是最好的處方」平安夜特別晚會（嘉基）",
+   "start": "2026-12-24 18:00",
+   "end": "",
+   "allDay": false,
+   "intro": "平安夜晚會，有餐點、詩歌、趣味活動、戲劇和小禮物，要先上網報名（報名表在活動頁）。資料整理自〈嘉義榮光堂、嘉義基督教醫院院牧部〉公開頁面，以",
+   "price": "",
+   "organizer": "嘉義榮光堂、嘉義基督教醫院院牧部",
+   "url": "https://happenhere.tw/events/evt_a221aafb314952443736b71ea10b1c4f68c0b0da3f4629cc1dcbc86bf0ed0115/",
+   "ticket": "https://event.oursweb.net/w/21gAAsYr",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "556a9cc614"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "梅山樹苗福音中心",
+   "category": "節慶",
+   "title": "「黑暗中的光」平安夜燭光晚會（梅山）",
+   "start": "2026-12-24 19:00",
+   "end": "",
+   "allDay": false,
+   "intro": "燭光和音樂裡過平安夜，會後有小點心；小朋友交換禮物請自備 100–200 元小禮物。要先填表報名，電話 0989-546-751。資料整理自〈梅山樹苗福音中心〉公開頁面，以主辦單位公告為準。",
+   "price": "",
+   "organizer": "梅山樹苗福音中心",
+   "url": "https://happenhere.tw/events/evt_72ffd42e234f127bd2692a775951eb95d499915bf5903d446ad2832ee6c0ba65/",
+   "ticket": "https://event.oursweb.net/w/LEYm9Cmb",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "59b078e754"
+  },
+  {
+   "venue": "嘉義市・其他地點",
    "hall": "遠東百貨陽光廣場",
    "category": "市集",
    "title": "小日市集 冬日祭典（遠東百貨陽光廣場）",
@@ -550,6 +551,24 @@
    "timeText": "每天 10:00–16:00",
    "job": "HappenHere",
    "id": "25ffec659c"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉義聖教會",
+   "category": "節慶",
+   "title": "嘉義聖教會 2026 聖誕晚會（12/25）",
+   "start": "2026-12-25 19:00",
+   "end": "",
+   "allDay": false,
+   "intro": "聖誕敬拜、燭光時刻、兒童戲劇、幼兒音樂劇、協同中學樂團表演，最後全場一起唱。資料整理自〈嘉義聖教會〉公開頁面，以主辦單位公告為準。",
+   "price": "",
+   "organizer": "嘉義聖教會",
+   "url": "https://happenhere.tw/events/evt_2cf5d484da89905a75f701c175ae2339e0aa8e463e6ebc1bc8de92451a9cf462/",
+   "ticket": "https://event.oursweb.net/w/WNE4rImv",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "02736f94f2"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -885,13 +904,31 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797893545",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797980045",
    "source": "神韻官網",
    "job": "神韻官網",
    "maybeDup": [
     "神韻2027台灣巡迴演出"
    ],
    "id": "f49684b034"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "西門交誼創新所",
+   "category": "展覽",
+   "title": "放鬆 ‚  是最好充電的方式",
+   "start": "2027-01-16",
+   "end": "2027-01-22",
+   "allDay": true,
+   "intro": "真正的放鬆，不是逃離生活，而是讓自己有力量面對生活 透過瑜伽智慧、語音冥想與歡樂歌舞 讓身心深度放鬆，重新充滿能量， 帶著快樂、平靜與力量迎接每一天",
+   "price": "",
+   "organizer": "活出健康快樂",
+   "url": "https://www.accupass.com/event/2612191230281016932561",
+   "ticket": "https://www.accupass.com/event/2612191230281016932561",
+   "image": "https://static.accupass.com/eventbanner/2612191244371829049506.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "f745208ebe"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -924,7 +961,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797893545",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797980045",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -960,7 +997,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797893545",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797980045",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -978,7 +1015,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797893545",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797980045",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
