@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-23 06:54",
+ "updated": "2026-12-24 06:53",
  "sources": [
   {
    "source": "OPENTIX",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "source": "文化部開放資料",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 1
+   "ok": true,
+   "count": 3
   },
   {
    "source": "ACCUPASS",
@@ -71,7 +70,7 @@
   {
    "source": "嘉義市政府・活動總覽",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "source": "嘉義市觀光旅遊網",
@@ -86,12 +85,12 @@
   {
    "source": "HappenHere",
    "ok": true,
-   "count": 30
+   "count": 28
   }
  ],
  "warnings": [
-  "文化部開放資料：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
-  "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 1 筆"
+  "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 1 筆",
+  "嘉義市文化中心音樂廳：目前一筆活動都沒有，請到官網確認是否真的沒有活動，或是抓取程式需要修改"
  ],
  "events": [
   {
@@ -213,7 +212,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f23&EndDate=2026%2f12%2f23&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f24&EndDate=2026%2f12%2f24&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -456,30 +455,6 @@
    "id": "e0526ee09b"
   },
   {
-   "venue": "嘉義市文化中心音樂廳",
-   "hall": "音樂廳",
-   "category": "音樂",
-   "title": "2026嘉義市國際管樂節-泰國拉維尼特邦卡奧管樂團",
-   "start": "2026-12-23 19:30",
-   "end": "2026-12-23 21:30",
-   "allDay": false,
-   "intro": "拉維尼特邦卡奧管樂團創立於1982年，最初由校長 Busaya Sakornwasri 為配合學校大樓落成典禮的皇家接待儀式而成立，並委任 Thawanchai Suanmonta 老師負責指導。自創立以來，樂團持續深耕管樂教育，逐步發展成為培育學生音樂才能的重要團隊。 1989年，樂團開始參加全國學生管樂大賽（國王盃組別），並於1993年勇奪第一名，獲頒泰王陛下的國王盃榮譽，展現出色的演奏實力。此後，學校歷任校長持續重視音樂教育的發展…",
-   "price": "200–500",
-   "organizer": "嘉義市政府文化局",
-   "url": "https://www.opentix.life/event/2118254361495748609",
-   "ticket": "https://www.opentix.life/event/2118254361495748609",
-   "image": "https://s3.resource.opentix.life/upload/program/1795054731060kYhsjD4gZB.jpeg",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_43301e49619ad90d7bb23c0512a0b0df56eaf16b630221e2228856e0a78632cd/"
-    }
-   ],
-   "id": "9d5b325fe4"
-  },
-  {
    "venue": "嘉義市・其他地點",
    "hall": "嘉義基督教醫院",
    "category": "節慶",
@@ -514,6 +489,25 @@
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
    "id": "59b078e754"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "台灣聖公會聖彼得堂",
+   "category": "活動",
+   "title": "嘉義聖彼得堂聖誕平安夜禮拜",
+   "start": "2026-12-24 19:30",
+   "end": "2026-12-24 21:30",
+   "allDay": false,
+   "intro": "12/24 晚上 7:30 平安夜禮拜。洽詢 05-223-1884。資料整理自〈台灣聖公會〉公開頁面，以",
+   "price": "",
+   "organizer": "台灣聖公會",
+   "url": "https://happenhere.tw/events/evt_43ba8893d3b61701e043e5126128808e25739cd38e5d071806421aecdaa8df93/",
+   "ticket": "https://episcopalchurch.org.tw/2026/12/22/2026-%E5%8F%B0%E7%81%A3%E8%81%96%E5%85%AC%E6%9C%83%E5%90%84%E5%A0%82%E8%81%96%E8%AA%95%E7%A6%AE%E6%8B%9C/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "also": [],
+   "id": "e7e78a5404"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -568,7 +562,31 @@
    "image": "",
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
+   "maybeDup": [
+    "民雄榮光堂聖誕晚會（12/25）"
+   ],
    "id": "02736f94f2"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "民雄榮光堂",
+   "category": "節慶",
+   "title": "民雄榮光堂聖誕晚會（12/25）",
+   "start": "2026-12-25 19:00",
+   "end": "",
+   "allDay": false,
+   "intro": "12/25 晚上 7:00。教會在嘉義縣市交界的牛稠溪橋旁，有布置聖誕拍照角落。 洽詢 05-220-0045。資料整理自〈基督教台灣信義會民雄榮光堂〉公開頁面，以",
+   "price": "",
+   "organizer": "基督教台灣信義會民雄榮光堂",
+   "url": "https://happenhere.tw/events/evt_2c6c70468129dec9a062b6faa12bcf8cfce01e4e563c57ffa15e95cc157f30e8/",
+   "ticket": "https://event.oursweb.net/w/YWQmrTVl",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "maybeDup": [
+    "嘉義聖教會 2026 聖誕晚會（12/25）"
+   ],
+   "id": "d875f4c826"
   },
   {
    "venue": "嘉義縣表演藝術中心",
@@ -593,42 +611,6 @@
     }
    ],
    "id": "e81fadd9d0"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "",
-   "category": "活動",
-   "title": "歲末，捲一捲（雞卷DIY）",
-   "start": "2026-12-27 10:00",
-   "end": "2026-12-27 11:30",
-   "allDay": false,
-   "intro": "活動資訊整理自 Accupass 活動通，報名與票價請以活動頁為準。",
-   "price": "",
-   "organizer": "各活動主辦單位",
-   "url": "https://happenhere.tw/events/evt_fba2a810d315f2bcbe02f25718fe0e1936dd2721449b494a67e4e5914113c601/",
-   "ticket": "https://www.accupass.com/event/2611260824032045369771",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "ff965c4a8c"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "尋俠堂葡萄酒嘉義店",
-   "category": "音樂",
-   "title": "微醺聖誕｜冬日午後弦樂二重奏",
-   "start": "2026-12-27 14:30",
-   "end": "",
-   "allDay": false,
-   "intro": "小提琴與大提琴演出聖誕與古典曲目，搭配飲品，公開報名900元。實際以主辦單位公告為準。資料整理自〈尋俠堂葡萄酒舖〉公開頁面，以主辦單位公告為準。",
-   "price": "",
-   "organizer": "尋俠堂葡萄酒舖",
-   "url": "https://happenhere.tw/events/evt_1c8eae964831ab0f686f36f6238cdc788b8eb0f90e36b9710b35faa2ff257035/",
-   "ticket": "https://www.sunshine-town.com/events/jia-yi-dian-2026-12-27-ri-wei-xun-sheng-dan-dong-ri-wu-houxian-le-er-zhong-zou-lai-luo",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "c285067e09"
   },
   {
    "venue": "嘉義縣・其他地點",
@@ -701,24 +683,6 @@
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
    "id": "d1e0531c5b"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "阿里山森林遊樂區祝山觀日平台",
-   "category": "音樂",
-   "title": "2027 阿里山日出印象音樂會（元旦第一道曙光）",
-   "start": "2027-01-01 05:30",
-   "end": "",
-   "allDay": false,
-   "intro": "元旦清晨在祝山觀日平台聽音樂會迎曙光，樂興之時管絃樂團、李齊、離譜樂團演出。林鐵元旦凌晨開出祝山觀日列車，車票分階段預售。資料整理自〈阿里山林業鐵路及文化資產管理處〉公開頁面，以",
-   "price": "",
-   "organizer": "阿里山林業鐵路及文化資產管理處",
-   "url": "https://happenhere.tw/events/evt_a8995eba7b722f8fd41d224d16e99be96366b23da42f3f0670b38d8ce4b38400/",
-   "ticket": "https://afrch.forest.gov.tw/AllNews/0079748",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "40e4a4267e"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -904,7 +868,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797980045",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798066420",
    "source": "神韻官網",
    "job": "神韻官網",
    "maybeDup": [
@@ -961,7 +925,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797980045",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798066420",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -997,7 +961,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797980045",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798066420",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -1015,7 +979,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1797980045",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798066420",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
@@ -1163,6 +1127,24 @@
    "source": "集時通",
    "job": "集時通",
    "id": "7eb013c7fa"
+  },
+  {
+   "venue": "嘉義縣表演藝術中心",
+   "hall": "演藝廳",
+   "category": "音樂",
+   "title": "驚蟄音樂祭《樂脈》島嶼的時空迴響",
+   "start": "2027-03-07 14:30",
+   "end": "2027-03-07 16:00",
+   "allDay": false,
+   "intro": "",
+   "price": "1200、800、500、300",
+   "organizer": "",
+   "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1K11JIJ",
+   "ticket": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1K11JIJ",
+   "image": "",
+   "source": "文化部文化活動開放資料",
+   "job": "文化部開放資料",
+   "id": "b6bbe793e0"
   },
   {
    "venue": "嘉義縣表演藝術中心",
