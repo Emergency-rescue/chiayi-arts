@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 06:53",
+ "updated": "2026-12-25 06:57",
  "sources": [
   {
    "source": "OPENTIX",
@@ -69,8 +69,9 @@
   },
   {
    "source": "嘉義市政府・活動總覽",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 1
   },
   {
    "source": "嘉義市觀光旅遊網",
@@ -85,11 +86,12 @@
   {
    "source": "HappenHere",
    "ok": true,
-   "count": 28
+   "count": 31
   }
  ],
  "warnings": [
   "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 1 筆",
+  "嘉義市政府・活動總覽：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
   "嘉義市文化中心音樂廳：目前一筆活動都沒有，請到官網確認是否真的沒有活動，或是抓取程式需要修改"
  ],
  "events": [
@@ -212,7 +214,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f24&EndDate=2026%2f12%2f24&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f25&EndDate=2026%2f12%2f25&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -227,7 +229,7 @@
    "start": "2026-11-06",
    "end": "2027-03-07",
    "allDay": true,
-   "intro": "嘉義素有「家將窟」之稱。百餘年來，家將在廟會上威武的神儀，成為這座城市深厚的信仰記憶。然而，當我們凝視那威赫鮮明的面譜，往往只看見神將形象，卻忽略顏料之下那一張張真實的臉孔。 「家將藝術節」以「人」作為重新理解家將的起點。他們來自百工百業，可能是學生、是工程師、廚師、軍警、修車技師或設計師，在日常生活中有各自的工作、家庭與煩惱，卻都在特定時刻走入廟埕，藉由畫面開臉、著服裝持法器的過程，暫時承接神將的名號與職司。 「裝將」不只是改變容貌…",
+   "intro": "11/15 來嘉義市看家將踩街，認識面譜底下的人 嘉義素有「家將窟」之稱。今年藝術節，從家將成員的日常說起。平時，他們有各自的工作與家庭。到了儀式時刻，才開臉、著裝，手持法器，隨隊走到神...",
    "price": "",
    "organizer": "嘉義市政府文化局",
    "url": "https://cabcy.chiayi.gov.tw/web/cabcych/HotActivitiesList_26110611590278343",
@@ -236,10 +238,6 @@
    "source": "嘉義市文化局・藝文活動",
    "job": "嘉義市文化局・藝文活動",
    "also": [
-    {
-     "source": "嘉義市政府・活動總覽",
-     "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958833"
-    },
     {
      "source": "嘉義市觀光旅遊網",
      "url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=90696b1b-139b-46c7-9dc3-8eacbd1b11e2&PageIndex=2&PageType=1"
@@ -456,61 +454,6 @@
   },
   {
    "venue": "嘉義市・其他地點",
-   "hall": "嘉義基督教醫院",
-   "category": "節慶",
-   "title": "「愛是最好的處方」平安夜特別晚會（嘉基）",
-   "start": "2026-12-24 18:00",
-   "end": "",
-   "allDay": false,
-   "intro": "平安夜晚會，有餐點、詩歌、趣味活動、戲劇和小禮物，要先上網報名（報名表在活動頁）。資料整理自〈嘉義榮光堂、嘉義基督教醫院院牧部〉公開頁面，以",
-   "price": "",
-   "organizer": "嘉義榮光堂、嘉義基督教醫院院牧部",
-   "url": "https://happenhere.tw/events/evt_a221aafb314952443736b71ea10b1c4f68c0b0da3f4629cc1dcbc86bf0ed0115/",
-   "ticket": "https://event.oursweb.net/w/21gAAsYr",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "556a9cc614"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "梅山樹苗福音中心",
-   "category": "節慶",
-   "title": "「黑暗中的光」平安夜燭光晚會（梅山）",
-   "start": "2026-12-24 19:00",
-   "end": "",
-   "allDay": false,
-   "intro": "燭光和音樂裡過平安夜，會後有小點心；小朋友交換禮物請自備 100–200 元小禮物。要先填表報名，電話 0989-546-751。資料整理自〈梅山樹苗福音中心〉公開頁面，以主辦單位公告為準。",
-   "price": "",
-   "organizer": "梅山樹苗福音中心",
-   "url": "https://happenhere.tw/events/evt_72ffd42e234f127bd2692a775951eb95d499915bf5903d446ad2832ee6c0ba65/",
-   "ticket": "https://event.oursweb.net/w/LEYm9Cmb",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "59b078e754"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "台灣聖公會聖彼得堂",
-   "category": "活動",
-   "title": "嘉義聖彼得堂聖誕平安夜禮拜",
-   "start": "2026-12-24 19:30",
-   "end": "2026-12-24 21:30",
-   "allDay": false,
-   "intro": "12/24 晚上 7:30 平安夜禮拜。洽詢 05-223-1884。資料整理自〈台灣聖公會〉公開頁面，以",
-   "price": "",
-   "organizer": "台灣聖公會",
-   "url": "https://happenhere.tw/events/evt_43ba8893d3b61701e043e5126128808e25739cd38e5d071806421aecdaa8df93/",
-   "ticket": "https://episcopalchurch.org.tw/2026/12/22/2026-%E5%8F%B0%E7%81%A3%E8%81%96%E5%85%AC%E6%9C%83%E5%90%84%E5%A0%82%E8%81%96%E8%AA%95%E7%A6%AE%E6%8B%9C/",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "also": [],
-   "id": "e7e78a5404"
-  },
-  {
-   "venue": "嘉義市・其他地點",
    "hall": "遠東百貨陽光廣場",
    "category": "市集",
    "title": "小日市集 冬日祭典（遠東百貨陽光廣場）",
@@ -526,6 +469,25 @@
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
    "id": "e1ff9e36fe"
+  },
+  {
+   "venue": "嘉義市立博物館",
+   "hall": "",
+   "category": "市集",
+   "title": "2026 世界耶誕・異國風味嘉年華（25 國美食市集）",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
+   "allDay": true,
+   "intro": "兩天都是 11:00 到 17:00，有 25 國美食和文化體驗。14:00 到 15:00 有耶誕音樂會：12/25 是單簧管四重奏，12/26 是銅管親子故事音樂會。資料整理自〈嘉義市立博物館〉公開頁面，以主辦單位公告為準。",
+   "price": "",
+   "organizer": "嘉義市立博物館",
+   "url": "https://happenhere.tw/events/evt_3abf472cf896a55cf972d0a18a21254d23701652c84d189af4f35f64b31125fa/",
+   "ticket": "https://museum.chiayi.gov.tw/ActivitiesDetailC002000.aspx?Cond=d10c7ec7-993a-4dac-9801-d9d1de7c50e1&Pindex=1",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "timeText": "每天 11:00–17:00",
+   "job": "HappenHere",
+   "id": "752149c798"
   },
   {
    "venue": "嘉義縣・其他地點",
@@ -611,6 +573,24 @@
     }
    ],
    "id": "e81fadd9d0"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "",
+   "category": "活動",
+   "title": "歲末，捲一捲（雞卷DIY）",
+   "start": "2026-12-27 10:00",
+   "end": "2026-12-27 11:30",
+   "allDay": false,
+   "intro": "活動資訊整理自 Accupass 活動通，報名與票價請以活動頁為準。",
+   "price": "",
+   "organizer": "各活動主辦單位",
+   "url": "https://happenhere.tw/events/evt_fba2a810d315f2bcbe02f25718fe0e1936dd2721449b494a67e4e5914113c601/",
+   "ticket": "https://www.accupass.com/event/2611260824032045369771",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "ff965c4a8c"
   },
   {
    "venue": "嘉義縣・其他地點",
@@ -721,6 +701,24 @@
    "id": "403bc88a10"
   },
   {
+   "venue": "嘉義市・其他地點",
+   "hall": "勞災協會嘉義中心",
+   "category": "活動",
+   "title": "1/8(五) 嘉義場｜大陸史詩推薦～俄羅斯 × 中亞",
+   "start": "2027-01-08 14:00",
+   "end": "2027-01-08 16:00",
+   "allDay": false,
+   "intro": "探索世界，從一杯香醇開始！ 「航向世界旅遊」深度講座，帶您走進世界的奇妙邊境。由旅遊達人親自導聆，解析旅遊必訪秘境、簽證攻略與專業行程規劃。 活動亮點： ✅ 達人私房攻略： 深入分享在地文化與地圖外的私房景點。 ✅ 玩家限定福利： 現場解鎖最新一季精緻旅遊團。",
+   "price": "",
+   "organizer": "航向世界旅遊/鄉野旅行社",
+   "url": "https://www.accupass.com/event/2612240331001478144496",
+   "ticket": "https://www.accupass.com/event/2612240331001478144496",
+   "image": "https://static.accupass.com/eventbanner/2612240353101569256917.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "117fa350e2"
+  },
+  {
    "venue": "嘉義縣表演藝術中心",
    "hall": "演藝廳",
    "category": "戲劇",
@@ -728,7 +726,7 @@
    "start": "2027-01-08 19:30",
    "end": "2027-01-08 21:10",
    "allDay": false,
-   "intro": "｜關於職男人生｜ 職男人生系列是以日式搞笑風格為主的表演，內容包含漫才和短劇兩種形式，主要由 4 位演員董軒、耿賢、阿量、木森自編自導自演。 於 2019 年創團，目前全台累積超過 40 萬人票房。 曾與全台威秀影城合作，開創舞台劇在影城演出的特別體驗。 職男人生系列目前已至全台 7 縣市巡演，邀請各位觀眾一同進入捧腹大笑的世界。 ｜節目內容｜ 職男人生3-達成激笑 搞笑救星漫才、短劇就業服務處、短劇蟑螂、 森量漫才、短劇賭博、短劇臥底…",
+   "intro": "｜關於職男人生｜ 職男人生系列是以日式搞笑風格為主的表演，內容包含漫才和短劇兩種形式，主要由 4 位演員董軒、耿賢、阿量、木森自編自導自演。 於 2019 年創團，目前全台累積超過 50 萬人票房。 曾與全台威秀影城合作，開創舞台劇在影城演出的特別體驗。 職男人生系列目前已至全台 7 縣市巡演，邀請各位觀眾一同進入捧腹大笑的世界。 ｜節目內容｜ 職男人生3-達成激笑 搞笑救星漫才、短劇就業服務處、短劇蟑螂、 森量漫才、短劇賭博、短劇臥底…",
    "price": "600–1,200",
    "organizer": "面白大丈夫有限公司",
    "url": "https://www.opentix.life/event/2115367404998193153",
@@ -770,7 +768,7 @@
    "start": "2027-01-09 15:00",
    "end": "2027-01-09 16:40",
    "allDay": false,
-   "intro": "｜關於職男人生｜ 職男人生系列是以日式搞笑風格為主的表演，內容包含漫才和短劇兩種形式，主要由 4 位演員董軒、耿賢、阿量、木森自編自導自演。 於 2019 年創團，目前全台累積超過 40 萬人票房。 曾與全台威秀影城合作，開創舞台劇在影城演出的特別體驗。 職男人生系列目前已至全台 7 縣市巡演，邀請各位觀眾一同進入捧腹大笑的世界。 ｜節目內容｜ 職男人生3-達成激笑 搞笑救星漫才、短劇就業服務處、短劇蟑螂、 森量漫才、短劇賭博、短劇臥底…",
+   "intro": "｜關於職男人生｜ 職男人生系列是以日式搞笑風格為主的表演，內容包含漫才和短劇兩種形式，主要由 4 位演員董軒、耿賢、阿量、木森自編自導自演。 於 2019 年創團，目前全台累積超過 50 萬人票房。 曾與全台威秀影城合作，開創舞台劇在影城演出的特別體驗。 職男人生系列目前已至全台 7 縣市巡演，邀請各位觀眾一同進入捧腹大笑的世界。 ｜節目內容｜ 職男人生3-達成激笑 搞笑救星漫才、短劇就業服務處、短劇蟑螂、 森量漫才、短劇賭博、短劇臥底…",
    "price": "600–1,200",
    "organizer": "面白大丈夫有限公司",
    "url": "https://www.opentix.life/event/2115367404998193153",
@@ -788,7 +786,7 @@
    "start": "2027-01-09 19:30",
    "end": "2027-01-09 21:10",
    "allDay": false,
-   "intro": "｜關於職男人生｜ 職男人生系列是以日式搞笑風格為主的表演，內容包含漫才和短劇兩種形式，主要由 4 位演員董軒、耿賢、阿量、木森自編自導自演。 於 2019 年創團，目前全台累積超過 40 萬人票房。 曾與全台威秀影城合作，開創舞台劇在影城演出的特別體驗。 職男人生系列目前已至全台 7 縣市巡演，邀請各位觀眾一同進入捧腹大笑的世界。 ｜節目內容｜ 職男人生3-達成激笑 搞笑救星漫才、短劇就業服務處、短劇蟑螂、 森量漫才、短劇賭博、短劇臥底…",
+   "intro": "｜關於職男人生｜ 職男人生系列是以日式搞笑風格為主的表演，內容包含漫才和短劇兩種形式，主要由 4 位演員董軒、耿賢、阿量、木森自編自導自演。 於 2019 年創團，目前全台累積超過 50 萬人票房。 曾與全台威秀影城合作，開創舞台劇在影城演出的特別體驗。 職男人生系列目前已至全台 7 縣市巡演，邀請各位觀眾一同進入捧腹大笑的世界。 ｜節目內容｜ 職男人生3-達成激笑 搞笑救星漫才、短劇就業服務處、短劇蟑螂、 森量漫才、短劇賭博、短劇臥底…",
    "price": "600–1,200",
    "organizer": "面白大丈夫有限公司",
    "url": "https://www.opentix.life/event/2115367404998193153",
@@ -824,7 +822,7 @@
    "start": "2027-01-10 15:00",
    "end": "2027-01-10 16:40",
    "allDay": false,
-   "intro": "｜關於職男人生｜ 職男人生系列是以日式搞笑風格為主的表演，內容包含漫才和短劇兩種形式，主要由 4 位演員董軒、耿賢、阿量、木森自編自導自演。 於 2019 年創團，目前全台累積超過 40 萬人票房。 曾與全台威秀影城合作，開創舞台劇在影城演出的特別體驗。 職男人生系列目前已至全台 7 縣市巡演，邀請各位觀眾一同進入捧腹大笑的世界。 ｜節目內容｜ 職男人生3-達成激笑 搞笑救星漫才、短劇就業服務處、短劇蟑螂、 森量漫才、短劇賭博、短劇臥底…",
+   "intro": "｜關於職男人生｜ 職男人生系列是以日式搞笑風格為主的表演，內容包含漫才和短劇兩種形式，主要由 4 位演員董軒、耿賢、阿量、木森自編自導自演。 於 2019 年創團，目前全台累積超過 50 萬人票房。 曾與全台威秀影城合作，開創舞台劇在影城演出的特別體驗。 職男人生系列目前已至全台 7 縣市巡演，邀請各位觀眾一同進入捧腹大笑的世界。 ｜節目內容｜ 職男人生3-達成激笑 搞笑救星漫才、短劇就業服務處、短劇蟑螂、 森量漫才、短劇賭博、短劇臥底…",
    "price": "600–1,200",
    "organizer": "面白大丈夫有限公司",
    "url": "https://www.opentix.life/event/2115367404998193153",
@@ -868,31 +866,13 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798066420",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798153027",
    "source": "神韻官網",
    "job": "神韻官網",
    "maybeDup": [
     "神韻2027台灣巡迴演出"
    ],
    "id": "f49684b034"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "西門交誼創新所",
-   "category": "展覽",
-   "title": "放鬆 ‚  是最好充電的方式",
-   "start": "2027-01-16",
-   "end": "2027-01-22",
-   "allDay": true,
-   "intro": "真正的放鬆，不是逃離生活，而是讓自己有力量面對生活 透過瑜伽智慧、語音冥想與歡樂歌舞 讓身心深度放鬆，重新充滿能量， 帶著快樂、平靜與力量迎接每一天",
-   "price": "",
-   "organizer": "活出健康快樂",
-   "url": "https://www.accupass.com/event/2612191230281016932561",
-   "ticket": "https://www.accupass.com/event/2612191230281016932561",
-   "image": "https://static.accupass.com/eventbanner/2612191244371829049506.jpg",
-   "source": "ACCUPASS 活動通",
-   "job": "ACCUPASS",
-   "id": "f745208ebe"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -925,7 +905,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798066420",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798153027",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -961,7 +941,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798066420",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798153027",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -979,10 +959,28 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798066420",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798153027",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
+  },
+  {
+   "venue": "嘉義縣表演藝術中心",
+   "hall": "演藝廳",
+   "category": "戲劇舞蹈",
+   "title": "嘉義愛舞拉丁舞團公益表演",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "allDay": true,
+   "intro": "嘉義愛舞拉丁舞團近年於全民運動會、國際公開賽皆有亮眼的成績，雖學習資源不如五都，但學習歷程讓學生更添自信，此次展演也是給孩童一個演出的舞台，也吸引更多孩子一起加入培訓，得以獲得一技之長，更為嘉義繼續增光。 舞團在2018年及2026年成功將地方媽媽推向「台灣燈會在嘉義」開場表演，學員平均年齡55歲，在國際舞台展現自己，舞出生命，舞出自信。 索票入場：３張發票兌換入場票券，請洽嘉義愛舞拉丁舞團 0975-025188。 翁仲德身為嘉義愛舞…",
+   "price": "",
+   "organizer": "嘉義縣表演藝術中心",
+   "url": "https://happenhere.tw/events/evt_291cb8545d0839bee2ff25b425e1a245cc7262be197f2f4f82de494f824f9e07/",
+   "ticket": "https://cypac.cyhg.gov.tw/News_Content.aspx?n=9232&s=1331149",
+   "image": "https://happenhere.tw/og/home.png",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "ac6cf00011"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -1073,6 +1071,25 @@
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
    "id": "aa3bfc64af"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉義文化創意產業園區",
+   "category": "市集",
+   "title": "咩好生活 Good good Life ➫ 嘉＋酒市集",
+   "start": "2027-02-08",
+   "end": "2027-02-09",
+   "allDay": true,
+   "intro": "嘉義文化創意產業園區活動。時間 13:00-18:00。詳細內容請見官方頁面。",
+   "price": "",
+   "organizer": "嘉義文化創意產業園區",
+   "url": "https://happenhere.tw/events/evt_c306a81a89fd366102c56902fa229d980ac454b41f47363acf0db4884c342e27/",
+   "ticket": "https://www.g9cip.com/activity/%e2%96%b8%e5%92%a9%e5%a5%bd%e7%94%9f%e6%b4%bb-good-good-life-%e2%9e%ab-%e5%98%89%ef%bc%8b%e9%85%92%e5%b8%82%e9%9b%86/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "timeText": "每天 13:00–18:00",
+   "job": "HappenHere",
+   "id": "545971c822"
   },
   {
    "venue": "嘉義市・其他地點",
