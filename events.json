@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 06:57",
+ "updated": "2026-12-26 06:52",
  "sources": [
   {
    "source": "OPENTIX",
@@ -69,9 +69,8 @@
   },
   {
    "source": "嘉義市政府・活動總覽",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 1
+   "ok": true,
+   "count": 4
   },
   {
    "source": "嘉義市觀光旅遊網",
@@ -86,12 +85,11 @@
   {
    "source": "HappenHere",
    "ok": true,
-   "count": 31
+   "count": 25
   }
  ],
  "warnings": [
   "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 1 筆",
-  "嘉義市政府・活動總覽：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
   "嘉義市文化中心音樂廳：目前一筆活動都沒有，請到官網確認是否真的沒有活動，或是抓取程式需要修改"
  ],
  "events": [
@@ -214,7 +212,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f25&EndDate=2026%2f12%2f25&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f26&EndDate=2026%2f12%2f26&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -229,7 +227,7 @@
    "start": "2026-11-06",
    "end": "2027-03-07",
    "allDay": true,
-   "intro": "11/15 來嘉義市看家將踩街，認識面譜底下的人 嘉義素有「家將窟」之稱。今年藝術節，從家將成員的日常說起。平時，他們有各自的工作與家庭。到了儀式時刻，才開臉、著裝，手持法器，隨隊走到神...",
+   "intro": "嘉義素有「家將窟」之稱。百餘年來，家將在廟會上威武的神儀，成為這座城市深厚的信仰記憶。然而，當我們凝視那威赫鮮明的面譜，往往只看見神將形象，卻忽略顏料之下那一張張真實的臉孔。 「家將藝術節」以「人」作為重新理解家將的起點。他們來自百工百業，可能是學生、是工程師、廚師、軍警、修車技師或設計師，在日常生活中有各自的工作、家庭與煩惱，卻都在特定時刻走入廟埕，藉由畫面開臉、著服裝持法器的過程，暫時承接神將的名號與職司。 「裝將」不只是改變容貌…",
    "price": "",
    "organizer": "嘉義市政府文化局",
    "url": "https://cabcy.chiayi.gov.tw/web/cabcych/HotActivitiesList_26110611590278343",
@@ -238,6 +236,10 @@
    "source": "嘉義市文化局・藝文活動",
    "job": "嘉義市文化局・藝文活動",
    "also": [
+    {
+     "source": "嘉義市政府・活動總覽",
+     "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958833"
+    },
     {
      "source": "嘉義市觀光旅遊網",
      "url": "https://travel.chiayi.gov.tw/ActivityInfo/C000001?ID=90696b1b-139b-46c7-9dc3-8eacbd1b11e2&PageIndex=2&PageType=1"
@@ -509,48 +511,6 @@
    "id": "25ffec659c"
   },
   {
-   "venue": "嘉義市・其他地點",
-   "hall": "嘉義聖教會",
-   "category": "節慶",
-   "title": "嘉義聖教會 2026 聖誕晚會（12/25）",
-   "start": "2026-12-25 19:00",
-   "end": "",
-   "allDay": false,
-   "intro": "聖誕敬拜、燭光時刻、兒童戲劇、幼兒音樂劇、協同中學樂團表演，最後全場一起唱。資料整理自〈嘉義聖教會〉公開頁面，以主辦單位公告為準。",
-   "price": "",
-   "organizer": "嘉義聖教會",
-   "url": "https://happenhere.tw/events/evt_2cf5d484da89905a75f701c175ae2339e0aa8e463e6ebc1bc8de92451a9cf462/",
-   "ticket": "https://event.oursweb.net/w/WNE4rImv",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "maybeDup": [
-    "民雄榮光堂聖誕晚會（12/25）"
-   ],
-   "id": "02736f94f2"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "民雄榮光堂",
-   "category": "節慶",
-   "title": "民雄榮光堂聖誕晚會（12/25）",
-   "start": "2026-12-25 19:00",
-   "end": "",
-   "allDay": false,
-   "intro": "12/25 晚上 7:00。教會在嘉義縣市交界的牛稠溪橋旁，有布置聖誕拍照角落。 洽詢 05-220-0045。資料整理自〈基督教台灣信義會民雄榮光堂〉公開頁面，以",
-   "price": "",
-   "organizer": "基督教台灣信義會民雄榮光堂",
-   "url": "https://happenhere.tw/events/evt_2c6c70468129dec9a062b6faa12bcf8cfce01e4e563c57ffa15e95cc157f30e8/",
-   "ticket": "https://event.oursweb.net/w/YWQmrTVl",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "maybeDup": [
-    "嘉義聖教會 2026 聖誕晚會（12/25）"
-   ],
-   "id": "d875f4c826"
-  },
-  {
    "venue": "嘉義縣表演藝術中心",
    "hall": "演藝廳",
    "category": "音樂",
@@ -566,12 +526,6 @@
    "image": "https://s3.resource.opentix.life/upload/program/1789959397358bTgHlCJIL8.png",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_17a59572bb3d9a691f28ec3f5a192a9ef1511214cfcae286c24c18f6161bc2aa/"
-    }
-   ],
    "id": "e81fadd9d0"
   },
   {
@@ -591,6 +545,24 @@
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
    "id": "ff965c4a8c"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "尋俠堂葡萄酒嘉義店",
+   "category": "音樂",
+   "title": "微醺聖誕｜冬日午後弦樂二重奏",
+   "start": "2026-12-27 14:30",
+   "end": "",
+   "allDay": false,
+   "intro": "小提琴與大提琴演出聖誕與古典曲目，搭配飲品，公開報名900元。實際以主辦單位公告為準。資料整理自〈尋俠堂葡萄酒舖〉公開頁面，以主辦單位公告為準。",
+   "price": "",
+   "organizer": "尋俠堂葡萄酒舖",
+   "url": "https://happenhere.tw/events/evt_1c8eae964831ab0f686f36f6238cdc788b8eb0f90e36b9710b35faa2ff257035/",
+   "ticket": "https://www.sunshine-town.com/events/jia-yi-dian-2026-12-27-ri-wei-xun-sheng-dan-dong-ri-wu-houxian-le-er-zhong-zou-lai-luo",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "c285067e09"
   },
   {
    "venue": "嘉義縣・其他地點",
@@ -866,7 +838,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798153027",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798239121",
    "source": "神韻官網",
    "job": "神韻官網",
    "maybeDup": [
@@ -905,7 +877,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798153027",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798239121",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -941,7 +913,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798153027",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798239121",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -959,7 +931,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798153027",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798239121",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
