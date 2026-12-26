@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26 06:52",
+ "updated": "2026-12-27 06:47",
  "sources": [
   {
    "source": "OPENTIX",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "source": "文化部開放資料",
@@ -14,7 +14,7 @@
   {
    "source": "ACCUPASS",
    "ok": true,
-   "count": 20
+   "count": 22
   },
   {
    "source": "神韻官網",
@@ -80,12 +80,12 @@
   {
    "source": "集時通",
    "ok": true,
-   "count": 2
+   "count": 4
   },
   {
    "source": "HappenHere",
    "ok": true,
-   "count": 25
+   "count": 24
   }
  ],
  "warnings": [
@@ -212,7 +212,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f26&EndDate=2026%2f12%2f26&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f27&EndDate=2026%2f12%2f27&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -263,7 +263,6 @@
    "image": "",
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
-   "also": [],
    "id": "b8e3d4737c"
   },
   {
@@ -473,23 +472,22 @@
    "id": "e1ff9e36fe"
   },
   {
-   "venue": "嘉義市立博物館",
+   "venue": "嘉義市・其他地點",
    "hall": "",
-   "category": "市集",
-   "title": "2026 世界耶誕・異國風味嘉年華（25 國美食市集）",
+   "category": "展覽",
+   "title": "故宮郵記－院藏經典文物郵票展",
    "start": "2026-12-25",
-   "end": "2026-12-26",
+   "end": "2027-01-10",
    "allDay": true,
-   "intro": "兩天都是 11:00 到 17:00，有 25 國美食和文化體驗。14:00 到 15:00 有耶誕音樂會：12/25 是單簧管四重奏，12/26 是銅管親子故事音樂會。資料整理自〈嘉義市立博物館〉公開頁面，以主辦單位公告為準。",
+   "intro": "",
    "price": "",
-   "organizer": "嘉義市立博物館",
-   "url": "https://happenhere.tw/events/evt_3abf472cf896a55cf972d0a18a21254d23701652c84d189af4f35f64b31125fa/",
-   "ticket": "https://museum.chiayi.gov.tw/ActivitiesDetailC002000.aspx?Cond=d10c7ec7-993a-4dac-9801-d9d1de7c50e1&Pindex=1",
+   "organizer": "國立故宮博物院南部院區",
+   "url": "https://happenhere.tw/events/evt_fe1620449c48ea4ba490491bfe916b3e4543536ff5a17fe1319f6e171cfa7a26/",
+   "ticket": "https://south.npm.gov.tw/ActivityInfoDetailC003210.aspx?Cond=4791b5be-7f68-4cd9-b320-e219660e5be0&appname=ActivityInfo3212&State=0",
    "image": "",
    "source": "HappenHere 好事有約",
-   "timeText": "每天 11:00–17:00",
    "job": "HappenHere",
-   "id": "752149c798"
+   "id": "a8dae590bd"
   },
   {
    "venue": "嘉義縣・其他地點",
@@ -511,24 +509,6 @@
    "id": "25ffec659c"
   },
   {
-   "venue": "嘉義縣表演藝術中心",
-   "hall": "演藝廳",
-   "category": "音樂",
-   "title": "史蒂芬・賀夫 爵士 +黃俊文  /《狂歡節》",
-   "start": "2026-12-26 14:30",
-   "end": "2026-12-26 16:00",
-   "allDay": false,
-   "intro": "「史蒂芬・賀夫是當代最卓越非凡、琴藝細膩精湛的鋼琴家之一 」 英國《泰晤士報》 「黃俊文無疑是走向巔峰的藝術大師，琴音純淨靈動，音準無懈可擊。」 美國《華盛頓郵報》 英國鋼琴大師史蒂芬・賀夫爵士與活躍國際的臺灣小提琴家黃俊文，聯手NSO頂尖音樂家，演奏莫扎特、舒曼和布拉姆斯代表作。珍貴稀有的組合。獨特的曲目。只在嘉義表藝中心，只演一場。 莫扎特四首長笛四重奏中，最有名，最受歡迎的經典《D大調第一號長笛四重奏》流暢，歡快，如春天的溪流…",
-   "price": "500–2,500",
-   "organizer": "新港文教基金會",
-   "url": "https://www.opentix.life/event/2087465758874710017",
-   "ticket": "https://www.opentix.life/event/2087465758874710017",
-   "image": "https://s3.resource.opentix.life/upload/program/1789959397358bTgHlCJIL8.png",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX",
-   "id": "e81fadd9d0"
-  },
-  {
    "venue": "嘉義縣・其他地點",
    "hall": "",
    "category": "活動",
@@ -545,6 +525,24 @@
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
    "id": "ff965c4a8c"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "有菈曼曼水花園",
+   "category": "市集",
+   "title": "2026嘉義女兒節・曼曼看市集",
+   "start": "2026-12-27 11:00",
+   "end": "2026-12-27 17:00",
+   "allDay": false,
+   "intro": "2026嘉義女兒節25週年「當我們同在一起」於12/27（週日）在嘉義縣竹崎鄉獅埜幸福山村有菈曼曼水花園舉行。曼曼看市集時間為11:00–17:00，並有親子活動、山村尋寶、寫生活動、藝術展覽、手作體驗及演出。免費入場，手作課程另需報名付費。",
+   "price": "免費",
+   "organizer": "",
+   "url": "https://jstmarket.tw/markets/chiayi-county-daughter-festival-manman-market-20261227",
+   "ticket": "",
+   "image": "",
+   "source": "集時通",
+   "job": "集時通",
+   "id": "e6eac3fda9"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -838,13 +836,31 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798239121",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798325227",
    "source": "神韻官網",
    "job": "神韻官網",
    "maybeDup": [
     "神韻2027台灣巡迴演出"
    ],
    "id": "f49684b034"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "西門交誼創新所",
+   "category": "展覽",
+   "title": "放鬆 ‚  是最好充電的方式",
+   "start": "2027-01-16",
+   "end": "2027-01-22",
+   "allDay": true,
+   "intro": "真正的放鬆，不是逃離生活，而是讓自己有力量面對生活 透過瑜伽智慧、語音冥想與歡樂歌舞 讓身心深度放鬆，重新充滿能量， 帶著快樂、平靜與力量迎接每一天",
+   "price": "",
+   "organizer": "活出健康快樂",
+   "url": "https://www.accupass.com/event/2612191230281016932561",
+   "ticket": "https://www.accupass.com/event/2612191230281016932561",
+   "image": "https://static.accupass.com/eventbanner/2612191244371829049506.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "f745208ebe"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -877,7 +893,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798239121",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798325227",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -913,7 +929,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798239121",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798325227",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -931,7 +947,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798239121",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798325227",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
@@ -1007,6 +1023,49 @@
    "source": "ACCUPASS 活動通",
    "job": "ACCUPASS",
    "id": "acb4c3bde3"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉藝點水道頭文創聚落",
+   "category": "市集",
+   "title": "新春童樂會・小老闆市集（嘉藝點水道頭文創聚落）",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "allDay": true,
+   "intro": "市集檔期整理自台灣市集網（攤商招商資訊），實際營業時間與攤位以",
+   "price": "",
+   "organizer": "各市集主辦單位",
+   "url": "https://happenhere.tw/events/evt_741f80dd0450669fbc5043ad4f4175698df294efc8a02863aed0054cdc8a7b7b/",
+   "ticket": "https://www.twmarket.tw/2027-01-3001-31-%e5%98%89%e7%be%a9%e7%b8%a3-%e5%98%89%e8%97%9d%e9%bb%9e%e6%b0%b4%e9%81%93%e9%a0%ad%e6%96%87%e5%89%b5%e8%81%9a%e8%90%bd-%e6%96%b0%e6%98%a5%e7%ab%a5%e6%a8%82%e6%9c%83%e3%83%bb%e5%b0%8f/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "maybeDup": [
+    "新春童樂會・小老闆市集（朴通市集）"
+   ],
+   "id": "1b749f40d0"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "嘉藝點水道頭文創聚落",
+   "category": "市集",
+   "title": "新春童樂會・小老闆市集（朴通市集）",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "allDay": true,
+   "intro": "共 2 天：01/30、01/31。116年度朴通市集主題場「新春童樂會・小老闆市集」於1/30（週六）在嘉藝點水道頭文創聚落舉行，為期兩天。指導單位：嘉義縣政府；主辦單位：嘉義縣文化觀光局。",
+   "price": "",
+   "organizer": "",
+   "url": "https://jstmarket.tw/markets/chiayi-county-puzi-spring-kids-boss-market-20270130",
+   "ticket": "",
+   "image": "",
+   "source": "集時通",
+   "timeText": "每天  起",
+   "job": "集時通",
+   "maybeDup": [
+    "新春童樂會・小老闆市集（嘉藝點水道頭文創聚落）"
+   ],
+   "id": "f675fc48d9"
   },
   {
    "venue": "嘉義市・其他地點",
