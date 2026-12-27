@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-27 06:47",
+ "updated": "2026-12-28 06:51",
  "sources": [
   {
    "source": "OPENTIX",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "source": "文化部開放資料",
    "ok": true,
-   "count": 3
+   "count": 12
   },
   {
    "source": "ACCUPASS",
@@ -24,7 +24,7 @@
   {
    "source": "美術館・當期展覽",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "source": "美術館・新展預告",
@@ -60,7 +60,7 @@
    "source": "KKTIX",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
-   "kept": 1
+   "kept": 0
   },
   {
    "source": "嘉義市文化局・藝文活動",
@@ -70,7 +70,7 @@
   {
    "source": "嘉義市政府・活動總覽",
    "ok": true,
-   "count": 4
+   "count": 6
   },
   {
    "source": "嘉義市觀光旅遊網",
@@ -80,16 +80,16 @@
   {
    "source": "集時通",
    "ok": true,
-   "count": 4
+   "count": 2
   },
   {
    "source": "HappenHere",
    "ok": true,
-   "count": 24
+   "count": 23
   }
  ],
  "warnings": [
-  "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 1 筆",
+  "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 0 筆",
   "嘉義市文化中心音樂廳：目前一筆活動都沒有，請到官網確認是否真的沒有活動，或是抓取程式需要修改"
  ],
  "events": [
@@ -212,7 +212,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f27&EndDate=2026%2f12%2f27&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f28&EndDate=2026%2f12%2f28&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -347,31 +347,6 @@
    "id": "70a8369fc4"
   },
   {
-   "venue": "嘉義市立美術館",
-   "hall": "嘉義文創園區O棟1樓展覽室",
-   "category": "展覽",
-   "title": "2026第30屆桃城美展",
-   "start": "2026-12-03",
-   "end": "2026-12-27",
-   "allDay": true,
-   "intro": "2026第30屆桃城美展徵件類別為雕塑、攝影類，今年共有全國134件作品參賽，經10位評審委員初複審後，選出雕塑15件、攝影28件共計43件得獎作品，其中雕塑類...",
-   "price": "",
-   "organizer": "嘉義市立美術館",
-   "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=961301",
-   "ticket": "https://www.g9cip.com/activity/%e2%96%b82026%e7%ac%ac30%e5%b1%86%e6%a1%83%e5%9f%8e%e7%be%8e%e5%b1%95/",
-   "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/961301/fc21e8c0-f3a8-47d2-99a8-3222b510beb8@710x470.jpg",
-   "source": "嘉義市立美術館官網・當期展覽",
-   "job": "美術館・當期展覽",
-   "timeText": "每天 09:00–17:00",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_adf73e2d90dcfd311b0d4527d103c71cebeb4cb502e3ca397f7fa21ad3157ba9/"
-    }
-   ],
-   "id": "384711ad48"
-  },
-  {
    "venue": "嘉義市・其他地點",
    "hall": "",
    "category": "表演",
@@ -409,30 +384,6 @@
    "id": "f0e2577be3"
   },
   {
-   "venue": "嘉義市・其他地點",
-   "hall": "嘉義文化創意產業園區 新嘉義座",
-   "category": "活動",
-   "title": "2026 阮劇團封箱感謝祭「花開的理由」",
-   "start": "2026-12-17",
-   "end": "2026-12-27",
-   "allDay": true,
-   "intro": "共 23 場：12/17 19:30、12/17 19:30、12/18 19:30、12/19 13:00、12/19 15:30、12/19 18:30、12/19 19:00、12/19 21:00、12/20 13:00、12/20 13:30、12/20 15:30、12/20 18:30…。2026 阮劇團封箱感謝祭「花開的理由」 所有的累積，都是花開的理由。花開之前，有一段看不見的時間。停頓、回望、聚合，與我們一起帶著能量，迎向花開。 阮劇團一年一度歲末盛事5位正式行動員 × 8位年度",
-   "price": "",
-   "organizer": "阮劇團",
-   "url": "https://ourtheatrenet.kktix.cc/events/e2ftitls",
-   "ticket": "https://ourtheatrenet.kktix.cc/events/e2ftitls",
-   "image": "",
-   "source": "KKTIX",
-   "job": "KKTIX",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_2ea3353f6467ab211abd7a1b77362ccf1a107602594dc9fe2e3b83195fee6bec/"
-    }
-   ],
-   "id": "465070ab39"
-  },
-  {
    "venue": "嘉義市立美術館",
    "hall": "",
    "category": "廣播",
@@ -452,24 +403,6 @@
     "移動的廣波S7｜EP07_SP 味蕾的歷史 張允菡ft.新台灣餅舖"
    ],
    "id": "e0526ee09b"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "遠東百貨陽光廣場",
-   "category": "市集",
-   "title": "小日市集 冬日祭典（遠東百貨陽光廣場）",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "allDay": true,
-   "intro": "市集檔期整理自台灣市集網（攤商招商資訊），實際營業時間與攤位以",
-   "price": "",
-   "organizer": "各市集主辦單位",
-   "url": "https://happenhere.tw/events/evt_a209886d255012e67a22e6cdbcf3ed6589c6f6cf5186a10bb9b44c0aff124e32/",
-   "ticket": "https://www.twmarket.tw/2026-12-2512-27-%e5%98%89%e7%be%a9%e5%b8%82-%e9%81%a0%e6%9d%b1%e7%99%be%e8%b2%a8%e9%99%bd%e5%85%89%e5%bb%a3%e5%a0%b4-%e5%b0%8f%e6%97%a5%e5%b8%82%e9%9b%86-%e5%86%ac%e6%97%a5%e7%a5%ad%e5%85%b8/",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "e1ff9e36fe"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -507,96 +440,6 @@
    "timeText": "每天 10:00–16:00",
    "job": "HappenHere",
    "id": "25ffec659c"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "",
-   "category": "活動",
-   "title": "歲末，捲一捲（雞卷DIY）",
-   "start": "2026-12-27 10:00",
-   "end": "2026-12-27 11:30",
-   "allDay": false,
-   "intro": "活動資訊整理自 Accupass 活動通，報名與票價請以活動頁為準。",
-   "price": "",
-   "organizer": "各活動主辦單位",
-   "url": "https://happenhere.tw/events/evt_fba2a810d315f2bcbe02f25718fe0e1936dd2721449b494a67e4e5914113c601/",
-   "ticket": "https://www.accupass.com/event/2611260824032045369771",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "ff965c4a8c"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "有菈曼曼水花園",
-   "category": "市集",
-   "title": "2026嘉義女兒節・曼曼看市集",
-   "start": "2026-12-27 11:00",
-   "end": "2026-12-27 17:00",
-   "allDay": false,
-   "intro": "2026嘉義女兒節25週年「當我們同在一起」於12/27（週日）在嘉義縣竹崎鄉獅埜幸福山村有菈曼曼水花園舉行。曼曼看市集時間為11:00–17:00，並有親子活動、山村尋寶、寫生活動、藝術展覽、手作體驗及演出。免費入場，手作課程另需報名付費。",
-   "price": "免費",
-   "organizer": "",
-   "url": "https://jstmarket.tw/markets/chiayi-county-daughter-festival-manman-market-20261227",
-   "ticket": "",
-   "image": "",
-   "source": "集時通",
-   "job": "集時通",
-   "id": "e6eac3fda9"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "尋俠堂葡萄酒嘉義店",
-   "category": "音樂",
-   "title": "微醺聖誕｜冬日午後弦樂二重奏",
-   "start": "2026-12-27 14:30",
-   "end": "",
-   "allDay": false,
-   "intro": "小提琴與大提琴演出聖誕與古典曲目，搭配飲品，公開報名900元。實際以主辦單位公告為準。資料整理自〈尋俠堂葡萄酒舖〉公開頁面，以主辦單位公告為準。",
-   "price": "",
-   "organizer": "尋俠堂葡萄酒舖",
-   "url": "https://happenhere.tw/events/evt_1c8eae964831ab0f686f36f6238cdc788b8eb0f90e36b9710b35faa2ff257035/",
-   "ticket": "https://www.sunshine-town.com/events/jia-yi-dian-2026-12-27-ri-wei-xun-sheng-dan-dong-ri-wu-houxian-le-er-zhong-zou-lai-luo",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "c285067e09"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "東石塭仔慈安宮",
-   "category": "市集",
-   "title": "東石FUN肆玩 塭仔市集",
-   "start": "2026-12-27 15:00",
-   "end": "2026-12-27 19:00",
-   "allDay": false,
-   "intro": "東石FUN肆玩 塭仔市集於2026-12-27（週日）在東石塭仔慈安宮舉行。時段15:00–19:00。東石塭仔慈安宮前的在地市集。主辦：Rise活動企劃。",
-   "price": "",
-   "organizer": "",
-   "url": "https://jstmarket.tw/markets/chiayi-county-dongshi-wenzi-market-20261227",
-   "ticket": "",
-   "image": "",
-   "source": "集時通",
-   "job": "集時通",
-   "id": "6c96e735b2"
-  },
-  {
-   "venue": "嘉義縣表演藝術中心",
-   "hall": "演藝廳",
-   "category": "音樂",
-   "title": "「2027嘉義新年音樂會」-從彼岸到希望",
-   "start": "2026-12-27 19:30",
-   "end": "2026-12-27 21:30",
-   "allDay": false,
-   "intro": "2027嘉義新年音樂會以「從彼岸到希望（From the Other Shore to Hope）」為主題，藉由音樂描繪人們面對生命挑戰、跨越困境，並一步步走向希望與光明的精神歷程。節目規劃融合臺灣當代創作、西方浪漫派經典協奏曲，以及維也納新年音樂會傳統曲目，從土地與文化出發，連結世界經典作品，展現臺灣音樂創作與國際古典音樂交融的藝術視野。 上半場由羅西尼《鵲賊》序曲揭開序幕，以明快熱烈的管弦樂語彙營造歡欣的新年氛圍；接續演出委託臺灣作…",
-   "price": "300–1,000",
-   "organizer": "嘉義愛樂管弦樂團",
-   "url": "https://www.opentix.life/event/2115006078898479104",
-   "ticket": "https://www.opentix.life/event/2115006078898479104",
-   "image": "https://s3.resource.opentix.life/upload/program/1793686082330180dgxUcwP.jpeg",
-   "source": "OPENTIX 兩廳院售票",
-   "job": "OPENTIX",
-   "id": "d4388d677b"
   },
   {
    "venue": "嘉義縣・其他地點",
@@ -836,7 +679,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798325227",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798411864",
    "source": "神韻官網",
    "job": "神韻官網",
    "maybeDup": [
@@ -893,7 +736,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798325227",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798411864",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -929,7 +772,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798325227",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798411864",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -947,7 +790,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798325227",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798411864",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
@@ -1247,6 +1090,24 @@
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
    "id": "979fac584d"
+  },
+  {
+   "venue": "嘉義縣表演藝術中心",
+   "hall": "演藝廳",
+   "category": "親子",
+   "title": "大型兒童魔術劇《怪盜神偷-阿呆警察的復仇》",
+   "start": "2027-11-13 14:30",
+   "end": "2027-11-13 15:30",
+   "allDay": false,
+   "intro": "全新節目，全新故事，全台歡樂巡演 ! 讓小朋友們久等了~怪盜神偷-阿呆警察的復仇 來囉~!!故事大綱大型魔術結合戲劇，打造歡樂逗趣又刺激緊張的故事內容!在魔法師大會的熱鬧氣氛中，一封求救信打破了原本歡樂，揭開了一場警察與怪盜間的鬥智鬥勇。警察阿呆被誣陷入獄，怪盜偽裝成正義使者，企圖竊取金幣與警察局的寶物，魔法與歡樂交織成的一場大亂鬥。魔法師挺身而出，協助阿呆",
+   "price": "",
+   "organizer": "夢想成真魔術劇團",
+   "url": "https://www.opentix.life/program/2117818490726178816",
+   "ticket": "https://www.opentix.life/program/2117818490726178816",
+   "image": "https://s3.resource.opentix.life/upload/program/17938404639504CGRTHzwGX.jpeg",
+   "source": "文化部文化活動開放資料",
+   "job": "文化部開放資料",
+   "id": "99e3d8c16b"
   }
  ]
 }
