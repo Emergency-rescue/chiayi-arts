@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 07:00",
+ "updated": "2026-12-30 06:48",
  "sources": [
   {
    "source": "OPENTIX",
@@ -14,7 +14,7 @@
   {
    "source": "ACCUPASS",
    "ok": true,
-   "count": 22
+   "count": 24
   },
   {
    "source": "神韻官網",
@@ -23,39 +23,33 @@
   },
   {
    "source": "美術館・當期展覽",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 0
+   "ok": true,
+   "count": 1
   },
   {
    "source": "美術館・新展預告",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 0
+   "ok": true,
+   "count": 0
   },
   {
    "source": "美術館・活動",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 3
+   "ok": true,
+   "count": 5
   },
   {
    "source": "博物館・當期特展",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 1
+   "ok": true,
+   "count": 1
   },
   {
    "source": "博物館・特展預告",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 0
+   "ok": true,
+   "count": 0
   },
   {
    "source": "博物館・活動 p1",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 0
+   "ok": true,
+   "count": 10
   },
   {
    "source": "博物館・常設展",
@@ -70,44 +64,34 @@
   },
   {
    "source": "嘉義市文化局・藝文活動",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 2
-  },
-  {
-   "source": "嘉義市政府・活動總覽",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 1
-  },
-  {
-   "source": "嘉義市觀光旅遊網",
-   "ok": false,
-   "error": "<urlopen error timed out>",
-   "kept": 1
-  },
-  {
-   "source": "集時通",
    "ok": true,
    "count": 2
   },
   {
+   "source": "嘉義市政府・活動總覽",
+   "ok": true,
+   "count": 3
+  },
+  {
+   "source": "嘉義市觀光旅遊網",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "source": "集時通",
+   "ok": false,
+   "error": "HTTP Error 521: <none>",
+   "kept": 2
+  },
+  {
    "source": "HappenHere",
    "ok": true,
-   "count": 20
+   "count": 21
   }
  ],
  "warnings": [
-  "美術館・當期展覽：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
-  "美術館・新展預告：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
-  "美術館・活動：抓取失敗（<urlopen error timed out>），先沿用上次的 3 筆",
-  "博物館・當期特展：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
-  "博物館・特展預告：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
-  "博物館・活動 p1：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
   "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 0 筆",
-  "嘉義市文化局・藝文活動：抓取失敗（<urlopen error timed out>），先沿用上次的 2 筆",
-  "嘉義市政府・活動總覽：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
-  "嘉義市觀光旅遊網：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
+  "集時通：抓取失敗（HTTP Error 521: <none>），先沿用上次的 2 筆",
   "嘉義市文化中心音樂廳：目前一筆活動都沒有，請到官網確認是否真的沒有活動，或是抓取程式需要修改"
  ],
  "events": [
@@ -202,24 +186,6 @@
    "id": "5c1aae6076"
   },
   {
-   "venue": "嘉義縣・其他地點",
-   "hall": "本平台公告活動地點資訊形式有限，所顯示地圖並非正確位置，實際騎乘路線為雲林路段、嘉義路段、臺南路段-北段，認證點請以活動主題官網公告為主。",
-   "category": "展覽",
-   "title": "2026水圳綠道自行車認證",
-   "start": "2026-10-21",
-   "end": "2027-01-11",
-   "allDay": true,
-   "intro": "參加者完騎指定的水圳綠道路段，於本主題網站進行Facebook或帳號建立會員註冊，登入後至「認證申請」選擇路段進行認證相關資料填寫上傳，包含騎乘路段、完成日期、完成公里數、騎乘日期，並上傳與指定認證點之合照與騎乘路徑軌跡圖截圖，待本活動單位審核資料後，將透過系統通知審核結果，申請通過者即可獲得眾多好禮抽獎資格！ 如未審核通過者則請再次透過本網站補上傳所需認證資料，並等候通知。",
-   "price": "",
-   "organizer": "農業部農田水利署",
-   "url": "https://www.accupass.com/event/2611100804391369618899",
-   "ticket": "https://www.accupass.com/event/2611100804391369618899",
-   "image": "https://static.accupass.com/eventbanner/2611100758526119640390.jpg",
-   "source": "ACCUPASS 活動通",
-   "job": "ACCUPASS",
-   "id": "2bb1891995"
-  },
-  {
    "venue": "嘉義市立博物館",
    "hall": "1樓特展廳",
    "category": "特展",
@@ -230,7 +196,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f28&EndDate=2026%2f12%2f28&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f30&EndDate=2026%2f12%2f30&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -266,9 +232,9 @@
    "id": "a72dfe76e4"
   },
   {
-   "venue": "嘉義市・其他地點",
+   "venue": "嘉義市立美術館",
    "hall": "本館棟1-3樓",
-   "category": "活動",
+   "category": "展覽",
    "title": "觀物視野—從物產至風景的生成",
    "start": "2026-11-20",
    "end": "2027-03-07",
@@ -276,18 +242,18 @@
    "intro": "過去的創作者因何種機緣與「物」相遇？當代藝術家又為何選擇與之對話？「觀物視野—從物產至風景的生成」從作品、檔案中的「物」出發，將美術史對風格、題材與...",
    "price": "",
    "organizer": "嘉義市立美術館",
-   "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958422",
-   "ticket": "",
+   "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352",
+   "ticket": "https://chiayiartmuseum.chiayi.gov.tw/News_Photo.aspx?n=13589&sms=14831?item=cy-artmuseum-836ba1ac",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/958352/e0896e6a-5a29-41ca-946b-d2feee2f1d13@710x470.png",
-   "source": "嘉義市政府・活動總覽",
-   "job": "嘉義市政府・活動總覽",
+   "source": "嘉義市立美術館官網・當期展覽",
+   "job": "美術館・當期展覽",
    "also": [
     {
-     "source": "嘉義市立美術館官網・當期展覽",
-     "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352"
+     "source": "HappenHere 好事有約",
+     "url": "https://happenhere.tw/events/evt_ea4d2bb224c37ea2c2922913b532b6da42e6d10aa900b632aeca0e5d4b9d42c4/"
     }
    ],
-   "id": "ba9ef7d9b2"
+   "id": "afc198d1df"
   },
   {
    "venue": "嘉義市立美術館",
@@ -494,6 +460,24 @@
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
    "id": "40e4a4267e"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉義市政府前廣場",
+   "category": "運動",
+   "title": "嘉義市 2027 元旦升旗暨健行（市政府前廣場）",
+   "start": "2027-01-01 07:00",
+   "end": "",
+   "allDay": false,
+   "intro": "早上 7 點在市府前廣場升旗，7:30 出發健行。市府周邊道路會封街管制，建議提早到。資料整理自〈嘉義市政府〉公開頁面，以",
+   "price": "",
+   "organizer": "嘉義市政府",
+   "url": "https://happenhere.tw/events/evt_777856cdcfc75780b32ca7c84d85566aa5b9ee782ac49a264ea54aba5e3f1341/",
+   "ticket": "https://udn.com/news/story/7326/9967664",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "401588851e"
   },
   {
    "venue": "嘉義縣・其他地點",
@@ -718,6 +702,24 @@
    "id": "a78566bef9"
   },
   {
+   "venue": "嘉義縣・其他地點",
+   "hall": "大埔鄉圖書館",
+   "category": "活動",
+   "title": "《澐密戰道》新書茶會-嘉義場",
+   "start": "2027-01-11 10:00",
+   "end": "2027-01-11 12:00",
+   "allDay": false,
+   "intro": "作者：李瑞宗教授-國立臺北藝術大學建築與文化資產研究所教授、台灣藍染學會榮譽理事長 澐密戰道有點遠，真的很遠，從沄水到密枝（雙溪）有65公里。若向北延伸，自中埔啟程（增6公里），向南延伸抵楠西（增10公里），居然有81公里。進入澐密，你可發覺別人不知道的事物。",
+   "price": "",
+   "organizer": "社團法人臺灣藍染學會",
+   "url": "https://www.accupass.com/event/2612290315041568974585",
+   "ticket": "https://www.accupass.com/event/2612290315041568974585",
+   "image": "https://static.accupass.com/eventbanner/2612290325023131781640.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "ccaedf3ed4"
+  },
+  {
    "venue": "嘉義縣表演藝術中心",
    "hall": "",
    "category": "舞蹈",
@@ -730,28 +732,10 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798498828",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798584484",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "f49684b034"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "西門交誼創新所",
-   "category": "展覽",
-   "title": "放鬆 ‚  是最好充電的方式",
-   "start": "2027-01-16",
-   "end": "2027-01-22",
-   "allDay": true,
-   "intro": "真正的放鬆，不是逃離生活，而是讓自己有力量面對生活 透過瑜伽智慧、語音冥想與歡樂歌舞 讓身心深度放鬆，重新充滿能量， 帶著快樂、平靜與力量迎接每一天",
-   "price": "",
-   "organizer": "活出健康快樂",
-   "url": "https://www.accupass.com/event/2612191230281016932561",
-   "ticket": "https://www.accupass.com/event/2612191230281016932561",
-   "image": "https://static.accupass.com/eventbanner/2612191244371829049506.jpg",
-   "source": "ACCUPASS 活動通",
-   "job": "ACCUPASS",
-   "id": "f745208ebe"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -784,7 +768,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798498828",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798584484",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -820,7 +804,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798498828",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798584484",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -838,7 +822,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798498828",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798584484",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
@@ -939,6 +923,42 @@
     "新春童樂會・小老闆市集（嘉藝點水道頭文創聚落）"
    ],
    "id": "f675fc48d9"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "珈頌川棠BLOOMUP COFFEE BAR",
+   "category": "活動",
+   "title": "20世紀鋼琴音樂的魅力｜第一場次",
+   "start": "2027-01-31 14:00",
+   "end": "2027-01-31 14:30",
+   "allDay": false,
+   "intro": "來自日本兵庫縣西宮市的「公務員鋼琴家」谷口博章（Hiroaki Taniguchi），自 5 歲起習琴，畢業於關西學院大學法學部。他在擔任西宮市政府公務員期間仍持續精進琴藝，2005 年取得法國巴黎師範音樂學院（École Normale de Musique de Paris）演奏文憑，並於 2017 年榮獲華盛頓國際鋼琴藝術家大賽冠軍。 此次特別邀請谷口先生來珈頌川棠舉辦新年前夕的鋼琴獨奏會，期盼透過他溫暖而堅定的琴聲，陪伴大家迎接…",
+   "price": "",
+   "organizer": "珈頌川棠 Bloomup Coffee Bar",
+   "url": "https://www.accupass.com/event/2612230652581035994271",
+   "ticket": "https://www.accupass.com/event/2612230652581035994271",
+   "image": "https://static.accupass.com/eventbanner/2612291113161677237074.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "343a485ae0"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "珈頌川棠BLOOMUP COFFEE BAR",
+   "category": "活動",
+   "title": "20世紀鋼琴音樂的魅力｜第二場次",
+   "start": "2027-01-31 16:00",
+   "end": "2027-01-31 16:30",
+   "allDay": false,
+   "intro": "來自日本兵庫縣西宮市的「公務員鋼琴家」谷口博章（Hiroaki Taniguchi），自 5 歲起習琴，畢業於關西學院大學法學部。他在擔任西宮市政府公務員期間仍持續精進琴藝，2005 年取得法國巴黎師範音樂學院（École Normale de Musique de Paris）演奏文憑，並於 2017 年榮獲華盛頓國際鋼琴藝術家大賽冠軍。 此次特別邀請谷口先生來珈頌川棠舉辦新年前夕的鋼琴獨奏會，期盼透過他溫暖而堅定的琴聲，陪伴大家迎接…",
+   "price": "",
+   "organizer": "珈頌川棠 Bloomup Coffee Bar",
+   "url": "https://www.accupass.com/event/2612230717551638662347",
+   "ticket": "https://www.accupass.com/event/2612230717551638662347",
+   "image": "https://static.accupass.com/eventbanner/2612291111341705668790.jpg",
+   "source": "ACCUPASS 活動通",
+   "job": "ACCUPASS",
+   "id": "fe1e5ea59d"
   },
   {
    "venue": "嘉義市・其他地點",
