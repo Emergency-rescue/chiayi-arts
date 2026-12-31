@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 06:48",
+ "updated": "2026-12-31 10:50",
  "sources": [
   {
    "source": "OPENTIX",
@@ -23,33 +23,39 @@
   },
   {
    "source": "美術館・當期展覽",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 1
   },
   {
    "source": "美術館・新展預告",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 0
   },
   {
    "source": "美術館・活動",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 3
   },
   {
    "source": "博物館・當期特展",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 1
   },
   {
    "source": "博物館・特展預告",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 0
   },
   {
    "source": "博物館・活動 p1",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 0
   },
   {
    "source": "博物館・常設展",
@@ -64,34 +70,44 @@
   },
   {
    "source": "嘉義市文化局・藝文活動",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 2
   },
   {
    "source": "嘉義市政府・活動總覽",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 0
   },
   {
    "source": "嘉義市觀光旅遊網",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "<urlopen error timed out>",
+   "kept": 1
   },
   {
    "source": "集時通",
-   "ok": false,
-   "error": "HTTP Error 521: <none>",
-   "kept": 2
+   "ok": true,
+   "count": 2
   },
   {
    "source": "HappenHere",
    "ok": true,
-   "count": 21
+   "count": 24
   }
  ],
  "warnings": [
+  "美術館・當期展覽：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
+  "美術館・新展預告：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
+  "美術館・活動：抓取失敗（<urlopen error timed out>），先沿用上次的 3 筆",
+  "博物館・當期特展：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
+  "博物館・特展預告：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
+  "博物館・活動 p1：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
   "KKTIX：抓取失敗（HTTP Error 403: Forbidden），先沿用上次的 0 筆",
-  "集時通：抓取失敗（HTTP Error 521: <none>），先沿用上次的 2 筆",
+  "嘉義市文化局・藝文活動：抓取失敗（<urlopen error timed out>），先沿用上次的 2 筆",
+  "嘉義市政府・活動總覽：抓取失敗（<urlopen error timed out>），先沿用上次的 0 筆",
+  "嘉義市觀光旅遊網：抓取失敗（<urlopen error timed out>），先沿用上次的 1 筆",
   "嘉義市文化中心音樂廳：目前一筆活動都沒有，請到官網確認是否真的沒有活動，或是抓取程式需要修改"
  ],
  "events": [
@@ -408,6 +424,24 @@
    "id": "25ffec659c"
   },
   {
+   "venue": "嘉義市・其他地點",
+   "hall": "",
+   "category": "展覽",
+   "title": "洪瑄：密林",
+   "start": "2026-12-29",
+   "end": "2027-02-28",
+   "allDay": true,
+   "intro": "",
+   "price": "",
+   "organizer": "嘉義市立美術館",
+   "url": "https://happenhere.tw/events/evt_c33940db100c2e71566d87c1304cec3ac3e250c9b3001e07c81d886593f6d1c8/",
+   "ticket": "https://chiayiartmuseum.chiayi.gov.tw/News_Photo.aspx?n=13589&sms=14831?item=cy-artmuseum-542c5556",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "fd4d09ad52"
+  },
+  {
    "venue": "嘉義縣・其他地點",
    "hall": "阿里山森林遊樂區",
    "category": "節慶",
@@ -444,6 +478,24 @@
    "id": "d1e0531c5b"
   },
   {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉義真理堂二樓大會堂",
+   "category": "展覽",
+   "title": "嘉義真理堂跨年感恩禱告會「回顧 2026，展望 2027」",
+   "start": "2026-12-31 19:30",
+   "end": "",
+   "allDay": false,
+   "intro": "晚上 7:30 開始，為過去一年感恩，為新的一年禱告，並公布 2027 年度主題。資料整理自〈嘉義真理堂〉公開頁面，以主辦單位公告為準。",
+   "price": "",
+   "organizer": "嘉義真理堂",
+   "url": "https://happenhere.tw/events/evt_4c5c2c98445a6dc702adb7c7e1515677cce8ca938708e37a77471d47cb2ae491/",
+   "ticket": "https://event.oursweb.net/w/RbJ2Xsmw",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "7a26e8c77a"
+  },
+  {
    "venue": "嘉義縣・其他地點",
    "hall": "阿里山森林遊樂區祝山觀日平台",
    "category": "音樂",
@@ -478,6 +530,42 @@
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
    "id": "401588851e"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "經國新城",
+   "category": "活動",
+   "title": "嘉義市經國新城 2027 元旦升旗典禮",
+   "start": "2027-01-01 08:00",
+   "end": "",
+   "allDay": false,
+   "intro": "社區自己辦的升旗，早上 8 點開始，市長也會到。社區內的確切地點沒有公布。資料整理自〈經國新城社區〉公開頁面，以",
+   "price": "",
+   "organizer": "經國新城社區",
+   "url": "https://happenhere.tw/events/evt_0422145eeb2fd591a4468d1c06f73561a27309830a8c1ba8d3882f09fc55bc46/",
+   "ticket": "https://www.chinatimes.com/realtimenews/20261229001923-260407",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "eafe572d39"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "精忠新城",
+   "category": "活動",
+   "title": "嘉義市精忠新城 2027 元旦升旗典禮",
+   "start": "2027-01-01 08:30",
+   "end": "",
+   "allDay": false,
+   "intro": "社區自己辦的升旗，早上 8:30 開始，市長也會到。社區內的確切地點沒有公布。資料整理自〈精忠新城社區〉公開頁面，以",
+   "price": "",
+   "organizer": "精忠新城社區",
+   "url": "https://happenhere.tw/events/evt_36713ed011e959bdc23f9abf6b666e3a3fe3388bc1deb7d0ec5e8fe12c6c0967/",
+   "ticket": "https://www.chinatimes.com/realtimenews/20261229001923-260407",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "cfbc8e2eb8"
   },
   {
    "venue": "嘉義縣・其他地點",
@@ -603,12 +691,6 @@
    "image": "https://s3.resource.opentix.life/upload/program/1793177745795ZzwSeiHRbz.jpeg",
    "source": "OPENTIX 兩廳院售票",
    "job": "OPENTIX",
-   "also": [
-    {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_821fc3a7e9dfaeef1c67572aaacebafb05d7253cc756b59318bbbeb7d35d0d50/"
-    }
-   ],
    "id": "0c65afe66f"
   },
   {
@@ -732,7 +814,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798584484",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798685408",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "f49684b034"
@@ -768,7 +850,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798584484",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798685408",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -804,7 +886,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798584484",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798685408",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -822,7 +904,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798584484",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798685408",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
@@ -995,6 +1077,24 @@
    "source": "HappenHere 好事有約",
    "job": "HappenHere",
    "id": "aa3bfc64af"
+  },
+  {
+   "venue": "嘉義縣・其他地點",
+   "hall": "中埔穀倉農創園區",
+   "category": "市集",
+   "title": "新春羊溢福氣羊羊市集（中埔穀倉農創園區）",
+   "start": "2027-02-06",
+   "end": "2027-02-09",
+   "allDay": true,
+   "intro": "市集檔期整理自台灣市集網（攤商招商資訊），實際營業時間與攤位以",
+   "price": "",
+   "organizer": "各市集主辦單位",
+   "url": "https://happenhere.tw/events/evt_392af98241cca326d919a8856b7327a5c164628f379896bb3ec2f250507b95aa/",
+   "ticket": "https://www.twmarket.tw/2027-02-062027-02-09-%e5%98%89%e7%be%a9%e7%b8%a3-%e4%b8%ad%e5%9f%94%e7%a9%80%e5%80%89%e8%be%b2%e5%89%b5%e5%9c%92%e5%8d%80-%e6%96%b0%e6%98%a5%e7%be%8a%e6%ba%a2%e7%a6%8f%e6%b0%a3%e7%be%8a%e7%be%8a/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "85504614b8"
   },
   {
    "venue": "嘉義市・其他地點",
