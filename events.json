@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 10:47",
+ "updated": "2027-01-02 10:47",
  "sources": [
   {
    "source": "OPENTIX",
@@ -70,7 +70,7 @@
   {
    "source": "嘉義市政府・活動總覽",
    "ok": true,
-   "count": 5
+   "count": 7
   },
   {
    "source": "嘉義市觀光旅遊網",
@@ -85,7 +85,7 @@
   {
    "source": "HappenHere",
    "ok": true,
-   "count": 25
+   "count": 23
   }
  ],
  "warnings": [
@@ -176,7 +176,7 @@
    "intro": "在20世紀初，他被譽為「臺灣三百年最傑出陶工」，用指尖的泥土，捏出活生生的臺灣人。",
    "price": "",
    "organizer": "嘉義市立博物館",
-   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2027%2f01%2f01&EndDate=2027%2f01%2f01&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+   "url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2027%2f01%2f02&EndDate=2027%2f01%2f02&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
    "ticket": "",
    "image": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
    "source": "嘉義市立博物館官網・當期特展",
@@ -212,9 +212,27 @@
    "id": "a72dfe76e4"
   },
   {
-   "venue": "嘉義市立美術館",
+   "venue": "嘉義市・其他地點",
+   "hall": "新光三越嘉義垂楊店",
+   "category": "活動",
+   "title": "新光三越嘉義垂楊店 寶可夢耶誕樹",
+   "start": "2026-11-20",
+   "end": "2027-01-03",
+   "allDay": true,
+   "intro": "寶可夢主題巨型耶誕樹，免費拍照打卡。實際以",
+   "price": "",
+   "organizer": "新聞報導",
+   "url": "https://happenhere.tw/events/evt_84f1148158336671d2c0959b6e067c1d6107227b02ddce820719e764895b7422/",
+   "ticket": "https://n.yam.com/Article/20261120594402",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "b8e3d4737c"
+  },
+  {
+   "venue": "嘉義市・其他地點",
    "hall": "本館棟1-3樓",
-   "category": "展覽",
+   "category": "活動",
    "title": "觀物視野—從物產至風景的生成",
    "start": "2026-11-20",
    "end": "2027-03-07",
@@ -222,18 +240,18 @@
    "intro": "過去的創作者因何種機緣與「物」相遇？當代藝術家又為何選擇與之對話？「觀物視野—從物產至風景的生成」從作品、檔案中的「物」出發，將美術史對風格、題材與...",
    "price": "",
    "organizer": "嘉義市立美術館",
-   "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352",
-   "ticket": "https://chiayiartmuseum.chiayi.gov.tw/News_Photo.aspx?n=13589&sms=14831?item=cy-artmuseum-836ba1ac",
+   "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958422",
+   "ticket": "",
    "image": "https://icmp-ws.chiayi.gov.tw/001/Upload/470/relpic/14831/958352/e0896e6a-5a29-41ca-946b-d2feee2f1d13@710x470.png",
-   "source": "嘉義市立美術館官網・當期展覽",
-   "job": "美術館・當期展覽",
+   "source": "嘉義市政府・活動總覽",
+   "job": "嘉義市政府・活動總覽",
    "also": [
     {
-     "source": "HappenHere 好事有約",
-     "url": "https://happenhere.tw/events/evt_ea4d2bb224c37ea2c2922913b532b6da42e6d10aa900b632aeca0e5d4b9d42c4/"
+     "source": "嘉義市立美術館官網・當期展覽",
+     "url": "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13589&s=958352"
     }
    ],
-   "id": "afc198d1df"
+   "id": "ba9ef7d9b2"
   },
   {
    "venue": "嘉義市立美術館",
@@ -276,24 +294,6 @@
   },
   {
    "venue": "嘉義市・其他地點",
-   "hall": "",
-   "category": "音樂",
-   "title": "【2026嘉義市國際管樂節】踩街嘉年華、戶外音樂會，及城市演出計畫入選名單公告",
-   "start": "2026-12-07",
-   "end": "2027-01-01",
-   "allDay": true,
-   "intro": "",
-   "price": "",
-   "organizer": "嘉義市政府文化局",
-   "url": "https://happenhere.tw/events/evt_a1ece4260b76d336e5a866ffe858dbb1480efca2099ae2ef112b0c5154a5400b/",
-   "ticket": "https://cabcy.chiayi.gov.tw/web/cabcych/HotActivitiesList?item=cy-culture-5e9a3dcf",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "bc438ff27c"
-  },
-  {
-   "venue": "嘉義市・其他地點",
    "hall": "嘉義文化創意產業園區S棟 ─ 1F",
    "category": "活動",
    "title": "文化科技 OpenLab —— 文化釀造．科技新貌",
@@ -310,6 +310,25 @@
    "timeText": "每天 12:00–17:00",
    "job": "HappenHere",
    "id": "f0e2577be3"
+  },
+  {
+   "venue": "嘉義市・其他地點",
+   "hall": "嘉義文化創意產業園區S棟 ─ 2F 202",
+   "category": "活動",
+   "title": "《形與境之間》 Beyond the Realm of Forms",
+   "start": "2026-12-15",
+   "end": "2027-01-14",
+   "allDay": true,
+   "intro": "嘉義文化創意產業園區活動。時間 10:00-17:30。詳細內容請見官方頁面。",
+   "price": "",
+   "organizer": "嘉義文化創意產業園區",
+   "url": "https://happenhere.tw/events/evt_96c973acf3966ed87b7183c497473fb1a0da36d0a82b6a71f06fb7361286729f/",
+   "ticket": "https://www.g9cip.com/activity/%e2%96%b8open-house-%e2%9e%ab-%e3%80%8a%e5%bd%a2%e8%88%87%e5%a2%83%e4%b9%8b%e9%96%93%e3%80%8b-beyond-the-realm-of-forms/",
+   "image": "",
+   "source": "HappenHere 好事有約",
+   "timeText": "每天 10:00–17:30",
+   "job": "HappenHere",
+   "id": "7eb4a7178a"
   },
   {
    "venue": "嘉義市立美術館",
@@ -394,29 +413,6 @@
    "id": "a955a6ad6b"
   },
   {
-   "venue": "嘉義市・其他地點",
-   "hall": "",
-   "category": "活動",
-   "title": "嘉義市116年元旦升旗典禮暨健行活動",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "allDay": true,
-   "intro": "一、活動地點：嘉義市政府前廣場 二、活動時間：116年1月1日上午（6:30開始報到，升旗典禮7:00正式開始） 三、活動流程： 06:30－06:50｜報到 06:50－07:00｜整隊 07:00－07:10｜元旦升旗典禮 07:10－07:25｜市長及貴賓致詞 07:25－07:30｜暖身操 07:30起｜鳴笛出發，活力健行！ 四、有關本次活動注意事項如下： 本次健行活動不需事先報名。 紀念品兌換方式：參加升旗典禮後於起走點向工作…",
-   "price": "",
-   "organizer": "民政處",
-   "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=963847",
-   "ticket": "",
-   "image": "",
-   "source": "嘉義市政府・活動總覽",
-   "job": "嘉義市政府・活動總覽",
-   "maybeDup": [
-    "嘉義市 2027 元旦升旗暨健行（市政府前廣場）",
-    "嘉義市精忠新城 2027 元旦升旗典禮",
-    "嘉義市經國新城 2027 元旦升旗典禮"
-   ],
-   "id": "9d102413ba"
-  },
-  {
    "venue": "嘉義縣表演藝術中心",
    "hall": "",
    "category": "展覽",
@@ -433,141 +429,6 @@
    "source": "文化部文化活動開放資料",
    "job": "文化部開放資料",
    "id": "5c1aae6076"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "阿里山森林遊樂區祝山觀日平台",
-   "category": "音樂",
-   "title": "2027 阿里山日出印象音樂會（元旦第一道曙光）",
-   "start": "2027-01-01 05:30",
-   "end": "",
-   "allDay": false,
-   "intro": "元旦清晨在祝山觀日平台聽音樂會迎曙光，樂興之時管絃樂團、李齊、離譜樂團演出。林鐵元旦凌晨開出祝山觀日列車，車票分階段預售。資料整理自〈阿里山林業鐵路及文化資產管理處〉公開頁面，以",
-   "price": "",
-   "organizer": "阿里山林業鐵路及文化資產管理處",
-   "url": "https://happenhere.tw/events/evt_a8995eba7b722f8fd41d224d16e99be96366b23da42f3f0670b38d8ce4b38400/",
-   "ticket": "https://afrch.forest.gov.tw/AllNews/0079748",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "40e4a4267e"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "嘉義市政府前廣場",
-   "category": "運動",
-   "title": "嘉義市 2027 元旦升旗暨健行（市政府前廣場）",
-   "start": "2027-01-01 07:00",
-   "end": "",
-   "allDay": false,
-   "intro": "早上 7 點在市府前廣場升旗，7:30 出發健行。市府周邊道路會封街管制，建議提早到。資料整理自〈嘉義市政府〉公開頁面，以",
-   "price": "",
-   "organizer": "嘉義市政府",
-   "url": "https://happenhere.tw/events/evt_777856cdcfc75780b32ca7c84d85566aa5b9ee782ac49a264ea54aba5e3f1341/",
-   "ticket": "https://udn.com/news/story/7326/9967664",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "maybeDup": [
-    "嘉義市116年元旦升旗典禮暨健行活動"
-   ],
-   "id": "401588851e"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "經國新城",
-   "category": "活動",
-   "title": "嘉義市經國新城 2027 元旦升旗典禮",
-   "start": "2027-01-01 08:00",
-   "end": "",
-   "allDay": false,
-   "intro": "社區自己辦的升旗，早上 8 點開始，市長也會到。社區內的確切地點沒有公布。資料整理自〈經國新城社區〉公開頁面，以",
-   "price": "",
-   "organizer": "經國新城社區",
-   "url": "https://happenhere.tw/events/evt_0422145eeb2fd591a4468d1c06f73561a27309830a8c1ba8d3882f09fc55bc46/",
-   "ticket": "https://www.chinatimes.com/realtimenews/20261229001923-260407",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "maybeDup": [
-    "嘉義市116年元旦升旗典禮暨健行活動"
-   ],
-   "id": "eafe572d39"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "精忠新城",
-   "category": "活動",
-   "title": "嘉義市精忠新城 2027 元旦升旗典禮",
-   "start": "2027-01-01 08:30",
-   "end": "",
-   "allDay": false,
-   "intro": "社區自己辦的升旗，早上 8:30 開始，市長也會到。社區內的確切地點沒有公布。資料整理自〈精忠新城社區〉公開頁面，以",
-   "price": "",
-   "organizer": "精忠新城社區",
-   "url": "https://happenhere.tw/events/evt_36713ed011e959bdc23f9abf6b666e3a3fe3388bc1deb7d0ec5e8fe12c6c0967/",
-   "ticket": "https://www.chinatimes.com/realtimenews/20261229001923-260407",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "maybeDup": [
-    "嘉義市116年元旦升旗典禮暨健行活動"
-   ],
-   "id": "cfbc8e2eb8"
-  },
-  {
-   "venue": "嘉義縣・其他地點",
-   "hall": "國立故宮博物院南部院區",
-   "category": "學習成長",
-   "title": "元旦免費參觀：故宮南院「大師新春開筆」",
-   "start": "2027-01-01 09:00",
-   "end": "2027-01-01 17:00",
-   "allDay": false,
-   "intro": "1/1 免費參觀，上午 10:50 在 2 樓大廳有新春揮毫。這段期間看得到翠玉白菜（S302 展廳）。 閉館時間以官網為準。資料整理自〈國立故宮博物院南部院區〉公開頁面，以",
-   "price": "",
-   "organizer": "國立故宮博物院南部院區",
-   "url": "https://happenhere.tw/events/evt_1124eee0a467ca33fc98a65a1d0b42c6e690984f3f47557ceaf4358fc9d35165/",
-   "ticket": "https://supertaste.tvbs.com.tw/travel/362996",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "4d8942926b"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "嘉義市音樂廳",
-   "category": "音樂",
-   "title": "元旦閉幕音樂會：嘉義大學管樂團 feat. 柯琳．理查森（嘉義市國際管樂節）",
-   "start": "2027-01-01 14:30",
-   "end": "2027-01-01 16:00",
-   "allDay": false,
-   "intro": "國際管樂節的室內閉幕場，索票入場。票從 12/9 開始在嘉義市立博物館售票亭發，出發前先問還有沒有。資料整理自〈嘉義市國際管樂節〉公開頁面，以主辦單位公告為準。",
-   "price": "",
-   "organizer": "嘉義市國際管樂節",
-   "url": "https://happenhere.tw/events/evt_8d5caf1f19067dde334a49046ffe9fabce15cef6a56c9839821dfa4a06bdcfe3/",
-   "ticket": "https://www.chiayiband.com.tw/2026/tw/program/concert.html",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "84c9579fe8"
-  },
-  {
-   "venue": "嘉義市・其他地點",
-   "hall": "中正公園",
-   "category": "音樂",
-   "title": "元旦管樂戶外音樂會：新竹縣交響樂團、嘉頌青年管樂團（嘉義市國際管樂節）",
-   "start": "2027-01-01 19:30",
-   "end": "2027-01-01 21:00",
-   "allDay": false,
-   "intro": "19:30 新竹縣交響樂團，20:20 嘉頌青年管樂團。國際管樂節最後一晚的戶外場。資料整理自〈嘉義市國際管樂節〉公開頁面，以",
-   "price": "",
-   "organizer": "嘉義市國際管樂節",
-   "url": "https://happenhere.tw/events/evt_d13c1fd24658ae8e0f537ea61aaa4539ae32938573589f99d73b7b3109edb6e4/",
-   "ticket": "https://www.chiayiband.com.tw/2026/tw/program/schedule.html",
-   "image": "",
-   "source": "HappenHere 好事有約",
-   "job": "HappenHere",
-   "id": "ed6de59e02"
   },
   {
    "venue": "嘉義市・其他地點",
@@ -757,6 +618,27 @@
   },
   {
    "venue": "嘉義縣表演藝術中心",
+   "hall": "演藝廳",
+   "category": "表演",
+   "title": "神韻2027台灣巡迴演出",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "allDay": true,
+   "intro": "每年，神韻會從古代二十多個朝代及五十族裔的文化遺產中擷取表演的題材，推出一套全新的節目。演員們在短短的二小時內20個節目，以短小的舞劇，展現中華五千年歷史文化中的精髓，從漢唐盛世到明清宮廷，從江南美景到西北高原，舞蹈和舞劇節目的場景設置涵蓋神州每一處土地、每一段時光。 節目中也展現了各式各樣的人物，從端莊秀美的仕女到馳騁沙場的大將，從仙風道骨的道教祖師到嬉笑怒罵的市井小民，個個都栩栩如生。 隨著一聲鑼響，大幕拉開，天國聖界的勝景、神州大…",
+   "price": "",
+   "organizer": "嘉義縣表演藝術中心",
+   "url": "https://happenhere.tw/events/evt_d2d6581a17255abebaab727c328ce8d11af07c57412095f5774904a998f38944/",
+   "ticket": "https://cypac.cyhg.gov.tw/News_Content.aspx?n=9232&s=1322863",
+   "image": "https://happenhere.tw/og/home.png",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "maybeDup": [
+    "神韻藝術團"
+   ],
+   "id": "e3a74c5eb1"
+  },
+  {
+   "venue": "嘉義縣表演藝術中心",
    "hall": "",
    "category": "舞蹈",
    "title": "神韻藝術團",
@@ -768,9 +650,12 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-15-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798771645",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798858067",
    "source": "神韻官網",
    "job": "神韻官網",
+   "maybeDup": [
+    "神韻2027台灣巡迴演出"
+   ],
    "id": "f49684b034"
   },
   {
@@ -804,7 +689,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798771645",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798858067",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "aa026f596e"
@@ -840,7 +725,7 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-16-730pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798771645",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798858067",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "0e411489f2"
@@ -858,10 +743,28 @@
    "organizer": "社團法人台灣法輪大法學會",
    "url": "https://zh-tw.shenyun.com/chiayi",
    "ticket": "https://ticketstw.shenyun.com/event/schedule/shenyun-2027-chiayi-2027-1-17-2pm",
-   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798771645",
+   "image": "https://media2.shenyun.com/assets/shenyun/img/shenyun-og-fb-share-2027-newslogan.jpg?v=1798858067",
    "source": "神韻官網",
    "job": "神韻官網",
    "id": "debfa6cc8a"
+  },
+  {
+   "venue": "嘉義縣表演藝術中心",
+   "hall": "演藝廳",
+   "category": "戲劇舞蹈",
+   "title": "嘉義愛舞拉丁舞團公益表演",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "allDay": true,
+   "intro": "嘉義愛舞拉丁舞團近年於全民運動會、國際公開賽皆有亮眼的成績，雖學習資源不如五都，但學習歷程讓學生更添自信，此次展演也是給孩童一個演出的舞台，也吸引更多孩子一起加入培訓，得以獲得一技之長，更為嘉義繼續增光。 舞團在2018年及2026年成功將地方媽媽推向「台灣燈會在嘉義」開場表演，學員平均年齡55歲，在國際舞台展現自己，舞出生命，舞出自信。 索票入場：３張發票兌換入場票券，請洽嘉義愛舞拉丁舞團 0975-025188。 翁仲德身為嘉義愛舞…",
+   "price": "",
+   "organizer": "嘉義縣表演藝術中心",
+   "url": "https://happenhere.tw/events/evt_291cb8545d0839bee2ff25b425e1a245cc7262be197f2f4f82de494f824f9e07/",
+   "ticket": "https://cypac.cyhg.gov.tw/News_Content.aspx?n=9232&s=1331149",
+   "image": "https://happenhere.tw/og/home.png",
+   "source": "HappenHere 好事有約",
+   "job": "HappenHere",
+   "id": "ac6cf00011"
   },
   {
    "venue": "嘉義市・其他地點",
